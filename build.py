@@ -272,7 +272,8 @@ def find_more_match_photos():
         names = [SEARCH_NAMES.get(n.lower(), n) for n in (home, away)]
         query = urllib.parse.quote(f"{names[0]}_vs_{names[1]}".replace(" ", "_"))
         try:
-            events = tsdb(f"searchevents.php?e={query}").get("event") or []
+            year = int(date[:4]) if int(date[5:7]) >= 7 else int(date[:4]) - 1
+            events = tsdb(f"searchevents.php?e={query}&s={year}-{year + 1}").get("event") or []
         except Exception as e:
             print(f"match pictures: {home} v {away}: {e}", file=sys.stderr)
             break  # most likely the request limit; try again next build
@@ -312,7 +313,10 @@ def match_photo(home, away, foot, start):
     return None
 
 
-def want_photo(home, away, foot, start, live, sport):
+TOP_GAMES = re.compile(r"premier league|champions league|super sunday|\bsnf\b|\bmnf\b|europa|fa cup", re.I)
+
+
+def want_photo(home, away, foot, start, live, sport, title=""):
     """Queue a live football match for a picture lookup."""
     if not (live and start and sport in ("football", "sport")):
         return
@@ -321,7 +325,8 @@ def want_photo(home, away, foot, start, live, sport):
         return
     key = f"{home}|{away}|{start.date()}"
     if key not in PHOTO_CACHE:
-        PHOTO_WANTED[key] = min(PHOTO_WANTED.get(key, start), start)
+        rank = (0 if TOP_GAMES.search(title) else 1, start)
+        PHOTO_WANTED[key] = min(PHOTO_WANTED.get(key, rank), rank)
 
 
 def match_art(title, sub, sport, start=None):
@@ -332,7 +337,7 @@ def match_art(title, sub, sport, start=None):
     published = match_photo(parts[1], parts[3], parts[4], start)
     if published:
         return published
-    want_photo(parts[1], parts[3], parts[4], start, parts[5], sport)
+    want_photo(parts[1], parts[3], parts[4], start, parts[5], sport, title)
     try:
         import cards
     except Exception:
