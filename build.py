@@ -95,7 +95,29 @@ def filter_xmltv(url, want):
         c = re.search(r'channel="([^"]+)"', m.group(0))
         if c and c.group(1) in ids:
             progs.append("  " + m.group(0))
-    return chans, progs
+    return chans, close_gaps(progs)
+
+
+def when(stamp):
+    return datetime.strptime(stamp, "%Y%m%d%H%M%S %z")
+
+
+def close_gaps(progs, limit_hours=12):
+    """Some sources cut a programme off at midnight; stretch it to the next start."""
+    by_chan = {}
+    for i, p in enumerate(progs):
+        head = p[:p.index(">")]
+        st, sp, ch = (re.search(k + r'="([^"]+)"', head) for k in ("start", "stop", "channel"))
+        if st and sp and ch:
+            by_chan.setdefault(ch.group(1), []).append((when(st.group(1)), i, sp.group(1)))
+    for items in by_chan.values():
+        items.sort()
+        for (_, i, stop), (nxt, _, _) in zip(items, items[1:]):
+            gap = nxt - when(stop)
+            if timedelta(0) < gap <= timedelta(hours=limit_hours):
+                new_stop = nxt.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+                progs[i] = progs[i].replace(f'stop="{stop}"', f'stop="{new_stop}"', 1)
+    return progs
 
 
 def build_uk():
