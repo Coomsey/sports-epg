@@ -30,6 +30,7 @@ US_EXTRA_IDS = {
     "I211.65025.schedulesdirect.org",   # NFL RedZone
     "I392.76942.gracenote.com",         # beIN Sports US
     "I421.30189.schedulesdirect.org",   # Fox Sports Racing
+    "I353.14755.schedulesdirect.org",   # Bloomberg TV
     "I619.194412.schedulesdirect.org",  # NBC Sports Network
     "I419.63138.gracenote.com",         # NBC Sports Bay Area
     "I630.71465.gracenote.com",         # NBC Sports Boston
@@ -37,6 +38,9 @@ US_EXTRA_IDS = {
     "I25.183131.gracenote.com",         # Chicago Sports Network (was NBC Sports Chicago)
     "I424.32537.gracenote.com",         # Monumental Sports Network (was NBC Sports Washington)
 }
+FTA_BASE = "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/au"
+FTA_CITIES = ["Melbourne", "Sydney", "Brisbane", "Perth", "Adelaide"]
+FTA_DAYS = 5
 UK_MATCH = re.compile(r"sky\s*sports|tnt\s*sports", re.I)
 
 
@@ -88,6 +92,50 @@ def build_au():
     return chans, progs
 
 
+ART_BASE = "https://raw.githubusercontent.com/Coomsey/sports-epg/main/art"
+# slug: (label on the image, title keywords, colour 1, colour 2). First match wins.
+ART = {
+    "darts": ("Darts", r"\bdarts?\b", (150, 20, 30), (25, 10, 14)),
+    "cricket": ("Cricket", r"cricket|\btest\b|\bashes\b|\bbbl\b|big bash|\bt20\b|\bodi\b", (16, 110, 62), (6, 32, 26)),
+    "nfl": ("NFL", r"\bnfl\b|super bowl|redzone", (12, 44, 110), (120, 16, 28)),
+    "nba": ("NBA", r"\bnba\b|basketball|\bwnba\b|\bnbl\b", (214, 92, 20), (60, 18, 10)),
+    "f1": ("Formula 1", r"\bf1\b|formula (1|one)|grand prix", (200, 16, 24), (20, 20, 24)),
+    "motorsport": ("Motorsport", r"nascar|motogp|rally|supercars|indycar|motorsport|isle of man|speedway|superbike", (228, 120, 12), (30, 22, 20)),
+    "golf": ("Golf", r"golf|\bpga\b|ryder cup|solheim|\bliv\b|masters", (20, 120, 80), (10, 40, 56)),
+    "tennis": ("Tennis", r"tennis|\batp\b|\bwta\b|wimbledon|us open|australian open|roland", (178, 196, 30), (22, 70, 40)),
+    "rugby": ("Rugby", r"rugby|\bnrl\b|super league|six nations|premiership rugby", (22, 64, 120), (10, 18, 40)),
+    "afl": ("AFL", r"\bafl\b|aussie rules|\bfooty\b", (170, 22, 36), (20, 30, 90)),
+    "boxing": ("Boxing", r"boxing|fight night", (150, 16, 16), (16, 12, 12)),
+    "ufc": ("UFC", r"\bufc\b|\bmma\b|cage warriors", (190, 20, 20), (12, 12, 14)),
+    "wwe": ("Wrestling", r"\bwwe\b|\baew\b|wrestling", (130, 20, 150), (20, 10, 40)),
+    "baseball": ("Baseball", r"\bmlb\b|baseball", (16, 50, 120), (150, 20, 34)),
+    "hockey": ("Ice Hockey", r"\bnhl\b|hockey", (20, 110, 170), (10, 24, 50)),
+    "snooker": ("Snooker", r"snooker|\bpool\b", (14, 100, 70), (40, 14, 14)),
+    "cycling": ("Cycling", r"cycling|tour de france|giro|vuelta", (230, 180, 20), (60, 40, 10)),
+    "racing": ("Racing", r"racing|\braces\b", (90, 40, 130), (16, 14, 40)),
+    "football": ("Football", r"premier league|\bpl\b|\befl\b|football|soccer|champions league|uefa|\bfa cup\b|la liga|serie a|bundesliga|\bmls\b|ligue 1|carabao|\bspfl\b|a-league|saturday|goals", (56, 20, 120), (12, 80, 110)),
+    "news": ("Sports News", r"\bnews\b|sportscenter|first take|get up", (24, 60, 130), (10, 16, 36)),
+    "sport": ("Live Sport", None, (30, 60, 120), (14, 16, 30)),
+}
+NO_FALLBACK_ART = {"HBO.us", "HBO2.us", "TNT.us", "USANetwork.us", "I247.11867.schedulesdirect.org"}
+
+
+def add_art(progs):
+    """Give programmes that have no picture a header image for their sport."""
+    for i, p in enumerate(progs):
+        if "<icon" in p:
+            continue
+        ch = re.search(r'channel="([^"]+)"', p)
+        title = " ".join(re.findall(r"<(?:sub-)?title[^>]*>([^<]*)", p)).lower()
+        slug = next((k for k, v in ART.items() if v[1] and re.search(v[1], title)), None)
+        if not slug:
+            if ch and ch.group(1) in NO_FALLBACK_ART:
+                continue
+            slug = "sport"
+        progs[i] = p.replace("</programme>", f'<icon src="{ART_BASE}/{slug}.jpg"/></programme>')
+    return progs
+
+
 def filter_xmltv(url, want):
     """Copy the channels (and their programmes) for which want(id, element_text) is true."""
     xml = gzip.decompress(get(url)).decode("utf-8")
@@ -101,7 +149,7 @@ def filter_xmltv(url, want):
         c = re.search(r'channel="([^"]+)"', m.group(0))
         if c and c.group(1) in ids:
             progs.append("  " + m.group(0))
-    return chans, close_gaps(progs)
+    return chans, add_art(close_gaps(progs))
 
 
 def when(stamp):
@@ -138,9 +186,45 @@ def build_us_extra():
     return filter_xmltv(US_EXTRA_URL, lambda i, t: i in US_EXTRA_IDS)
 
 
+def build_au_fta():
+    """Australian free-to-air channels for the five big cities."""
+    wanted = re.compile(r"^mjh-(seven|7two|7mate|7flix|channel-9|gem|go|life|rush|abc|10|10bold|10peach|10shake|sbs|c31|7bravo-fast|racing-fast|al-jazeera|bbc-news|redbull-tv)(-|$)")
+    skip = re.compile(r"^mjh-(10-|abc-90|sbs-(sb0|sbs-|france|euro|sysdata))")
+    limit = datetime.now(timezone.utc) + timedelta(days=FTA_DAYS)
+    seen, per_city = {}, []
+    for city in FTA_CITIES:
+        try:
+            xml = gzip.decompress(get(f"{FTA_BASE}/{city}/epg.xml.gz")).decode("utf-8")
+        except Exception as e:
+            print(f"skip {city}: {e}", file=sys.stderr)
+            continue
+        per_city.append((city, xml))
+        for cid in re.findall(r'<channel id="([^"]+)"', xml):
+            seen.setdefault(cid, set()).add(city)
+    chans, progs, done = [], [], set()
+    for city, xml in per_city:
+        ids = set()
+        for m in re.finditer(r'<channel id="([^"]+)">\s*<display-name[^>]*>([^<]*)</display-name>', xml):
+            cid, name = m.groups()
+            if cid in done or not wanted.match(cid) or skip.match(cid):
+                continue
+            if len(seen[cid]) < len(per_city):
+                name = f"{name} {city}"
+            ids.add(cid)
+            chans.append(f'  <channel id="{cid}"><display-name>{name}</display-name></channel>')
+        for m in re.finditer(r"<programme [^>]*>.*?</programme>", xml, re.S):
+            head = m.group(0)[:m.group(0).index(">")]
+            c = re.search(r'channel="([^"]+)"', head)
+            st = re.search(r'start="([^"]+)"', head)
+            if c and c.group(1) in ids and st and when(st.group(1)) <= limit:
+                progs.append("  " + m.group(0))
+        done |= ids
+    return chans, progs
+
+
 def main():
     chans, progs, ok = [], [], 0
-    for name, fn in (("AU", build_au), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra)):
+    for name, fn in (("AU", build_au), ("AU free-to-air", build_au_fta), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra)):
         try:
             c, p = fn()
             print(f"{name}: {len(c)} channels, {len(p)} programmes")
