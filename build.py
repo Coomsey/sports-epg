@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds epg.xml: Australian Fox Sports channels + UK Sky Sports / TNT Sports."""
-import gzip, json, re, sys, urllib.request
+import gzip, json, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 from xml.sax.saxutils import escape
 
@@ -17,8 +17,14 @@ UK_MATCH = re.compile(r"sky\s*sports|tnt\s*sports", re.I)
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "sports-epg"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except Exception:
+            if attempt == 4:
+                raise
+            time.sleep(5 * (attempt + 1))
 
 
 def ts(ms):
