@@ -203,6 +203,7 @@ def match_up(title, sub, allow_at=False):
     top = unescape(title or "")
     live = bool(re.match(r"live\b", top, re.I))
     top = re.sub(r"^live\b[:\s]*", "", top, flags=re.I).strip() or "Live"
+    top = re.sub(r"\s*:\s*[^:]*\s(?:v|vs\.?|@|at)\s.*$", "", top, flags=re.I).strip() or top
     return top, home, sep, away, foot[:48], live
 
 
