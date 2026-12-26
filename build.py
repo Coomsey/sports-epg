@@ -15,7 +15,7 @@ AU_CHANNELS = [
 US_IDS = {
     "ESPN.us", "ESPNNews.us", "foxsports1.us", "foxsports2.us", "NFLNetwork.us",
     "GolfChannel.us", "MLBNetwork.us", "CBSSportsNetwork.us", "BigTenNetwork.us",
-    "TNT.us", "USANetwork.us",
+    "TNT.us", "USANetwork.us", "HBO.us", "HBO2.us",
 }
 US_EXTRA_URL = "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml.gz"
 US_EXTRA_IDS = {
