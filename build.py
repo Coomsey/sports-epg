@@ -30,6 +30,12 @@ US_EXTRA_IDS = {
     "I211.65025.schedulesdirect.org",   # NFL RedZone
     "I392.76942.gracenote.com",         # beIN Sports US
     "I421.30189.schedulesdirect.org",   # Fox Sports Racing
+    "I619.194412.schedulesdirect.org",  # NBC Sports Network
+    "I419.63138.gracenote.com",         # NBC Sports Bay Area
+    "I630.71465.gracenote.com",         # NBC Sports Boston
+    "I438.73565.gracenote.com",         # NBC Sports California
+    "I25.183131.gracenote.com",         # Chicago Sports Network (was NBC Sports Chicago)
+    "I424.32537.gracenote.com",         # Monumental Sports Network (was NBC Sports Washington)
 }
 UK_MATCH = re.compile(r"sky\s*sports|tnt\s*sports", re.I)
 
