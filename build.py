@@ -239,6 +239,8 @@ SEARCH_NAMES = {
     "newcastle": "Newcastle United", "west ham": "West Ham United", "leeds": "Leeds United",
     "man utd": "Manchester United", "man city": "Manchester City", "nottm forest": "Nottingham Forest",
     "leicester": "Leicester City", "psg": "Paris SG", "atletico madrid": "Atletico Madrid",
+    "hearts": "Heart of Midlothian", "hibs": "Hibernian", "sheff utd": "Sheffield United",
+    "sheff wed": "Sheffield Wednesday", "qpr": "Queens Park Rangers", "west brom": "West Bromwich Albion",
 }
 
 
@@ -267,7 +269,7 @@ LEAGUE_FILES = [  # how the listing names a competition -> how TheSportsDB names
     (r"champions league", ["UEFA_Champions_League"]),
     (r"europa", ["UEFA_Europa_League"]),
     (r"\befl\b|championship", ["English_League_Championship", "English_League_1", "English_League_2"]),
-    (r"spfl|scottish", ["Scottish_Premiership"]),
+    (r"spfl|scottish", ["Scottish_Premiership", "Scottish_Premier_League"]),
     (r"fa cup", ["FA_Cup"]),
 ]
 
