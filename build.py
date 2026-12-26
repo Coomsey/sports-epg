@@ -747,8 +747,6 @@ def widget_label(title, sub):
     label = re.sub(r"\s+\d{1,2}\.\d{2}(\.\d{2,4})?\b.*$", "", label)
     label = re.sub(r"\s+\d+\s*mins?\b.*$", "", label, flags=re.I)
     label = re.sub(r"^(19|20)\d\d\s+R\d+\s+", "", label)
-    if len(label) > 26 and " - " in label:
-        label = label.split(" - ")[0]
     if len(label) > 26 and ": " in label and len(label.split(": ", 1)[1]) >= 8:
         label = label.split(": ", 1)[1]
     return label.strip() or name, 1 if live else 0
