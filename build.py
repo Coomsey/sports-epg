@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Builds epg.xml: Australian Fox Sports + UK Sky Sports / TNT Sports + US sports channels."""
 import gzip, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import headers
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from xml.sax.saxutils import escape
@@ -100,13 +101,15 @@ ART = {
     "darts": ("Darts", r"\bdarts?\b", (150, 20, 30), (25, 10, 14)),
     "cricket": ("Cricket", r"cricket|\btest\b|\bashes\b|\bbbl\b|big bash|\bt20\b|\bodi\b", (16, 110, 62), (6, 32, 26)),
     "nfl": ("NFL", r"\bnfl\b|super bowl|redzone", (12, 44, 110), (120, 16, 28)),
-    "nba": ("NBA", r"\bnba\b|basketball|\bwnba\b|\bnbl\b", (214, 92, 20), (60, 18, 10)),
+    "nba": ("NBA", r"\bnba\b", (214, 92, 20), (60, 18, 10)),
+    "basketball": ("Basketball", r"basketball|\bwnba\b|\bnbl\b|\bwnbl\b|\bncaab\b", (226, 110, 30), (40, 20, 60)),
     "f1": ("Formula 1", r"\bf1\b|formula (1|one)|grand prix", (200, 16, 24), (20, 20, 24)),
     "motorsport": ("Motorsport", r"nascar|motogp|rally|supercars|indycar|motorsport|isle of man|speedway|superbike", (228, 120, 12), (30, 22, 20)),
     "golf": ("Golf", r"golf|\bpga\b|ryder cup|solheim|\bliv\b|masters", (20, 120, 80), (10, 40, 56)),
     "tennis": ("Tennis", r"tennis|\batp\b|\bwta\b|wimbledon|us open|australian open|roland", (178, 196, 30), (22, 70, 40)),
-    "rugby": ("Rugby", r"rugby|\bnrl\b|super league|six nations|premiership rugby", (22, 64, 120), (10, 18, 40)),
-    "afl": ("AFL", r"\bafl\b|aussie rules|\bfooty\b", (170, 22, 36), (20, 30, 90)),
+    "rugbyleague": ("Rugby League", r"\bnrl\b|rugby league|state of origin|super league", (40, 140, 60), (10, 30, 40)),
+    "rugby": ("Rugby", r"rugby|six nations|premiership rugby", (22, 64, 120), (10, 18, 40)),
+    "afl": ("AFL", r"\bafl\b|\baflw\b|\bvfl\b|aussie rules|\bfooty\b", (170, 22, 36), (20, 30, 90)),
     "boxing": ("Boxing", r"boxing|fight night", (150, 16, 16), (16, 12, 12)),
     "ufc": ("UFC", r"\bufc\b|\bmma\b|cage warriors", (190, 20, 20), (12, 12, 14)),
     "wwe": ("Wrestling", r"\bwwe\b|\baew\b|wrestling", (130, 20, 150), (20, 10, 40)),
@@ -115,8 +118,8 @@ ART = {
     "snooker": ("Snooker", r"snooker|\bpool\b", (14, 100, 70), (40, 14, 14)),
     "cycling": ("Cycling", r"cycling|tour de france|giro|vuelta", (230, 180, 20), (60, 40, 10)),
     "racing": ("Racing", r"racing|\braces\b", (90, 40, 130), (16, 14, 40)),
-    "bowls": ("Bowls", r"\\bbowls\\b", (20, 110, 90), (14, 30, 40)),
-    "collegefootball": ("College\nFootball", r"college football|\\bncaa\\b|bowl game", (120, 30, 30), (20, 30, 70)),
+    "bowls": ("Bowls", r"\bbowls\b", (20, 110, 90), (14, 30, 40)),
+    "collegefootball": ("College\nFootball", r"college football|\bncaaf?\b|bowl game", (120, 30, 30), (20, 30, 70)),
     "football": ("Football", r"premier league|\bpl\b|\befl\b|football|soccer|champions league|uefa|\bfa cup\b|la liga|serie a|bundesliga|\bmls\b|ligue 1|carabao|\bspfl\b|a-league|saturday|goals", (56, 20, 120), (12, 80, 110)),
     "news": ("Sports News", r"\bnews\b|sportscenter|first take|get up", (24, 60, 130), (10, 16, 36)),
     "sport": ("Live Sport", None, (30, 60, 120), (14, 16, 30)),
@@ -153,7 +156,7 @@ def remember_fox_photos(progs):
         FOX_PHOTOS.append((when(st.group(1)), when(sp.group(1)), sport_of(title), words(title), ic.group(1)))
 
 
-def fox_photo(start, stop, sport, title_words):
+def fox_photo(start, stop, sport, title_words, same_time_only=False):
     """A Fox photo for the same sport: the same event if it is on at the same time,
     else the most-used photo of that sport whose programme name shares a word with this one."""
     best, best_score, usual = None, 0, {}
@@ -168,7 +171,7 @@ def fox_photo(start, stop, sport, title_words):
             score = shared + (2 if same_sport else 0)
             if score > best_score and (shared >= 2 or (same_sport and shared)):
                 best, best_score = image, score
-    if best:
+    if best or same_time_only:
         return best
     return max(usual, key=lambda k: tuple(usual[k])) if usual else None
 
@@ -180,10 +183,11 @@ TRAIL = re.compile(
     r"|\b(?:highlights?|hlts|review|60mins|day \d|ko \d|generic)\b).*$", re.I)
 
 
-def match_up(title, sub):
+def match_up(title, sub, allow_at=False):
     """Split 'Arsenal v Chelsea 26.12' into the two sides and what is left over."""
     text = unescape(sub or "")
-    m = re.search(r"^(.*?)\s+(v|vs|vs\.|@)\s+(.+)$", text, re.I)
+    seps = r"v|vs|vs\.|@|at" if allow_at else r"v|vs|vs\.|@"
+    m = re.search(rf"^(.*?)\s+({seps})\s+(.+)$", text, re.I)
     if not m:
         return None
     home = re.split(r"[:\u2013]|\s-\s", m.group(1))[-1].strip()
@@ -195,7 +199,7 @@ def match_up(title, sub):
     for side in (home, away):
         if not (2 <= len(side) <= 28) or len(side.split()) > 4 or not re.search(r"[A-Za-z]", side):
             return None
-    sep = "at" if m.group(2) == "@" else "v"
+    sep = "at" if m.group(2).lower() in ("@", "at") else "v"
     top = unescape(title or "")
     live = bool(re.match(r"live\b", top, re.I))
     top = re.sub(r"^live\b[:\s]*", "", top, flags=re.I).strip() or "Live"
@@ -397,8 +401,9 @@ def relay(picture):
 
 
 def match_art(title, sub, sport, start=None):
-    """A published match picture if there is one; else draw (once) a header naming both sides."""
-    parts = match_up(title, sub)
+    """A published match picture if there is one; else a drawn header with both clubs' logos;
+    else a drawn header naming both sides."""
+    parts = match_up(title, sub, allow_at=bool(sport))
     if not parts:
         return None
     published = match_photo(parts[1], parts[3], parts[4], start)
@@ -410,6 +415,20 @@ def match_art(title, sub, sport, start=None):
     except Exception:
         return None
     slug = sport or "sport"
+    game = headers.find_game(f"{title} {sub}", parts[1], parts[3], start)
+    if game:
+        home, away = game
+        l1, l2 = headers.logo(home["logo"]), headers.logo(away["logo"])
+        if l1 is not None and l2 is not None:
+            top, _, sep, _, foot, live = parts
+            names = (home["short"] or parts[1], away["short"] or parts[3])
+            name = cards.logo_name(slug, top, names[0], sep, names[1], foot, live, home["logo"], away["logo"])
+            path = os.path.join(MATCH_DIR, name)
+            if not os.path.exists(path):
+                os.makedirs(MATCH_DIR, exist_ok=True)
+                cards.logo_card(path, top, names[0], sep, names[1], foot, live, l1, l2, ART[slug][2], ART[slug][3])
+            MATCH_USED.add(name)
+            return f"{ART_BASE}/match/{name}"
     name = cards.match_name(slug, *parts)
     path = os.path.join(MATCH_DIR, name)
     if not os.path.exists(path):
@@ -417,6 +436,96 @@ def match_art(title, sub, sport, start=None):
         cards.match_card(path, *parts, ART[slug][2], ART[slug][3])
     MATCH_USED.add(name)
     return f"{ART_BASE}/match/{name}"
+
+
+SHOW_COUNTS = {}  # how often each programme name is on the UK channels in this build
+SPORT_LABELS = {re.sub(r"\s+", " ", v[0].lower()) for v in ART.values()}
+
+
+def count_shows(progs):
+    for p in progs:
+        ch = re.search(r'channel="([^"]+)"', p)
+        tm = re.search(r"<title[^>]*>([^<]*)", p)
+        if ch and tm and ch.group(1).lower().endswith(".uk"):
+            key = headers.show_key(tm.group(1))
+            SHOW_COUNTS[key] = SHOW_COUNTS.get(key, 0) + 1
+
+
+def kicker(channel):
+    c = channel.lower()
+    if "tnt" in c:
+        return "TNT Sports"
+    return "Sky Sports News" if "news" in c else "Sky Sports"
+
+
+def show_art(title, channel, sport):
+    """A header for a studio show or other repeated programme: TVmaze artwork, else a drawn title card."""
+    clean = re.sub(r"^live\b[:\s]*", "", unescape(title), flags=re.I).strip()
+    key = headers.show_key(title)
+    if not clean or SHOW_COUNTS.get(key, 0) < 2 or clean.lower() in SPORT_LABELS:
+        return None
+    pic = headers.show_picture(title)
+    if pic:
+        return relay(pic)
+    try:
+        import cards
+    except Exception:
+        return None
+    slug = sport or sport_of(re.sub(r"(sky|sports|tnt)", r" \1 ", channel.lower())) or "sport"
+    if slug == "news":
+        slug = "sport"
+    k = kicker(channel)
+    name = cards.show_name(k, clean, ART[slug][2], ART[slug][3])
+    path = os.path.join(MATCH_DIR, name)
+    if not os.path.exists(path):
+        os.makedirs(MATCH_DIR, exist_ok=True)
+        cards.show_card(path, k, clean, ART[slug][2], ART[slug][3])
+    MATCH_USED.add(name)
+    return f"{ART_BASE}/match/{name}"
+
+
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]")
+TAG = re.compile(r"\s*\[(?:[A-Za-z0-9 .'&;-]{2,24})\]")
+
+
+def tidy(progs):
+    """Take the emoji and [NBA]-style tags out of listings that carry them."""
+    out = []
+    for p in progs:
+        if EMOJI.search(p) or TAG.search(p):
+            p = re.sub(r"(<(title|sub-title|desc)[^>]*>)([^<]*)(</\2>)",
+                       lambda m: m.group(1) + " ".join(TAG.sub("", EMOJI.sub("", m.group(3))).split()) + m.group(4), p)
+        out.append(p)
+    return out
+
+
+KEEP_ICON = {"FS1", "SP2", "FAF"}  # Fox Cricket, Fox League and Fox Footy already name both teams
+
+
+def fixture_headers(progs):
+    """Give every game (any channel) a header for that exact fixture, in place of a general picture."""
+    changed = 0
+    for i, p in enumerate(progs):
+        if "<icon" not in p:
+            continue
+        ch = re.search(r'channel="([^"]+)"', p)
+        if not ch or ch.group(1) in KEEP_ICON or "/Coomsey/sports-epg/" in p:
+            continue
+        tm = re.search(r"<title[^>]*>([^<]*)", p)
+        sm = re.search(r"<sub-title[^>]*>([^<]*)", p)
+        if not sm:
+            continue
+        title = f"{tm.group(1) if tm else ''} {sm.group(1)}".lower()
+        sport = sport_of(title)
+        if not sport or sport == "news":
+            continue
+        st = re.search(r'start="([^"]+)"', p)
+        image = match_art(tm.group(1) if tm else "", sm.group(1), sport, when(st.group(1)) if st else None)
+        if image:
+            progs[i] = re.sub(r'<icon src="[^"]*"\s*/>', f'<icon src="{escape(image, {chr(34): "&quot;"})}"/>', p, count=1)
+            changed += 1
+    print(f"fixture headers: {changed} games")
+    return progs
 
 
 def prune_match_art():
@@ -440,6 +549,11 @@ def add_art(progs):
         sm = re.search(r"<sub-title[^>]*>([^<]*)", p)
         image = match_art(tm.group(1) if tm else "", sm.group(1) if sm else "", sport,
                           when(st.group(1)) if st else None)
+        uk = bool(ch) and ch.group(1).lower().endswith(".uk")
+        if not image and uk and st and sp and sport != "news":
+            image = fox_photo(when(st.group(1)), when(sp.group(1)), sport, words(title), same_time_only=True)
+        if not image and uk and tm:
+            image = show_art(tm.group(1), ch.group(1), sport)
         if not image and st and sp and sport != "news":
             image = fox_photo(when(st.group(1)), when(sp.group(1)), sport, words(title))
         if not image:
@@ -463,6 +577,8 @@ def filter_xmltv(url, want):
         c = re.search(r'channel="([^"]+)"', m.group(0))
         if c and c.group(1) in ids:
             progs.append("  " + m.group(0))
+    progs = tidy(progs)
+    count_shows(progs)
     return chans, add_art(close_gaps(progs))
 
 
@@ -539,6 +655,7 @@ def build_au_fta():
 def main():
     chans, progs, ok = [], [], 0
     load_match_photos()
+    headers.load_shows()
     for name, fn in (("AU", build_au), ("AU free-to-air", build_au_fta), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra)):
         try:
             c, p = fn()
@@ -551,10 +668,12 @@ def main():
             print(f"{name} failed: {e}", file=sys.stderr)
     if not ok:
         sys.exit("no guide data fetched; keeping the previous file")
+    progs = fixture_headers(progs)
     out = ('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="sports-epg">\n'
            + "\n".join(chans) + "\n" + "\n".join(progs) + "\n</tv>\n")
     prune_match_art()
     find_more_match_photos()
+    headers.find_shows()
     with open("epg.xml", "w", encoding="utf-8") as f:
         f.write(out)
     with gzip.open("epg.xml.gz", "wb") as f:
