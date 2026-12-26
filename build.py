@@ -735,6 +735,25 @@ def channel_logos(chans):
     return out
 
 
+WIDGET_FIXTURE = re.compile(r"\s(v|vs\.?|at|@)\s", re.I)
+
+
+def widget_label(title, sub):
+    """A programme's name for the widget: the game when the listing names one, else the title, without
+    'Live', dates, round numbers or a series name in front."""
+    live = bool(re.match(r"live\b", title, re.I))
+    name = re.sub(r"^live\b[:\s]*", "", title, flags=re.I).strip() or title
+    label = sub if sub and WIDGET_FIXTURE.search(sub) and sub not in name else name
+    label = re.sub(r"\s+\d{1,2}\.\d{2}(\.\d{2,4})?\b.*$", "", label)
+    label = re.sub(r"\s+\d+\s*mins?\b.*$", "", label, flags=re.I)
+    label = re.sub(r"^(19|20)\d\d\s+R\d+\s+", "", label)
+    if len(label) > 26 and " - " in label:
+        label = label.split(" - ")[0]
+    if len(label) > 26 and ": " in label and len(label.split(": ", 1)[1]) >= 8:
+        label = label.split(": ", 1)[1]
+    return label.strip() or name, 1 if live else 0
+
+
 def now_next(chans, progs, hours=20):
     """A small file for the phone widget: each channel's name, logo and its programmes from now on."""
     now = datetime.now(timezone.utc)
@@ -751,8 +770,8 @@ def now_next(chans, progs, hours=20):
             continue
         tm = re.search(r"<title[^>]*>([^<]*)", p)
         sm = re.search(r"<sub-title[^>]*>([^<]*)", p)
-        shows.setdefault(ch.group(1), []).append(
-            [int(a.timestamp()), int(b.timestamp()), unescape(tm.group(1) if tm else ""), unescape(sm.group(1) if sm else "")])
+        label, live = widget_label(unescape(tm.group(1) if tm else ""), unescape(sm.group(1) if sm else ""))
+        shows.setdefault(ch.group(1), []).append([int(a.timestamp()), int(b.timestamp()), label, live])
     out = []
     for c in chans:
         cid = re.search(r'<channel id="([^"]+)"', c).group(1)
