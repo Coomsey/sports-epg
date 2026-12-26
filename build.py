@@ -261,6 +261,35 @@ def load_match_photos():
             MATCH_PHOTOS.append((date, team_words(home), team_words(away), pic))
 
 
+WANTED_TITLES = {}
+LEAGUE_FILES = [  # how the listing names a competition -> how TheSportsDB names its files
+    (r"premier league|super sunday|\bsnf\b|\bmnf\b|friday night football", ["English_Premier_League"]),
+    (r"champions league", ["UEFA_Champions_League"]),
+    (r"europa", ["UEFA_Europa_League"]),
+    (r"\befl\b|championship", ["English_League_Championship", "English_League_1", "English_League_2"]),
+    (r"spfl|scottish", ["Scottish_Premiership"]),
+    (r"fa cup", ["FA_Cup"]),
+]
+
+
+def exact_fixture(title, names, date):
+    """Second try: ask for the fixture by its exact file name, which the plain search can miss."""
+    day = datetime.strptime(date, "%Y-%m-%d").date()
+    for pattern, leagues in LEAGUE_FILES:
+        if not re.search(pattern, title, re.I):
+            continue
+        for league in leagues:
+            for shift in (0, -1, 1):
+                name = f"{league}_{day + timedelta(days=shift)}_{names[0]}_vs_{names[1]}".replace(" ", "_")
+                time.sleep(3)
+                events = tsdb(f"searchfilename.php?e={urllib.parse.quote(name)}").get("event") or []
+                for ev in events:
+                    print(f"   exact: {ev.get('strEvent')} on {ev.get('dateEvent')}, picture: {bool(ev.get('strThumb'))}")
+                    return ev.get("strThumb") or ev.get("strBanner") or ev.get("strPoster") or ""
+        break
+    return ""
+
+
 def find_more_match_photos():
     """Look up a few of the matches that have no picture yet; the rest wait for the next build."""
     today = datetime.now(timezone.utc).date()
@@ -287,6 +316,12 @@ def find_more_match_photos():
             print(f"   result: {ev.get('strEvent')} on {ev.get('dateEvent')}, picture: {bool(ev.get('strThumb'))}")
             if apart <= 1:  # the listing and the service can differ by a day (time zones)
                 pic = ev.get("strThumb") or ev.get("strBanner") or ev.get("strPoster") or ""
+                break
+        if not pic:
+            try:
+                pic = exact_fixture(WANTED_TITLES.get(key, ""), names, date)
+            except Exception as e:
+                print(f"match pictures: {home} v {away}: {e}", file=sys.stderr)
                 break
         PHOTO_CACHE[key] = pic
         found += bool(pic)
@@ -335,6 +370,7 @@ def want_photo(home, away, foot, start, live, sport, title=""):
     if key not in PHOTO_CACHE:
         rank = (0 if TOP_GAMES.search(title) else 1, start)
         PHOTO_WANTED[key] = min(PHOTO_WANTED.get(key, rank), rank)
+        WANTED_TITLES[key] = title
 
 
 def match_art(title, sub, sport, start=None):
