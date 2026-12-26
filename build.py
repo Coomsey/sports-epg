@@ -89,6 +89,7 @@ def build_au():
                 p.append(f'    <icon src="{escape(ev["imageUrl"], {chr(34): "&quot;"})}"/>')
             p.append("  </programme>")
             progs.append("\n".join(p))
+    remember_fox_photos(progs)
     return chans, progs
 
 
@@ -113,6 +114,8 @@ ART = {
     "snooker": ("Snooker", r"snooker|\bpool\b", (14, 100, 70), (40, 14, 14)),
     "cycling": ("Cycling", r"cycling|tour de france|giro|vuelta", (230, 180, 20), (60, 40, 10)),
     "racing": ("Racing", r"racing|\braces\b", (90, 40, 130), (16, 14, 40)),
+    "bowls": ("Bowls", r"\\bbowls\\b", (20, 110, 90), (14, 30, 40)),
+    "collegefootball": ("College\nFootball", r"college football|\\bncaa\\b|bowl game", (120, 30, 30), (20, 30, 70)),
     "football": ("Football", r"premier league|\bpl\b|\befl\b|football|soccer|champions league|uefa|\bfa cup\b|la liga|serie a|bundesliga|\bmls\b|ligue 1|carabao|\bspfl\b|a-league|saturday|goals", (56, 20, 120), (12, 80, 110)),
     "news": ("Sports News", r"\bnews\b|sportscenter|first take|get up", (24, 60, 130), (10, 16, 36)),
     "sport": ("Live Sport", None, (30, 60, 120), (14, 16, 30)),
@@ -120,19 +123,72 @@ ART = {
 NO_FALLBACK_ART = {"HBO.us", "HBO2.us", "TNT.us", "USANetwork.us", "I247.11867.schedulesdirect.org"}
 
 
+FOX_PHOTOS = []  # (start, stop, sport, title words, image) for Fox programmes, filled by build_au
+STOP_WORDS = {
+    "live", "the", "and", "day", "of", "v", "vs", "at", "in", "a", "test", "s1", "s2", "s3", "new",
+    "highlights", "football", "league", "premier", "cricket", "world", "tour", "open", "championship",
+    "sports", "sport", "sky", "tnt", "fox", "best", "classic", "mini", "game", "games", "week", "night",
+    "session", "final", "round", "international", "women's", "men's", "cup", "get",
+}
+
+
+def sport_of(title):
+    return next((k for k, v in ART.items() if v[1] and re.search(v[1], title)), None)
+
+
+def words(title):
+    return {w for w in re.findall(r"[a-z0-9']+", title) if len(w) > 2 and w not in STOP_WORDS}
+
+
+def remember_fox_photos(progs):
+    for p in progs:
+        ic = re.search(r'<icon src="([^"]+)"', p)
+        st, sp = re.search(r'start="([^"]+)"', p), re.search(r'stop="([^"]+)"', p)
+        if not ic or "placeholder" in ic.group(1) or not st or not sp:
+            continue
+        if 'channel="FSN"' in p:  # Fox Sports News artwork is channel branding, not a sport photo
+            continue
+        title = " ".join(re.findall(r"<(?:sub-)?title[^>]*>([^<]*)", p)).lower()
+        FOX_PHOTOS.append((when(st.group(1)), when(sp.group(1)), sport_of(title), words(title), ic.group(1)))
+
+
+def fox_photo(start, stop, sport, title_words):
+    """A Fox photo for the same sport: the same event if it is on at the same time,
+    else the most-used photo of that sport whose programme name shares a word with this one."""
+    best, best_score, usual = None, 0, {}
+    for f_start, f_stop, f_sport, f_words, image in FOX_PHOTOS:
+        same_sport = bool(sport) and f_sport == sport
+        shared = len(title_words & f_words)
+        if same_sport and shared:
+            hits = usual.setdefault(image, [0, 0])
+            hits[0] = max(hits[0], shared)
+            hits[1] += 1
+        if f_start < stop and start < f_stop:
+            score = shared + (2 if same_sport else 0)
+            if score > best_score and (shared >= 2 or (same_sport and shared)):
+                best, best_score = image, score
+    if best:
+        return best
+    return max(usual, key=lambda k: tuple(usual[k])) if usual else None
+
+
 def add_art(progs):
-    """Give programmes that have no picture a header image for their sport."""
+    """Give programmes that have no picture a Fox photo of the same sport, or a header card."""
     for i, p in enumerate(progs):
         if "<icon" in p:
             continue
         ch = re.search(r'channel="([^"]+)"', p)
         title = " ".join(re.findall(r"<(?:sub-)?title[^>]*>([^<]*)", p)).lower()
-        slug = next((k for k, v in ART.items() if v[1] and re.search(v[1], title)), None)
-        if not slug:
-            if ch and ch.group(1) in NO_FALLBACK_ART:
+        sport = sport_of(title)
+        st, sp = re.search(r'start="([^"]+)"', p), re.search(r'stop="([^"]+)"', p)
+        image = None
+        if st and sp and sport != "news":
+            image = fox_photo(when(st.group(1)), when(sp.group(1)), sport, words(title))
+        if not image:
+            if not sport and ch and ch.group(1) in NO_FALLBACK_ART:
                 continue
-            slug = "sport"
-        progs[i] = p.replace("</programme>", f'<icon src="{ART_BASE}/{slug}.jpg"/></programme>')
+            image = f"{ART_BASE}/{sport or 'sport'}.jpg"
+        progs[i] = p.replace("</programme>", f'<icon src="{escape(image, {chr(34): "&quot;"})}"/></programme>')
     return progs
 
 
