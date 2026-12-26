@@ -279,7 +279,13 @@ def find_more_match_photos():
             break  # most likely the request limit; try again next build
         pic = ""
         for ev in events:
-            if ev.get("dateEvent") == date:
+            try:
+                apart = abs((datetime.strptime(ev.get("dateEvent") or "", "%Y-%m-%d")
+                             - datetime.strptime(date, "%Y-%m-%d")).days)
+            except ValueError:
+                continue
+            print(f"   result: {ev.get('strEvent')} on {ev.get('dateEvent')}, picture: {bool(ev.get('strThumb'))}")
+            if apart <= 1:  # the listing and the service can differ by a day (time zones)
                 pic = ev.get("strThumb") or ev.get("strBanner") or ev.get("strPoster") or ""
                 break
         PHOTO_CACHE[key] = pic
@@ -306,8 +312,10 @@ def match_photo(home, away, foot, start):
         except ValueError:
             continue
         if dm:
-            if (when_played.day, when_played.month) == (int(dm.group(1)), int(dm.group(2))):
-                return pic
+            for shift in (0, -1, 1):
+                d = when_played + timedelta(days=shift)
+                if (d.day, d.month) == (int(dm.group(1)), int(dm.group(2))):
+                    return pic
         elif start and abs((start.date() - when_played).days) <= 1:
             return pic
     return None
