@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds epg.xml: Australian Fox Sports channels + UK Sky Sports / TNT Sports."""
+"""Builds epg.xml: Australian Fox Sports + UK Sky Sports / TNT Sports + US sports channels."""
 import gzip, json, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 from xml.sax.saxutils import escape
@@ -12,6 +12,25 @@ AU_CHANNELS = [
     ("SPS", "Fox Sports 506"), ("FSS", "Fox Sports 507"), ("ESP", "ESPN"),
     ("ES2", "ESPN2"), ("RTV", "Racing.com"), ("UFC", "Main Event UFC"),
 ]
+US_IDS = {
+    "ESPN.us", "ESPNNews.us", "foxsports1.us", "foxsports2.us", "NFLNetwork.us",
+    "GolfChannel.us", "MLBNetwork.us", "CBSSportsNetwork.us", "BigTenNetwork.us",
+    "TNT.us", "USANetwork.us",
+}
+US_EXTRA_URL = "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml.gz"
+US_EXTRA_IDS = {
+    "I209.12444.schedulesdirect.org",   # ESPN 2
+    "I208.45654.schedulesdirect.org",   # ESPNU
+    "I611.89535.schedulesdirect.org",   # SEC Network
+    "I612.111871.schedulesdirect.org",  # ACC Network
+    "I216.32281.schedulesdirect.org",   # NBA TV
+    "I215.58690.schedulesdirect.org",   # NHL Network
+    "I217.33395.schedulesdirect.org",   # Tennis Channel
+    "I247.11867.schedulesdirect.org",   # TBS
+    "I211.65025.schedulesdirect.org",   # NFL RedZone
+    "I392.76942.gracenote.com",         # beIN Sports US
+    "I421.30189.schedulesdirect.org",   # Fox Sports Racing
+}
 UK_MATCH = re.compile(r"sky\s*sports|tnt\s*sports", re.I)
 
 
@@ -63,11 +82,12 @@ def build_au():
     return chans, progs
 
 
-def build_uk():
-    xml = gzip.decompress(get(UK_URL)).decode("utf-8")
+def filter_xmltv(url, want):
+    """Copy the channels (and their programmes) for which want(id, element_text) is true."""
+    xml = gzip.decompress(get(url)).decode("utf-8")
     chans, ids = [], set()
     for m in re.finditer(r'<channel id="([^"]+)">.*?</channel>', xml, re.S):
-        if m.group(1).lower().endswith(".uk") and UK_MATCH.search(m.group(0)):
+        if want(m.group(1), m.group(0)):
             ids.add(m.group(1))
             chans.append("  " + m.group(0))
     progs = []
@@ -78,9 +98,21 @@ def build_uk():
     return chans, progs
 
 
+def build_uk():
+    return filter_xmltv(UK_URL, lambda i, t: i.lower().endswith(".uk") and bool(UK_MATCH.search(t)))
+
+
+def build_us():
+    return filter_xmltv(UK_URL, lambda i, t: i in US_IDS)
+
+
+def build_us_extra():
+    return filter_xmltv(US_EXTRA_URL, lambda i, t: i in US_EXTRA_IDS)
+
+
 def main():
     chans, progs, ok = [], [], 0
-    for name, fn in (("AU", build_au), ("UK", build_uk)):
+    for name, fn in (("AU", build_au), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra)):
         try:
             c, p = fn()
             print(f"{name}: {len(c)} channels, {len(p)} programmes")
