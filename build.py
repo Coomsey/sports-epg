@@ -318,7 +318,7 @@ TOP_GAMES = re.compile(r"premier league|champions league|super sunday|\bsnf\b|\b
 
 def want_photo(home, away, foot, start, live, sport, title=""):
     """Queue a live football match for a picture lookup."""
-    if not (live and start and sport in ("football", "sport")):
+    if not (live and start and sport in ("football", "sport", None)):
         return
     now = datetime.now(timezone.utc)
     if start < now - timedelta(hours=6):
