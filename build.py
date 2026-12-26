@@ -700,15 +700,37 @@ CHANNEL_LOGOS = {  # channel id -> logo, so a channel shows its logo as soon as 
 }
 
 
+FTA_LOGOS = [  # free-to-air channel id pattern -> logo
+    (r"^mjh-seven-", "seven-au"), (r"^mjh-7two-", "7two-au"), (r"^mjh-7mate-", "7mate-au"),
+    (r"^mjh-7flix-", "7flix-au"), (r"^mjh-7bravo", "7bravo-au"), (r"^mjh-channel-9-", "nine-au"),
+    (r"^mjh-gem-", "nine-gem-au"), (r"^mjh-go-", "nine-go-au"), (r"^mjh-life-", "nine-life-au"),
+    (r"^mjh-rush-", "nine-rush-au"), (r"^mjh-abc-(vic|nsw|qld|wa|sa|tas|act|nt)$", "abc-au"),
+    (r"^mjh-abc-kids", "abc-kids-au"), (r"^mjh-abc-tv-plus", "abc-family-au"), (r"^mjh-abc-me", "abc-entertains-au"),
+    (r"^mjh-abc-news", "abc-news-au"), (r"^mjh-10bold-", "network-10-drama-au"), (r"^mjh-10peach-", "network-10-comedy-au"),
+    (r"^mjh-10shake-", "nickelodeon-au"), (r"^mjh-10-", "network-10-au"), (r"^mjh-c31", "c31-au"),
+    (r"^mjh-racing-fast", "racing-com-au"), (r"^mjh-sbs-sbst", "sbs-au"), (r"^mjh-sbs-2", "sbs-viceland-au"),
+    (r"^mjh-sbs-3", "sbs-food-au"), (r"^mjh-sbs-5", "nitv-au"), (r"^mjh-sbs-4", "sbs-world-movies-au"),
+]
+
+
 def channel_logos(chans):
-    """Put each channel's logo in its channel entry, in place of any logo the source had."""
+    """Put each channel's logo in its channel entry (in place of any logo the source had), and give
+    each channel an upper-case copy of its name, since some apps match playlist names letter for letter."""
     out = []
     for c in chans:
         m = re.search(r'<channel id="([^"]+)"', c)
-        path = CHANNEL_LOGOS.get(m.group(1)) if m else None
+        cid = m.group(1) if m else ""
+        path = CHANNEL_LOGOS.get(cid)
+        if not path:
+            path = next((f"australia/{f}.png" for pat, f in FTA_LOGOS if re.search(pat, cid)), None)
         if path:
             c = re.sub(r'\s*<icon [^>]*/>', "", c)
             c = c.replace("</channel>", f'<icon src="{LOGO_BASE}{path}"/></channel>', 1)
+        names = re.findall(r"<display-name[^>]*>([^<]*)</display-name>", c)
+        extra = [n.upper() for n in names[:1] if n.upper() not in names]
+        if extra:
+            first = re.search(r"<display-name[^>]*>[^<]*</display-name>", c).group(0)
+            c = c.replace(first, first + "".join(f"<display-name>{n}</display-name>" for n in extra), 1)
         out.append(c)
     return out
 
