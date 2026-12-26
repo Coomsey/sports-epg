@@ -202,11 +202,95 @@ def match_up(title, sub):
     return top, home, sep, away, foot[:48], live
 
 
-def match_art(title, sub, sport):
-    """Draw (once) the header naming both sides, and return its web address."""
+TSDB = "https://www.thesportsdb.com/api/v1/json/123"
+TSDB_LEAGUES = {  # id: name, for the match pictures (with club badges) that TheSportsDB publishes
+    4328: "English Premier League", 4480: "UEFA Champions League", 4329: "English League Championship",
+    4481: "UEFA Europa League", 4482: "FA Cup", 4570: "EFL Cup", 4330: "Scottish Premiership",
+    4391: "NFL", 4387: "NBA",
+}
+TSDB_DAYS = 5
+MATCH_PHOTOS = []  # (date, home words, away words, picture address)
+ALIASES = {
+    "man utd": "manchester united", "man united": "manchester united", "man city": "manchester city",
+    "wolves": "wolverhampton wanderers", "spurs": "tottenham hotspur", "nottm forest": "nottingham forest",
+    "psg": "paris saint germain", "paris sg": "paris saint germain", "inter": "inter milan",
+    "atletico": "atletico madrid", "bayern": "bayern munich", "dortmund": "borussia dortmund",
+}
+TEAM_NOISE = {"fc", "afc", "cf", "sc", "ac", "the", "and", "club", "de", "women"}
+
+
+def team_words(name):
+    name = re.sub(r"[^a-z0-9 ]", " ", unescape(name).lower().replace("&", " and "))
+    name = ALIASES.get(" ".join(name.split()), name)
+    return frozenset(w for w in name.split() if w not in TEAM_NOISE)
+
+
+def same_team(a, b):
+    return bool(a) and bool(b) and (a <= b or b <= a)
+
+
+def load_match_photos():
+    """Ask TheSportsDB for upcoming and recent matches and keep the ones that have a picture."""
+    seen, calls = set(), []
+    today = datetime.now(timezone.utc).date()
+    for league in TSDB_LEAGUES:
+        calls.append(f"{TSDB}/eventsnextleague.php?id={league}")
+        calls.append(f"{TSDB}/eventspastleague.php?id={league}")
+    for offset in range(-1, TSDB_DAYS):
+        calls.append(f"{TSDB}/eventsday.php?d={today + timedelta(days=offset)}&s=Soccer")
+    for url in calls:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "sports-epg"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                events = (json.loads(r.read()) or {}).get("events") or []
+        except Exception as e:
+            print(f"match pictures: {url.split('/')[-1]}: {e}", file=sys.stderr)
+            events = []
+        got = 0
+        for ev in events:
+            pic = ev.get("strThumb") or ev.get("strBanner") or ev.get("strPoster")
+            home, away, date = ev.get("strHomeTeam"), ev.get("strAwayTeam"), ev.get("dateEvent")
+            if not (pic and home and away and date) or ev.get("idEvent") in seen:
+                continue
+            seen.add(ev.get("idEvent"))
+            MATCH_PHOTOS.append((date, team_words(home), team_words(away), pic))
+            got += 1
+        print(f"match pictures: {url.split('/')[-1]} -> {len(events)} events, {got} new with a picture")
+        time.sleep(2.2)  # the free service allows about 30 requests a minute
+    print(f"match pictures: {len(MATCH_PHOTOS)} in total")
+    for row in MATCH_PHOTOS[:5]:
+        print("  e.g.", row[0], sorted(row[1]), "v", sorted(row[2]), row[3])
+
+
+def match_photo(home, away, foot, start):
+    """A published picture for this exact match, if TheSportsDB has one near this date."""
+    if not MATCH_PHOTOS:
+        return None
+    h, a = team_words(home), team_words(away)
+    dm = re.search(r"\b(\d{1,2})\.(\d{2})\b", foot or "")
+    for date, eh, ea, pic in MATCH_PHOTOS:
+        if not ((same_team(h, eh) and same_team(a, ea)) or (same_team(h, ea) and same_team(a, eh))):
+            continue
+        try:
+            when_played = datetime.strptime(date, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if dm:
+            if (when_played.day, when_played.month) == (int(dm.group(1)), int(dm.group(2))):
+                return pic
+        elif start and abs((start.date() - when_played).days) <= 1:
+            return pic
+    return None
+
+
+def match_art(title, sub, sport, start=None):
+    """A published match picture if there is one; else draw (once) a header naming both sides."""
     parts = match_up(title, sub)
     if not parts:
         return None
+    published = match_photo(parts[1], parts[3], parts[4], start)
+    if published:
+        return published
     try:
         import cards
     except Exception:
@@ -240,7 +324,8 @@ def add_art(progs):
         st, sp = re.search(r'start="([^"]+)"', p), re.search(r'stop="([^"]+)"', p)
         tm = re.search(r"<title[^>]*>([^<]*)", p)
         sm = re.search(r"<sub-title[^>]*>([^<]*)", p)
-        image = match_art(tm.group(1) if tm else "", sm.group(1) if sm else "", sport)
+        image = match_art(tm.group(1) if tm else "", sm.group(1) if sm else "", sport,
+                          when(st.group(1)) if st else None)
         if not image and st and sp and sport != "news":
             image = fox_photo(when(st.group(1)), when(sp.group(1)), sport, words(title))
         if not image:
@@ -339,6 +424,7 @@ def build_au_fta():
 
 def main():
     chans, progs, ok = [], [], 0
+    load_match_photos()
     for name, fn in (("AU", build_au), ("AU free-to-air", build_au_fta), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra)):
         try:
             c, p = fn()
