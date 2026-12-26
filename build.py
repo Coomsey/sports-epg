@@ -735,6 +735,36 @@ def channel_logos(chans):
     return out
 
 
+def now_next(chans, progs, hours=20):
+    """A small file for the phone widget: each channel's name, logo and its programmes from now on."""
+    now = datetime.now(timezone.utc)
+    end = now + timedelta(hours=hours)
+    shows = {}
+    for p in progs:
+        head = p[:p.index(">")]
+        ch = re.search(r'channel="([^"]+)"', head)
+        st, sp = re.search(r'start="([^"]+)"', head), re.search(r'stop="([^"]+)"', head)
+        if not (ch and st and sp):
+            continue
+        a, b = when(st.group(1)), when(sp.group(1))
+        if b <= now - timedelta(hours=1) or a >= end:
+            continue
+        tm = re.search(r"<title[^>]*>([^<]*)", p)
+        sm = re.search(r"<sub-title[^>]*>([^<]*)", p)
+        shows.setdefault(ch.group(1), []).append(
+            [int(a.timestamp()), int(b.timestamp()), unescape(tm.group(1) if tm else ""), unescape(sm.group(1) if sm else "")])
+    out = []
+    for c in chans:
+        cid = re.search(r'<channel id="([^"]+)"', c).group(1)
+        name = re.search(r"<display-name[^>]*>([^<]*)", c)
+        logo = re.search(r'<icon src="([^"]+)"', c)
+        out.append({"id": cid, "name": unescape(name.group(1)) if name else cid,
+                    "logo": logo.group(1) if logo and "tv-logo/tv-logos" in logo.group(1) else "",
+                    "shows": sorted(shows.get(cid, []))})
+    with open("now.json", "w", encoding="utf-8") as f:
+        json.dump({"at": int(now.timestamp()), "channels": out}, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     chans, progs, ok = [], [], 0
     load_match_photos()
@@ -758,6 +788,7 @@ def main():
     prune_match_art()
     find_more_match_photos()
     headers.find_shows()
+    now_next(chans, progs)
     with open("epg.xml", "w", encoding="utf-8") as f:
         f.write(out)
     with gzip.open("epg.xml.gz", "wb") as f:
