@@ -71,12 +71,26 @@ def board(sport, league):
     key = (sport, league)
     if key in BOARDS:
         return BOARDS[key]
-    games = []
+    games, errors = [], []
     today = datetime.now(timezone.utc).date()
-    span = f"{today - timedelta(days=2):%Y%m%d}-{today + timedelta(days=8):%Y%m%d}"
-    try:
-        data = get_json(f"{ESPN}/{sport}/{league}/scoreboard?dates={span}&limit=400")
-        for ev in data.get("events", []):
+    days = [f"{today + timedelta(days=n):%Y%m%d}" for n in range(-2, 9)]
+
+    def one_day(day):  # ESPN refuses date ranges, so ask day by day
+        try:
+            return get_json(f"{ESPN}/{sport}/{league}/scoreboard?dates={day}").get("events", [])
+        except Exception as e:
+            errors.append(str(e))
+            return []
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(6) as pool:
+        events = [ev for day in pool.map(one_day, days) for ev in day]
+    seen = set()
+    for ev in events:
+        if ev.get("id") in seen:
+            continue
+        seen.add(ev.get("id"))
+        try:
             comp = (ev.get("competitions") or [{}])[0]
             sides = {}
             for c in comp.get("competitors", []):
@@ -92,9 +106,9 @@ def board(sport, league):
             if "home" in sides and "away" in sides:
                 when = datetime.fromisoformat(ev["date"].replace("Z", "+00:00"))
                 games.append((when, sides["home"], sides["away"]))
-        print(f"espn {sport}/{league}: {len(games)} games")
-    except Exception as e:
-        print(f"espn {sport}/{league}: {e}", file=sys.stderr)
+        except Exception as e:
+            errors.append(str(e))
+    print(f"espn {sport}/{league}: {len(games)} games" + (f", {len(errors)} errors ({errors[0]})" if errors else ""))
     BOARDS[key] = games
     return games
 
