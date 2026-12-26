@@ -653,6 +653,66 @@ def build_au_fta():
     return chans, progs
 
 
+LOGO_BASE = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/"
+CHANNEL_LOGOS = {  # channel id -> logo, so a channel shows its logo as soon as the guide is added
+    "FSN": "australia/fox-sports-news-au.png", "FS1": "australia/fox-sports-cricket-501-au.png",
+    "SP2": "australia/fox-sports-league-502-au.png", "FS3": "australia/fox-sports-503-au.png",
+    "FAF": "australia/fox-sports-footy-504-au.png", "FSP": "australia/fox-sports-505-au.png",
+    "SPS": "australia/fox-sports-506-au.png", "FSS": "australia/fox-sports-507-au.png",
+    "ESP": "australia/espn-au.png", "ES2": "australia/espn-2-au.png", "RTV": "australia/racing-com-au.png",
+    "skysportspremiereleague.uk": "united-kingdom/sky-sports-premier-league-uk.png",
+    "skysportsfootball.uk": "united-kingdom/sky-sports-football-uk.png",
+    "skysportsmainevent.uk": "united-kingdom/sky-sports-main-event-uk.png",
+    "skysportscricket.uk": "united-kingdom/sky-sports-cricket-uk.png",
+    "skysportsgolf.uk": "united-kingdom/sky-sports-golf-uk.png",
+    "skysportsf1.uk": "united-kingdom/sky-sports-f1-uk.png",
+    "skysportsracing.uk": "united-kingdom/sky-sports-racing-uk.png",
+    "skysportsmix.uk": "united-kingdom/sky-sports-mix-uk.png",
+    "skysportsnews.uk": "united-kingdom/sky-sports-news-uk.png",
+    "skysportsaction.uk": "united-kingdom/sky-sports-action-uk.png",
+    "skysportstennis.uk": "united-kingdom/sky-sports-tennis-uk.png",
+    "SkySportsArena.uk": "united-kingdom/sky-sports-plus-icon-uk.png",
+    "tntsports1.uk": "united-kingdom/tnt-sports-1-uk.png", "tntsports2.uk": "united-kingdom/tnt-sports-2-uk.png",
+    "tntsports3.uk": "united-kingdom/tnt-sports-3-uk.png", "tntsports4.uk": "united-kingdom/tnt-sports-4-uk.png",
+    "TNTSport1.uk": "united-kingdom/tnt-sports-5-uk.png", "TNTSport2.uk": "united-kingdom/tnt-sports-6-uk.png",
+    "TNTSport3.uk": "united-kingdom/tnt-sports-7-uk.png", "TNTSport4.uk": "united-kingdom/tnt-sports-8-uk.png",
+    "ESPN.us": "united-states/espn-us.png", "ESPNNews.us": "united-states/espnews-us.png",
+    "foxsports1.us": "united-states/fox-sports-1-us.png", "foxsports2.us": "united-states/fox-sports-2-us.png",
+    "NFLNetwork.us": "united-states/nfl-network-us.png", "GolfChannel.us": "united-states/nbc-golf-channel-us.png",
+    "MLBNetwork.us": "united-states/mlb-network-us.png", "CBSSportsNetwork.us": "united-states/cbs-sports-network-us.png",
+    "BigTenNetwork.us": "united-states/big-ten-network-us.png", "TNT.us": "united-states/tnt-us.png",
+    "HBO.us": "united-states/hbo-us.png", "HBO2.us": "world-latin-america/hbo-2-lam.png",
+    "USANetwork.us": "world-latin-america/usa-network-lam.png",
+    "I209.12444.schedulesdirect.org": "united-states/espn-2-us.png",
+    "I208.45654.schedulesdirect.org": "united-states/espn-u-us.png",
+    "I611.89535.schedulesdirect.org": "united-states/sec-network-us.png",
+    "I612.111871.schedulesdirect.org": "united-states/acc-network-us.png",
+    "I216.32281.schedulesdirect.org": "united-states/nba-tv-us.png",
+    "I215.58690.schedulesdirect.org": "united-states/nhl-network-us.png",
+    "I217.33395.schedulesdirect.org": "united-states/tennis-channel-us.png",
+    "I247.11867.schedulesdirect.org": "united-states/tbs-us.png",
+    "I211.65025.schedulesdirect.org": "united-states/nfl-red-zone-us.png",
+    "I392.76942.gracenote.com": "united-states/bein-sports-us.png",
+    "I421.30189.schedulesdirect.org": "canada/fox-sports-racing-ca.png",
+    "I353.14755.schedulesdirect.org": "united-states/bloomberg-television-us.png",
+    "I619.194412.schedulesdirect.org": "united-states/nbc-sports-us.png",
+    "I424.32537.gracenote.com": "united-states/monumental-sports-network-us.png",
+}
+
+
+def channel_logos(chans):
+    """Put each channel's logo in its channel entry, in place of any logo the source had."""
+    out = []
+    for c in chans:
+        m = re.search(r'<channel id="([^"]+)"', c)
+        path = CHANNEL_LOGOS.get(m.group(1)) if m else None
+        if path:
+            c = re.sub(r'\s*<icon [^>]*/>', "", c)
+            c = c.replace("</channel>", f'<icon src="{LOGO_BASE}{path}"/></channel>', 1)
+        out.append(c)
+    return out
+
+
 def main():
     chans, progs, ok = [], [], 0
     load_match_photos()
@@ -670,6 +730,7 @@ def main():
     if not ok:
         sys.exit("no guide data fetched; keeping the previous file")
     progs = fixture_headers(progs)
+    chans = channel_logos(chans)
     out = ('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="sports-epg">\n'
            + "\n".join(chans) + "\n" + "\n".join(progs) + "\n</tv>\n")
     prune_match_art()
