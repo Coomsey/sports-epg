@@ -336,7 +336,8 @@ def match_art(title, sub, sport, start=None):
         return None
     published = match_photo(parts[1], parts[3], parts[4], start)
     if published:
-        return published
+        # the full pictures are large (up to 400 KB); the service's smaller copy loads faster on a phone
+        return published if published.endswith("/medium") else published + "/medium"
     want_photo(parts[1], parts[3], parts[4], start, parts[5], sport, title)
     try:
         import cards
