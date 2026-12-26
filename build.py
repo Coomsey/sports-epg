@@ -373,6 +373,27 @@ def want_photo(home, away, foot, start, live, sport, title=""):
         WANTED_TITLES[key] = title
 
 
+RELAY_OK = None
+
+
+def relay(picture):
+    """Serve a published picture through the wsrv.nl image relay: a smaller JPEG whose address ends in .jpg.
+    The player app did not show the pictures straight from the picture site."""
+    global RELAY_OK
+    address = ("https://wsrv.nl/?url=" + urllib.parse.quote(picture.split("://", 1)[1], safe="/")
+               + "&w=960&output=jpg&q=82&filename=match.jpg")
+    if RELAY_OK is None:
+        try:
+            req = urllib.request.Request(address, headers={"User-Agent": "sports-epg"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                RELAY_OK = r.status == 200 and r.headers.get("Content-Type", "").startswith("image/")
+                print(f"picture relay: {r.status} {r.headers.get('Content-Type')} {len(r.read())} bytes")
+        except Exception as e:
+            RELAY_OK = False
+            print(f"picture relay failed: {e}", file=sys.stderr)
+    return address if RELAY_OK else picture
+
+
 def match_art(title, sub, sport, start=None):
     """A published match picture if there is one; else draw (once) a header naming both sides."""
     parts = match_up(title, sub)
@@ -380,8 +401,7 @@ def match_art(title, sub, sport, start=None):
         return None
     published = match_photo(parts[1], parts[3], parts[4], start)
     if published:
-        # the full pictures are large (up to 400 KB); the service's smaller copy loads faster on a phone
-        return published if published.endswith("/medium") else published + "/medium"
+        return relay(published)
     want_photo(parts[1], parts[3], parts[4], start, parts[5], sport, title)
     try:
         import cards
