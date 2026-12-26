@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds epg.xml: Australian Fox Sports + UK Sky Sports / TNT Sports + US sports channels."""
-import gzip, json, os, re, sys, time, urllib.request
+import gzip, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from xml.sax.saxutils import escape
@@ -220,7 +220,8 @@ TEAM_NOISE = {"fc", "afc", "cf", "sc", "ac", "the", "and", "club", "de", "women"
 
 
 def team_words(name):
-    name = re.sub(r"[^a-z0-9 ]", " ", unescape(name).lower().replace("&", " and "))
+    name = unicodedata.normalize("NFKD", unescape(name)).encode("ascii", "ignore").decode()
+    name = re.sub(r"[^a-z0-9 ]", " ", name.lower().replace("&", " and "))
     name = ALIASES.get(" ".join(name.split()), name)
     return frozenset(w for w in name.split() if w not in TEAM_NOISE)
 
@@ -229,37 +230,65 @@ def same_team(a, b):
     return bool(a) and bool(b) and (a <= b or b <= a)
 
 
+PHOTO_CACHE_FILE = "match_pictures.json"
+PHOTO_CACHE = {}       # "home|away|date" -> picture address, or "" when the service has none
+PHOTO_WANTED = {}      # matches seen in this build that still need looking up -> how soon they are on
+LOOKUPS_PER_BUILD = 9  # the free service only allows a few requests at a time
+SEARCH_NAMES = {
+    "brighton": "Brighton and Hove Albion", "wolves": "Wolverhampton Wanderers", "tottenham": "Tottenham Hotspur",
+    "newcastle": "Newcastle United", "west ham": "West Ham United", "leeds": "Leeds United",
+    "man utd": "Manchester United", "man city": "Manchester City", "nottm forest": "Nottingham Forest",
+    "leicester": "Leicester City", "psg": "Paris SG", "atletico madrid": "Atletico Madrid",
+}
+
+
+def tsdb(call):
+    req = urllib.request.Request(f"{TSDB}/{call}", headers={"User-Agent": "sports-epg"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return (json.loads(r.read()) or {})
+
+
 def load_match_photos():
-    """Ask TheSportsDB for upcoming and recent matches and keep the ones that have a picture."""
-    seen, calls = set(), []
-    today = datetime.now(timezone.utc).date()
-    for league in TSDB_LEAGUES:
-        calls.append(f"{TSDB}/eventsnextleague.php?id={league}")
-        calls.append(f"{TSDB}/eventspastleague.php?id={league}")
-    for offset in range(-1, TSDB_DAYS):
-        calls.append(f"{TSDB}/eventsday.php?d={today + timedelta(days=offset)}&s=Soccer")
-    for url in calls:
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "sports-epg"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                events = (json.loads(r.read()) or {}).get("events") or []
-        except Exception as e:
-            print(f"match pictures: {url.split('/')[-1]}: {e}", file=sys.stderr)
-            events = []
-        got = 0
-        for ev in events:
-            pic = ev.get("strThumb") or ev.get("strBanner") or ev.get("strPoster")
-            home, away, date = ev.get("strHomeTeam"), ev.get("strAwayTeam"), ev.get("dateEvent")
-            if not (pic and home and away and date) or ev.get("idEvent") in seen:
-                continue
-            seen.add(ev.get("idEvent"))
+    """Load the match pictures found on earlier builds."""
+    try:
+        with open(PHOTO_CACHE_FILE, encoding="utf-8") as f:
+            PHOTO_CACHE.update(json.load(f))
+    except Exception:
+        pass
+    for key, pic in PHOTO_CACHE.items():
+        home, away, date = key.split("|")
+        if pic:
             MATCH_PHOTOS.append((date, team_words(home), team_words(away), pic))
-            got += 1
-        print(f"match pictures: {url.split('/')[-1]} -> {len(events)} events, {got} new with a picture")
-        time.sleep(2.2)  # the free service allows about 30 requests a minute
-    print(f"match pictures: {len(MATCH_PHOTOS)} in total")
-    for row in MATCH_PHOTOS[:5]:
-        print("  e.g.", row[0], sorted(row[1]), "v", sorted(row[2]), row[3])
+
+
+def find_more_match_photos():
+    """Look up a few of the matches that have no picture yet; the rest wait for the next build."""
+    today = datetime.now(timezone.utc).date()
+    for key in [k for k in PHOTO_CACHE if k.split("|")[2] < str(today - timedelta(days=10))]:
+        del PHOTO_CACHE[key]
+    found = 0
+    for key in sorted(PHOTO_WANTED, key=PHOTO_WANTED.get)[:LOOKUPS_PER_BUILD]:
+        home, away, date = key.split("|")
+        names = [SEARCH_NAMES.get(n.lower(), n) for n in (home, away)]
+        query = urllib.parse.quote(f"{names[0]}_vs_{names[1]}".replace(" ", "_"))
+        try:
+            events = tsdb(f"searchevents.php?e={query}").get("event") or []
+        except Exception as e:
+            print(f"match pictures: {home} v {away}: {e}", file=sys.stderr)
+            break  # most likely the request limit; try again next build
+        pic = ""
+        for ev in events:
+            if ev.get("dateEvent") == date:
+                pic = ev.get("strThumb") or ev.get("strBanner") or ev.get("strPoster") or ""
+                break
+        PHOTO_CACHE[key] = pic
+        found += bool(pic)
+        print(f"match pictures: {home} v {away} {date}: {len(events)} results, {'found' if pic else 'none'}")
+        time.sleep(4)
+    print(f"match pictures: {found} new, {sum(1 for v in PHOTO_CACHE.values() if v)} known, "
+          f"{max(0, len(PHOTO_WANTED) - LOOKUPS_PER_BUILD)} still to look up")
+    with open(PHOTO_CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(PHOTO_CACHE, f, indent=1, sort_keys=True)
 
 
 def match_photo(home, away, foot, start):
@@ -283,6 +312,18 @@ def match_photo(home, away, foot, start):
     return None
 
 
+def want_photo(home, away, foot, start, live, sport):
+    """Queue a live football match for a picture lookup."""
+    if not (live and start and sport in ("football", "sport")):
+        return
+    now = datetime.now(timezone.utc)
+    if start < now - timedelta(hours=6):
+        return
+    key = f"{home}|{away}|{start.date()}"
+    if key not in PHOTO_CACHE:
+        PHOTO_WANTED[key] = min(PHOTO_WANTED.get(key, start), start)
+
+
 def match_art(title, sub, sport, start=None):
     """A published match picture if there is one; else draw (once) a header naming both sides."""
     parts = match_up(title, sub)
@@ -291,6 +332,7 @@ def match_art(title, sub, sport, start=None):
     published = match_photo(parts[1], parts[3], parts[4], start)
     if published:
         return published
+    want_photo(parts[1], parts[3], parts[4], start, parts[5], sport)
     try:
         import cards
     except Exception:
@@ -440,6 +482,7 @@ def main():
     out = ('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="sports-epg">\n'
            + "\n".join(chans) + "\n" + "\n".join(progs) + "\n</tv>\n")
     prune_match_art()
+    find_more_match_photos()
     with open("epg.xml", "w", encoding="utf-8") as f:
         f.write(out)
     with gzip.open("epg.xml.gz", "wb") as f:
