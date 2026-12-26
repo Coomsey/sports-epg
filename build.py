@@ -216,7 +216,7 @@ ALIASES = {
     "psg": "paris saint germain", "paris sg": "paris saint germain", "inter": "inter milan",
     "atletico": "atletico madrid", "bayern": "bayern munich", "dortmund": "borussia dortmund",
 }
-TEAM_NOISE = {"fc", "afc", "cf", "sc", "ac", "the", "and", "club", "de", "women"}
+TEAM_NOISE = {"fc", "afc", "cf", "sc", "ac", "the", "and", "club", "de"}
 
 
 def team_words(name):
