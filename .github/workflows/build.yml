@@ -4,7 +4,7 @@ on:
     - cron: "17 */4 * * *"
   workflow_dispatch:
   push:
-    paths: [build.py, .github/workflows/build.yml]
+    paths: [build.py, cards.py, .github/workflows/build.yml]
 permissions:
   contents: write
 jobs:
@@ -12,9 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
       - run: python3 build.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add epg.xml epg.xml.gz
+          git add -A epg.xml epg.xml.gz art
           git diff --cached --quiet || (git commit -m "Update guide" && git push)

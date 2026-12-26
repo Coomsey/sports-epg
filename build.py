@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Builds epg.xml: Australian Fox Sports + UK Sky Sports / TNT Sports + US sports channels."""
-import gzip, json, re, sys, time, urllib.request
+import gzip, json, os, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
+from html import unescape
 from xml.sax.saxutils import escape
 
 AU_BASE = "https://raw.githubusercontent.com/Jinx8004NEW/FoxtelEPG/main/data"
@@ -172,6 +173,62 @@ def fox_photo(start, stop, sport, title_words):
     return max(usual, key=lambda k: tuple(usual[k])) if usual else None
 
 
+MATCH_DIR = "art/match"
+MATCH_USED = set()
+TRAIL = re.compile(
+    r"\s*(?:[-,:(]|\b\d{1,2}\.\d{2}(?:\.\d{2,4})?\b|\b(?:19|20)\d{2}\b|'\d{2}|\b\d+(?:st|nd|rd|th)\b"
+    r"|\b(?:highlights?|hlts|review|60mins|day \d|ko \d|generic)\b).*$", re.I)
+
+
+def match_up(title, sub):
+    """Split 'Arsenal v Chelsea 26.12' into the two sides and what is left over."""
+    text = unescape(sub or "")
+    m = re.search(r"^(.*?)\s+(v|vs|vs\.|@)\s+(.+)$", text, re.I)
+    if not m:
+        return None
+    home = re.split(r"[:\u2013]|\s-\s", m.group(1))[-1].strip()
+    home = re.sub(r"^(?:\d+-|generic best of\s+)", "", home, flags=re.I).strip()
+    rest = m.group(3).strip()
+    away = TRAIL.sub("", rest).strip()
+    foot = rest[len(away):].strip(" -,:()")
+    foot = re.sub(r"\b60mins\b", "", foot, flags=re.I).strip()
+    for side in (home, away):
+        if not (2 <= len(side) <= 28) or len(side.split()) > 4 or not re.search(r"[A-Za-z]", side):
+            return None
+    sep = "at" if m.group(2) == "@" else "v"
+    top = unescape(title or "")
+    live = bool(re.match(r"live\b", top, re.I))
+    top = re.sub(r"^live\b[:\s]*", "", top, flags=re.I).strip() or "Live"
+    return top, home, sep, away, foot[:48], live
+
+
+def match_art(title, sub, sport):
+    """Draw (once) the header naming both sides, and return its web address."""
+    parts = match_up(title, sub)
+    if not parts:
+        return None
+    try:
+        import cards
+    except Exception:
+        return None
+    slug = sport or "sport"
+    name = cards.match_name(slug, *parts)
+    path = os.path.join(MATCH_DIR, name)
+    if not os.path.exists(path):
+        os.makedirs(MATCH_DIR, exist_ok=True)
+        cards.match_card(path, *parts, ART[slug][2], ART[slug][3])
+    MATCH_USED.add(name)
+    return f"{ART_BASE}/match/{name}"
+
+
+def prune_match_art():
+    if not os.path.isdir(MATCH_DIR):
+        return
+    for name in os.listdir(MATCH_DIR):
+        if name.endswith(".jpg") and name not in MATCH_USED:
+            os.remove(os.path.join(MATCH_DIR, name))
+
+
 def add_art(progs):
     """Give programmes that have no picture a Fox photo of the same sport, or a header card."""
     for i, p in enumerate(progs):
@@ -181,8 +238,10 @@ def add_art(progs):
         title = " ".join(re.findall(r"<(?:sub-)?title[^>]*>([^<]*)", p)).lower()
         sport = sport_of(title)
         st, sp = re.search(r'start="([^"]+)"', p), re.search(r'stop="([^"]+)"', p)
-        image = None
-        if st and sp and sport != "news":
+        tm = re.search(r"<title[^>]*>([^<]*)", p)
+        sm = re.search(r"<sub-title[^>]*>([^<]*)", p)
+        image = match_art(tm.group(1) if tm else "", sm.group(1) if sm else "", sport)
+        if not image and st and sp and sport != "news":
             image = fox_photo(when(st.group(1)), when(sp.group(1)), sport, words(title))
         if not image:
             if not sport and ch and ch.group(1) in NO_FALLBACK_ART:
@@ -294,6 +353,7 @@ def main():
         sys.exit("no guide data fetched; keeping the previous file")
     out = ('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="sports-epg">\n'
            + "\n".join(chans) + "\n" + "\n".join(progs) + "\n</tv>\n")
+    prune_match_art()
     with open("epg.xml", "w", encoding="utf-8") as f:
         f.write(out)
     with gzip.open("epg.xml.gz", "wb") as f:
