@@ -617,6 +617,77 @@ def build_us_extra():
     return filter_xmltv(US_EXTRA_URL, lambda i, t: i in US_EXTRA_IDS)
 
 
+TITLE_GAME = re.compile(r"^(.{2,60}?)\s*[:\u2013-]\s+([^:]{2,40}? (?:v|vs|vs\.) [^:]{2,40})$")
+
+
+def title_game(prog):
+    """'PL Highlights: Hull v Liverpool' with no second line becomes the show plus the game on its own
+    line, so the game gets the same header as on every other channel."""
+    if "<sub-title" in prog:
+        return prog
+    t = re.search(r"<title([^>]*)>([^<]*)</title>", prog)
+    m = TITLE_GAME.match(unescape(t.group(2)).strip()) if t else None
+    if not m:
+        return prog
+    show, game = (escape(x.strip()) for x in m.groups())
+    return prog.replace(t.group(0), f"<title{t.group(1)}>{show}</title><sub-title{t.group(1)}>{game}</sub-title>", 1)
+
+
+def build_world():
+    """Rights-holding sports channels in other countries (see world.py)."""
+    import world
+    index = world.load_logo_index()
+    now = datetime.now(timezone.utc)
+    first, last = now - timedelta(hours=6), now + timedelta(days=world.DAYS)
+    chans, progs, seen, cache = [], [], set(), {}
+    for src in world.SOURCES:
+        try:
+            if src["url"] not in cache:
+                cache[src["url"]] = gzip.decompress(get(src["url"])).decode("utf-8", "replace")
+            xml = cache[src["url"]]
+        except Exception as e:
+            print(f"{src['tag']} failed: {e}", file=sys.stderr)
+            continue
+        want, ids = re.compile(src["names"]), {}
+        for m in re.finditer(r'<channel id="([^"]+)">\s*<display-name[^>]*>([^<]*)', xml):
+            raw = unescape(m.group(2)).strip()
+            if not want.match(raw) or m.group(1) in ids:
+                continue
+            name = src.get("rename", {}).get(raw, raw)
+            if "prefix" in src and name.startswith(src["prefix"][0]):
+                name = src["prefix"][1] + name[len(src["prefix"][0]):]
+            if name in seen:
+                continue
+            seen.add(name)
+            ids[m.group(1)] = name
+            chans.append(f'  <channel id="{escape(m.group(1), {chr(34): "&quot;"})}"><display-name>{escape(name)}</display-name></channel>')
+            logo = world.logo_for(name, src, index)
+            if logo:
+                CHANNEL_LOGOS[m.group(1)] = logo
+            if name in src.get("general", ()):
+                NO_FALLBACK_ART.add(m.group(1))
+        got = []
+        for m in re.finditer(r"<programme [^>]*>.*?</programme>", xml, re.S):
+            head = m.group(0)[:m.group(0).index(">")]
+            c = re.search(r'channel="([^"]+)"', head)
+            if not c or unescape(c.group(1)) not in ids and c.group(1) not in ids:
+                continue
+            st = re.search(r'start="([^"]+)"', head)
+            try:
+                if not st or not first <= when(st.group(1)) <= last:
+                    continue
+            except ValueError:
+                continue
+            p = m.group(0)
+            if src.get("spanish"):
+                p = world.clean_spanish(p)
+            p = re.sub(r"\s*<icon [^>]*/>", "", p)
+            got.append("  " + title_game(p))
+        print(f"  {src['tag']}: {len(ids)} channels, {len(got)} programmes")
+        progs += add_art(tidy(got))
+    return chans, progs
+
+
 def build_au_fta():
     """Australian free-to-air channels for the five big cities."""
     wanted = re.compile(r"^mjh-(seven|7two|7mate|7flix|channel-9|gem|go|life|rush|abc|10|10bold|10peach|10shake|sbs|c31|7bravo-fast|racing-fast|al-jazeera|bbc-news|redbull-tv)(-|$)")
@@ -786,7 +857,7 @@ def main():
     chans, progs, ok = [], [], 0
     load_match_photos()
     headers.load_shows()
-    for name, fn in (("AU", build_au), ("AU free-to-air", build_au_fta), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra)):
+    for name, fn in (("AU", build_au), ("AU free-to-air", build_au_fta), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra), ("World", build_world)):
         try:
             c, p = fn()
             print(f"{name}: {len(c)} channels, {len(p)} programmes")
