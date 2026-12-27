@@ -1,0 +1,290 @@
+{
+ "4328": {
+  "league": "English Premier League",
+  "sport": "Soccer",
+  "country": "England",
+  "tv": "Australia - Stan \r\nCanada - FuboTV [2022-2025]\r\nCarribean - Verticast [2022-2025] \r\nHong Kong - Now TV [2022-2025]\r\nIndia - Star Sports [2022-2025]\r\nIndonesia - Emtek [2022-2025]\r\nMalaysia - Astro [2022-2025]\r\nMENA - beIN Sports [2022-2025]\r\nNew Zealand - Sky Sport [2022-2028]\r\nNew Zealand - NZ Sky Sport [2022-2028]\r\nSingapore - Hub Premier [2022-2028]\r\nSouth Africa - SuperSport [2022-2025]\r\nUK - Amazon Prime Video [2022-2025]\r\nUK - BT Sport [2022-2025]\r\nUK - Sky Sports [2022-2025]\r\nUS - NBC Sports [2022-2028]\r\nSouth Korea - Coupang Play [2022-2028]\r\nMalaysia - Astro Premier League\r\nSingapore - EPL+ [2026-2030]"
+ },
+ "4329": {
+  "league": "English League Championship",
+  "sport": "Soccer",
+  "country": "England",
+  "tv": "US - ESPN [2018-2021]"
+ },
+ "4396": {
+  "league": "English League 1",
+  "sport": "Soccer",
+  "country": "England",
+  "tv": "US - ESPN [2018-2021]"
+ },
+ "4397": {
+  "league": "English League 2",
+  "sport": "Soccer",
+  "country": "England",
+  "tv": "US - ESPN [2018-2021]\r\nUK - Sky Sports [2024-2029]"
+ },
+ "4330": {
+  "league": "Scottish Premier League",
+  "sport": "Soccer",
+  "country": "Scotland",
+  "tv": "US - CBS Sports [2021-2024]"
+ },
+ "4331": {
+  "league": "German Bundesliga",
+  "sport": "Soccer",
+  "country": "Germany",
+  "tv": "UK - Sky Sports\r\nUS - ESPN [2020-2026]\r\nFrance - beIN Sports\r\nItaly - Sky Italia\r\nGermany - DAZN and Sky"
+ },
+ "4332": {
+  "league": "Italian Serie A",
+  "sport": "Soccer",
+  "country": "Italy",
+  "tv": "US - CBS Sports [2021-2024]"
+ },
+ "4334": {
+  "league": "French Ligue 1",
+  "sport": "Soccer",
+  "country": "France",
+  "tv": "Amazon Prime Video - beIN SPORTS [2021-2024]"
+ },
+ "4335": {
+  "league": "Spanish La Liga",
+  "sport": "Soccer",
+  "country": "Spain",
+  "tv": "ES - Movistar LaLiga [2019-2027]\r\nES - GOL [2019-2025]\r\nES - DAZN [2022-2027]\r\nUS - ESPN [2021-2029]"
+ },
+ "4337": {
+  "league": "Dutch Eredivisie",
+  "sport": "Soccer",
+  "country": "The Netherlands",
+  "tv": "The Netherlands - ESPN\r\nLithuania - Setanta Sports\r\nAustria/ Germany - Sportdigital, DAZN\r\nBelgium\t- Play Sports, VOO Sport World\r\nBosnia and Herzegovina - Sport Klub\r\nBulgaria\t-  Max Sports\r\nCzech Republic/ Slovakia - Arena Sport\r\nCyprus - Cytavision Sports\r\nDenmark - TV3 Sport\r\nFinland/ Norway/ Sweden - Viasat Sport\r\nFrance - Canal+\r\nGreece - Nova Sports\r\nIceland - Viaplay\r\nItaly - DAZN\r\nPoland - Polsat Sport\r\nPortugal - Sport TV\r\nRomania - Sport Extra\r\nRussia - Match TV, Futbol TV\r\nTurkey - S Sport\r\nUkraine\t- Football 1\r\nUnited Kingdom/Ireland - Mola"
+ },
+ "4344": {
+  "league": "Portuguese Primeira Liga",
+  "sport": "Soccer",
+  "country": "Portugal",
+  "tv": "US - GOLTV [2020-2023]"
+ },
+ "4339": {
+  "league": "Turkish Super Lig",
+  "sport": "Soccer",
+  "country": "Turkey",
+  "tv": "US - beIN SPORTS [2017-2027]\r\nTR - beIN SPORTS [2026-2032]"
+ },
+ "4356": {
+  "league": "Australian A-League",
+  "sport": "Soccer",
+  "country": "Australia",
+  "tv": "Australia:\r\nNetwork 10\r\nParamount+\r\n\r\nNew Zealand:\r\nSky Open\r\nSky Sport\r\n\r\nWorldwide:\r\nSportdigital\r\nSPOTV\r\nTVB\r\nTNT Sports\r\nDubai Sports\r\nESPN"
+ },
+ "4480": {
+  "league": "UEFA Champions League",
+  "sport": "Soccer",
+  "country": "Europe",
+  "tv": "US - CBS Sports [2020-2024]\r\nUS (Espa\u00f1ol) - Univision [2021-2024]"
+ },
+ "4481": {
+  "league": "UEFA Europa League",
+  "sport": "Soccer",
+  "country": "Europe",
+  "tv": "US - CBS Sports [2020-2024]\r\nUS (Espa\u00f1ol) - Univision [2021-2024]"
+ },
+ "5071": {
+  "league": "UEFA Conference League",
+  "sport": "Soccer",
+  "country": "Europe",
+  "tv": ""
+ },
+ "4482": {
+  "league": "FA Cup",
+  "sport": "Soccer",
+  "country": "United Kingdom",
+  "tv": "US - ESPN [2018-2021]"
+ },
+ "4570": {
+  "league": "EFL Cup",
+  "sport": "Soccer",
+  "country": "England",
+  "tv": "US - ESPN [2018-2021]"
+ },
+ "4668": {
+  "league": "Saudi-Arabian Pro League",
+  "sport": "Soccer",
+  "country": "Saudi Arabia",
+  "tv": "DAZN (Austria)\r\nDAZN (Belgium)\r\nDAZN (Canada)\r\nDAZN (Germany)\r\nDAZN (UK )\r\nCanal+ (France)\r\nSport TV (Portugal)\r\nLa 7 (Italy)\r\nMarca.com (Spain)\r\nCosmote (Greece)"
+ },
+ "4429": {
+  "league": "FIFA World Cup",
+  "sport": "Soccer",
+  "country": "Worldwide",
+  "tv": "US - Fox Sports [2018-2026]"
+ },
+ "4849": {
+  "league": "English Womens Super League",
+  "sport": "Soccer",
+  "country": "England",
+  "tv": "UK - Sky Sports\r\nUK - BBC Sport"
+ },
+ "4456": {
+  "league": "Australian AFL",
+  "sport": "Australian Football",
+  "country": "Australia",
+  "tv": "AUS - Seven Network [1957-1986,1988-2001,2007-]\r\nAUS - Foxtel [2002-]\r\nAUS - Nine Network [2002-2006]\r\nAUS - Network 10 [2002-2011]\r\nUS - Fox Sports [2021]\r\n"
+ },
+ "4416": {
+  "league": "Australian National Rugby League",
+  "sport": "Rugby",
+  "country": "Australia",
+  "tv": "Australia - Kayo Sports, Channel 9 "
+ },
+ "4387": {
+  "league": "NBA",
+  "sport": "Basketball",
+  "country": "United States",
+  "tv": "US - NBC [-2026]\r\nUS - ESPN [-2026]\r\nUS - Turner Sports [-2025]"
+ },
+ "4433": {
+  "league": "Italian Lega Basket",
+  "sport": "Basketball",
+  "country": "Italy",
+  "tv": ""
+ },
+ "4391": {
+  "league": "NFL",
+  "sport": "American Football",
+  "country": "United States",
+  "tv": "US - CBS\r\nUS - Fox\r\nUS - ESPN\r\nUS - NBC\r\nUS - ABC"
+ },
+ "4424": {
+  "league": "MLB",
+  "sport": "Baseball",
+  "country": "United States",
+  "tv": "US - Turner Sports [-2021]\r\nUS - ESPN [-2021]\r\nUS - Fox Sports [-2021]\r\nUS - MLB Network [2009-2021]"
+ },
+ "4370": {
+  "league": "Formula 1",
+  "sport": "Motorsport",
+  "country": "Worldwide",
+  "tv": "UK - Sky Sports F1\r\nGreece - ANT1+ F1\r\nNZ - Sky Sport"
+ },
+ "4486": {
+  "league": "Formula 2",
+  "sport": "Motorsport",
+  "country": "Worldwide",
+  "tv": ""
+ },
+ "4443": {
+  "league": "UFC",
+  "sport": "Fighting",
+  "country": "Worldwide",
+  "tv": "US - ESPN\r\nUS - Paramount+\r\nUK - TNT Sports\r\nCanada - Sportsnet\r\nPoland - Polsat Sport\r\nRussia - Match TV"
+ },
+ "4461": {
+  "league": "Australian Big Bash League",
+  "sport": "Cricket",
+  "country": "Australia",
+  "tv": "Kayo\r\nFoxtel\r\nUS - Willow [2018-2022]"
+ },
+ "4460": {
+  "league": "Indian Premier League",
+  "sport": "Cricket",
+  "country": "India",
+  "tv": "US (Linear) - Willow [2017-2021]\r\nUS (Streaming) - ESPN+ [2021-2022]\r\nZA (Streaming) - SuperSport [2017-2023]\r\nUK (Streaming) - Sky Sports [2017-2023]"
+ },
+ "4554": {
+  "league": "PDC Darts",
+  "sport": "Darts",
+  "country": "Worldwide",
+  "tv": ""
+ },
+ "4464": {
+  "league": "ATP World Tour",
+  "sport": "Tennis",
+  "country": "Worldwide",
+  "tv": "Australia - beIN Sports\r\nFrance - \tEurosport\r\nGermany - Sky Deutschland\r\nSpain - Telefonica (Movistar)\r\nUK - Amazon Prime Video\r\nUSA - Tennis Channel\r\nItaly - Sky Sport Tennis\r\n"
+ },
+ "4517": {
+  "league": "WTA Tour",
+  "sport": "Tennis",
+  "country": "Worldwide",
+  "tv": ""
+ },
+ "4581": {
+  "league": "Laver Cup",
+  "sport": "Tennis",
+  "country": "Worldwide",
+  "tv": ""
+ },
+ "4483": {
+  "league": "Copa del Rey",
+  "sport": "Soccer",
+  "country": "Spain",
+  "tv": "ES - RTVE [2025-2027]\r\nES - Movistar+ [2025-2027]"
+ },
+ "4399": {
+  "league": "German 2. Bundesliga",
+  "sport": "Soccer",
+  "country": "Germany",
+  "tv": "US - ESPN [2020-2026]"
+ },
+ "4400": {
+  "league": "Spanish La Liga 2",
+  "sport": "Soccer",
+  "country": "Spain",
+  "tv": "https://www.thesportsdb.com/channel/8680"
+ },
+ "4401": {
+  "league": "French Ligue 2",
+  "sport": "Soccer",
+  "country": "France",
+  "tv": "La cha\u00eene l'Equipe - Amazon Prime - Bein Sport"
+ },
+ "4485": {
+  "league": "DFB-Pokal",
+  "sport": "Soccer",
+  "country": "Germany",
+  "tv": "US - ESPN [2020-2026]"
+ },
+ "4506": {
+  "league": "Coppa Italia",
+  "sport": "Soccer",
+  "country": "Italy",
+  "tv": "US - CBS Sports [2021-2024]"
+ },
+ "4490": {
+  "league": "UEFA Nations League",
+  "sport": "Soccer",
+  "country": "Europe",
+  "tv": "US - ESPN [2018-2021]\r\nUS (Espa\u00f1ol) - Univision [2018-2021]\r\nGreece - Nova Sports"
+ },
+ "4844": {
+  "league": "International Test Match Series",
+  "sport": "Cricket",
+  "country": "Worldwide",
+  "tv": null
+ },
+ "4801": {
+  "league": "One Day International Series",
+  "sport": "Cricket",
+  "country": "Worldwide",
+  "tv": null
+ },
+ "4463": {
+  "league": "English t20 Blast",
+  "sport": "Cricket",
+  "country": "England",
+  "tv": null
+ },
+ "4458": {
+  "league": "English County Championship Division 1",
+  "sport": "Cricket",
+  "country": "England",
+  "tv": ""
+ },
+ "4562": {
+  "league": "International Friendlies",
+  "sport": "Soccer",
+  "country": "Worldwide",
+  "tv": ""
+ }
+}
