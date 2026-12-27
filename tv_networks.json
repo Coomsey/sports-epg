@@ -1,0 +1,149 @@
+{
+ "American Football": {
+  "New Zealand": {
+   "ESPN 2 New Zealand": {
+    "count": 1,
+    "leagues": {
+     "Seattle Seahawks vs Los Angeles Rams": 1
+    }
+   },
+   "ESPN New Zealand": {
+    "count": 2,
+    "leagues": {
+     "Dallas Cowboys vs Jacksonville Jaguars": 1,
+     "Detroit Lions vs New York Giants": 1
+    }
+   },
+   "TVNZ+": {
+    "count": 1,
+    "leagues": {
+     "Miami Dolphins vs Los Angeles Chargers": 1
+    }
+   }
+  }
+ },
+ "Baseball": {
+  "Australia": {
+   "Baseball+": {
+    "count": 2,
+    "leagues": {
+     "Brisbane Bandits vs Sydney Blue Sox": 2
+    }
+   }
+  }
+ },
+ "Basketball": {
+  "New Zealand": {
+   "ESPN 2 New Zealand": {
+    "count": 2,
+    "leagues": {
+     "Boston Celtics vs Cleveland Cavaliers": 1,
+     "Golden State Warriors vs Minnesota Timberwolves": 1
+    }
+   },
+   "ESPN New Zealand": {
+    "count": 1,
+    "leagues": {
+     "Minnesota Timberwolves vs Oklahoma City Thunder": 1
+    }
+   }
+  },
+  "Spain": {
+   "DAZN Espa\u00f1a": {
+    "count": 1,
+    "leagues": {
+     "Baskonia vs CB Breogan": 1
+    }
+   }
+  }
+ },
+ "Cricket": {
+  "New Zealand": {
+   "Sky Sport 1 NZ": {
+    "count": 3,
+    "leagues": {
+     "Brisbane Heat vs Adelaide Strikers": 1,
+     "Hobart Hurricanes vs Melbourne Stars": 1,
+     "Sydney Sixers vs Brisbane Heat": 1
+    }
+   },
+   "TVNZ+": {
+    "count": 1,
+    "leagues": {
+     "Auckland Aces vs Northern Brave": 1
+    }
+   }
+  }
+ },
+ "Darts": {
+  "Finland": {
+   "Viaplay FI": {
+    "count": 1,
+    "leagues": {
+     "Paddy Power World Darts Championship Round 3 Day 1": 1
+    }
+   }
+  }
+ },
+ "Fighting": {
+  "International": {
+   "OktagonTV": {
+    "count": 1,
+    "leagues": {
+     "Oktagon 100 Jotko vs Muradov": 1
+    }
+   }
+  },
+  "United States": {
+   "TNT": {
+    "count": 1,
+    "leagues": {
+     "Collision #176 - Holiday Bash": 1
+    }
+   },
+   "USA Network": {
+    "count": 1,
+    "leagues": {
+     "SmackDown #1427": 1
+    }
+   }
+  }
+ },
+ "Rugby": {
+  "New Zealand": {
+   "Sky Sport 1 NZ": {
+    "count": 3,
+    "leagues": {
+     "Bath Rugby vs Leicester Tigers": 1,
+     "Harlequins vs Northampton Saints": 1,
+     "Sale Sharks vs Gloucester": 1
+    }
+   }
+  }
+ },
+ "Soccer": {
+  "New Zealand": {
+   "Sky Sport 2 NZ": {
+    "count": 2,
+    "leagues": {
+     "Melbourne Victory vs Wellington Phoenix": 1,
+     "Sydney FC vs Macarthur FC": 1
+    }
+   },
+   "Sky Sport 8 NZ": {
+    "count": 1,
+    "leagues": {
+     "Manchester United vs Nottingham Forest": 1
+    }
+   }
+  },
+  "United Kingdom": {
+   "Celtic TV": {
+    "count": 1,
+    "leagues": {
+     "Celtic vs Motherwell": 1
+    }
+   }
+  }
+ }
+}
