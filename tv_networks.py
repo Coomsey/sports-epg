@@ -1,39 +1,29 @@
 #!/usr/bin/env python3
-"""Research helper: asks TheSportsDB which TV channels show each sport over the next few days.
-Writes tv_networks.json: sport -> country -> channel -> {count, leagues}."""
-import json, sys, time, urllib.parse, urllib.request
-from datetime import datetime, timedelta, timezone
+"""Research helper: reads each competition's TV rights list from TheSportsDB into tv_rights.json."""
+import json, sys, time, urllib.request
 
-SPORTS = ["Soccer", "Cricket", "Tennis", "Darts", "Fighting", "Motorsport", "Baseball",
-          "American Football", "Rugby", "Basketball", "Australian Football"]
-DAYS = int(sys.argv[1]) if len(sys.argv) > 1 else 4
-out, raw = {}, 0
-today = datetime.now(timezone.utc).date()
-for sport in SPORTS:
-    for offset in range(DAYS):
-        day = today + timedelta(days=offset)
-        url = "https://www.thesportsdb.com/api/v1/json/123/eventstv.php?" + urllib.parse.urlencode({"d": str(day), "s": sport})
-        rows = []
-        for attempt in range(3):
-            try:
-                req = urllib.request.Request(url, headers={"User-Agent": "sports-epg"})
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    data = json.loads(r.read()) or {}
-                rows = data.get("tvevents") or data.get("tv") or data.get("events") or []
-                break
-            except Exception as e:
-                print(f"{sport} {day}: {e}", file=sys.stderr)
-                time.sleep(65 if "429" in str(e) else 5)
-        raw += len(rows)
-        print(f"{sport} {day}: {len(rows)} listings")
-        for r in rows:
-            ch, country, league = r.get("strChannel"), r.get("strCountry") or "?", r.get("strLeague") or r.get("strEvent") or "?"
-            if not ch:
-                continue
-            slot = out.setdefault(sport, {}).setdefault(country, {}).setdefault(ch.strip(), {"count": 0, "leagues": {}})
-            slot["count"] += 1
-            slot["leagues"][league] = slot["leagues"].get(league, 0) + 1
-        time.sleep(3)
-print("total listings:", raw)
-with open("tv_networks.json", "w", encoding="utf-8") as f:
-    json.dump(out, f, indent=1, sort_keys=True)
+IDS = [4328, 4329, 4396, 4397, 4330, 4331, 4332, 4334, 4335, 4337, 4344, 4339, 4356, 4480, 4481, 5071,
+       4482, 4570, 4668, 4429, 4849, 4456, 4416, 4387, 4433, 4391, 4424, 4370, 4486, 4443, 4461, 4460,
+       4554, 4464, 4517, 4581, 4483, 4399, 4400, 4401, 4485, 4506, 4490, 4844, 4801, 4463, 4458, 4562]
+out = {}
+for i in IDS:
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(f"https://www.thesportsdb.com/api/v1/json/123/lookupleague.php?id={i}",
+                                         headers={"User-Agent": "sports-epg"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                rows = (json.loads(r.read()) or {}).get("leagues") or []
+            if rows:
+                l = rows[0]
+                out[str(i)] = {"league": l.get("strLeague"), "sport": l.get("strSport"),
+                               "country": l.get("strCountry"), "tv": l.get("strTvRights")}
+                print(i, l.get("strLeague"), "|", l.get("strSport"), "|", len(l.get("strTvRights") or ""))
+            else:
+                print(i, "nothing")
+            break
+        except Exception as e:
+            print(i, e, file=sys.stderr)
+            time.sleep(65 if "429" in str(e) else 5)
+    time.sleep(3)
+with open("tv_rights.json", "w", encoding="utf-8") as f:
+    json.dump(out, f, indent=1)
