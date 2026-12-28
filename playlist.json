@@ -96,15 +96,9 @@
 "names": [
 "|4K| SKY SPORT 4K [LIVE-EVENT]",
 "|4K| SKY SPORTS UHD [EVENT]",
-"|4K| SKY SPORTS 1 UHD",
-"UK - SKY SPORTS MAIN EVENTS UHD",
-"UK - SKY SPORTS MAIN EVENT FHD",
-"UK - SKY SPORTS MAIN EVENT",
-"NZ - SKY SPORT 1 HD"
+"|4K| SKY SPORTS 1 UHD"
 ],
-"ids": [
-"SkySportsMainEvent.uk"
-],
+"ids": [],
 "own": true
 },
 {
@@ -5991,6 +5985,18 @@
 "own": true
 },
 {
+"id": "skysportsmainevent.uk",
+"name": "Sky Sports Main Event",
+"names": [
+"UK - SKY SPORTS MAIN EVENTS UHD",
+"UK - SKY SPORTS MAIN EVENT FHD",
+"UK - SKY SPORTS MAIN EVENT"
+],
+"ids": [
+"SkySportsMainEvent.uk"
+]
+},
+{
 "id": "skysportspremiereleague.uk",
 "name": "Sky Sports Premier League",
 "names": [
@@ -6058,9 +6064,7 @@
 "UK - SKY SPORTS CRICKET UHD",
 "UK - SKY SPORTS CRICKET FHD",
 "UK - SKY SPORTS CRICKET",
-"PSL - SKY SPORTS CRICKET HD",
-"CR - SKY SPORTS CRICKET 1",
-"CR - SKY SPORTS CRICKET UHD"
+"PSL - SKY SPORTS CRICKET HD"
 ],
 "ids": [
 "SkySportsCricket.uk"
@@ -6224,16 +6228,6 @@
 "UK - SUPERSPORT EVENTS UHD"
 ],
 "ids": []
-},
-{
-"id": "208.dstv_com",
-"name": "SuperSport Africa",
-"names": [
-"UK - SUPERSPORT 4K"
-],
-"ids": [
-"AstroSuperSport.my"
-]
 },
 {
 "id": "241.dstv_com",
@@ -7150,10 +7144,7 @@
 "names": [
 "SP - WILLOW CRICKET HD",
 "SP - WILLOW CRICKET HD (CA)",
-"PSL - WILLOW CRICKET HD",
-"CR - WILLOW CRICKET UHD",
-"CR - WILLOW CRICKET HD",
-"CR - WILLOW CRICKET HD ◉"
+"PSL - WILLOW CRICKET HD"
 ],
 "ids": [
 "US-Willow Cricket"
@@ -8009,35 +8000,6 @@
 "own": true
 },
 {
-"id": "I625.80621.schedulesdirect.org",
-"name": "Willow Xtra",
-"names": [
-"CR - WILLOW CRICKET EXTRA HD"
-],
-"ids": []
-},
-{
-"id": "Sony.Ten.1.HD.in",
-"name": "Sony Ten 1",
-"names": [
-"CR - SONY TEN 1 HD",
-"SPORTS - TEN 1 UHD",
-"SPORTS - TEN 1 FHD"
-],
-"ids": []
-},
-{
-"id": "SONY.SPORTS.TEN.3.HD.in",
-"name": "Sony Ten 3",
-"names": [
-"CR - SONY TEN 3 HD",
-"SPORTS - TEN 3 UHD",
-"SPORTS - TEN 3 FHD"
-],
-"ids": [],
-"own": true
-},
-{
 "id": "DD.Sports.in",
 "name": "DD Sports",
 "names": [
@@ -8114,6 +8076,15 @@
 "own": true
 },
 {
+"id": "Sony.Ten.1.HD.in",
+"name": "Sony Ten 1",
+"names": [
+"SPORTS - TEN 1 UHD",
+"SPORTS - TEN 1 FHD"
+],
+"ids": []
+},
+{
 "id": "Sony.Ten.2.HD.in",
 "name": "Sony Ten 2",
 "names": [
@@ -8121,6 +8092,16 @@
 "SPORTS - TEN 2 FHD"
 ],
 "ids": []
+},
+{
+"id": "SONY.SPORTS.TEN.3.HD.in",
+"name": "Sony Ten 3",
+"names": [
+"SPORTS - TEN 3 UHD",
+"SPORTS - TEN 3 FHD"
+],
+"ids": [],
+"own": true
 },
 {
 "id": "SONY.SPORTS.TEN.4.TAMIL.in",
@@ -8521,15 +8502,6 @@
 "name": "Win Sports+",
 "names": [
 "LAT - WIN SPORTS PLUS UHD"
-],
-"ids": [],
-"own": true
-},
-{
-"id": "ESPN.co",
-"name": "ESPN Colombia",
-"names": [
-"LAT - ESPN"
 ],
 "ids": [],
 "own": true

@@ -19,7 +19,7 @@ with open(sys.argv[2], encoding="utf-8") as f:
 PRE={'UK':'uk','ENG':'uk','EPL':'uk','EN':'uk','USA':'us','US':'us','SP':'us','NFL':'us','FR':'fr','CAFR':'ca','CA':'ca','CAN':'ca','NA':'us','DE':'de','AU':'au','IT':'it','ES':'es','PT':'pt','NL':'nl','BE':'be','SW':'ch','CH':'ch',
  'PL':'pl','GR':'gr','CY':'cy','CZ':'cz','SK':'sk','ALB':'al','RO':'ro','RS':'rs','CR':'hr','HR':'hr','BA':'ba','SI':'si','MK':'mk','MNG':'me','BG':'bg','HU':'hu','RUS':'ru','LT':'lt','LV':'lv','EE':'lt','UA':'ua','SE':'se','DK':'dk','NOR':'no','NO':'no','FIN':'fi','FI':'fi','ISL':'is',
  'MT':'mt','IE':'ie','NZ':'nz','BR':'br','IN':'in','SPORTS':'in','PSL':'pk','PAK':'pk','PK':'pk','TR':'tr','IS':'il','LAT':'latam','PE':'pe','VIP':'za','AF':'africa','AZ':'ke','NIG':'ng','GHA':'gh','VN':'vn','HK':'hk','PH':'ph','KR':'kr','MY':'my','TH':'th','JP':'jp','ID':'id','SG':'sg','AR':'mena','AE':'ae','QA':'mena','GE':'ge','ARM':'am','CAR':'jm','EG':'mena','KW':'mena','MA':'mena','TN':'mena','SA':'sa','KZ':'kz','F1':'uk','8K':'mena','4K':'4k','IR':'x','OSN':'mena','KU':'x','CAS':'x'}
-CAT={'808':'at','1316':'mx','1320':'co','1315':'ar','1319':'cl','1578':'cl','1317':'ec','1325':'pe','1326':'uy','1327':'cr','831':'latam','1321':'cr','1322':'cr','1164':'mena','1478':'mena','1533':'mena','789':'mena','1433':'mena','1425':'mena','1397':'mena','1488':'mena','1014':'in','1223':'pk','950':'us','1052':'x','1443':'x','821':'al','1286':'us','1192':'rs','1366':'uk','816':'au','1169':'nz','949':'us','1055':'us','1056':'us','861':'za','1580':'4k','948':'ca','947':'ca','820':'cz','1293':'cy','1295':'cy'}
+CAT={'808':'at','1316':'mx','1320':'co','1315':'ar','1319':'cl','1578':'cl','1317':'ec','1325':'pe','1326':'uy','1327':'cr','831':'latam','1321':'cr','1322':'cr','1164':'mena','1478':'mena','1533':'mena','789':'mena','1433':'mena','1425':'mena','1397':'mena','1488':'mena','1014':'in','950':'us','1052':'x','1443':'x','821':'al','1286':'us','1192':'rs','1366':'uk','816':'au','1169':'nz','949':'us','1055':'us','1056':'us','861':'za','1580':'4k','948':'ca','947':'ca','820':'cz','1293':'cy','1295':'cy'}
 ALLOW={'4k':['uk','us','fr','ca','es','de','it','au'],'uk':['uk','ie','za'],'us':['us','ca'],'ca':['ca','us'],'ie':['ie','uk'],'at':['at','de'],'de':['de'],'ch':['ch','de','fr','it'],'be':['be','nl','fr'],'cz':['cz','sk'],'sk':['sk','cz'],'rs':['rs','hr','ba','si'],'hr':['hr','rs'],'ba':['ba','rs','hr'],'si':['si','hr','rs'],'mk':['rs','hr'],'me':['rs','hr'],
  'mena':['mena','ae','sa','fr'],'ae':['ae','mena'],'sa':['sa','mena'],'latam':['mx','ar','co','cl','pe','cr','uy','ec','py'],'africa':['ng','ke','za'],'za':['za','ng','ke'],'ng':['ng','za','ke'],'ke':['ke','za','ng'],'gh':['ng','ke','za'],'pk':['pk','in','uk','us'],'in':['in','uk'],'cy':['cy','gr'],'gr':['gr','cy'],'lt':['lt','lv'],'lv':['lv','lt'],'nz':['nz','au'],'au':['au'],'my':['my','sg'],'sg':['sg','my'],'ru':['ua','kz'],'ua':['ua'],'ge':['ge','ua'],'am':['am'],'jm':['jm','us'],'fr':['fr','ch','be'],'is':['is'],'mt':['mt','it'],
  'mx':['mx','cr'],'ar':['ar'],'co':['co'],'cl':['cl'],'pe':['pe'],'uy':['uy','ar'],'cr':['cr'],'ec':['ec','co']}
@@ -36,6 +36,7 @@ def key(n):
     n=re.sub(r"\bm\. ?","m plus ",n); n=re.sub(r"movistar plus|movistar","m plus",n); n=re.sub(r"\bla liga\b","laliga",n)
     return re.sub(r"[^a-z0-9\u0370-\u03ff\u0400-\u04ff\u4e00-\u9fff]+","",n)
 SUF=re.compile(r" (AU|US|UK|IE|CA|NZ|FR|DE|AT|IT|PT|ES|BE|NL|LU|CH|DK|NO|FI|SE|LV|LT|EE|PL|CZ|SK|HU|RO|BG|RS|HR|SI|BA|AL|GR|CY|TR|IL|GE|IN|HK|TW|KR|ID|TH|VN|PH|SG|MY|MN|BR|MX|SA|MENA|Africa|Baltics|Argentina|Chile|Colombia|Perú|Ecuador|Paraguay|Uruguay|Centroamérica|México|Caribbean|Nigeria|Suomi|Premium SI)$")
+bare=lambda n: n if n=='SuperSport Africa' else SUF.sub('',n)
 AU=re.compile(r" (Melbourne|Sydney|Brisbane|Perth|Adelaide)$")
 idx=collections.defaultdict(dict)
 def add(cc,k,cid):
@@ -43,13 +44,13 @@ def add(cc,k,cid):
 name={c:n for c,n,_ in G}; country={c:cc for c,_,cc in G}
 for cid,n,cc in G: add(cc,key(n),cid)
 for cid,n,cc in G:
-    b=SUF.sub('',n)
+    b=bare(n)
     if cc=='au' and AU.search(n): add(cc,key(AU.sub('',n)),cid)
     add(cc,key(b),cid); 
 for cid,n,cc in G:
-    k=key(SUF.sub('',n))
+    k=key(bare(n))
     if re.search(r'[a-z]1$',k): add(cc,k[:-1],cid)
-    elif not re.search(r'\d$',k) and k+'2' in {key(SUF.sub('',m)) for _,m,c in G if c==cc}: add(cc,k+'1',cid)
+    elif not re.search(r'\d$',k) and k+'2' in {key(bare(m)) for _,m,c in G if c==cc}: add(cc,k+'1',cid)
 _A={
  'uk':{'Sky Sports Arena':'Sky Sports+','Sky Sports Darts':'Sky Sports F1','TNT Sports ESPN':'TNT Sports 4','TNT Sport Ultimate':'TNT Sports Ultimate','Viaplay Sport 1':'Premier Sports 1','Viaplay Sport 2':'Premier Sports 2',
    'Racing UK':'Racing TV','Premier Sport LaLiga TV':'LaLiga TV','BBC 1':'BBC One','BBC 2':'BBC Two','BBC 3':'BBC Three','ITV 1':'ITV1','ITV 4':'ITV4','Sky Sports Cricket 1':'Sky Sports Cricket','BT Box Office':'TNT Sports Box Office'},
@@ -97,7 +98,7 @@ _A={
  'lt':{'Sport 1 Baltic':'Sport 1 LT'},'pk':{'A Sport':'A Sports'},
  'pl':{'Eleven Sport 1':'Eleven Sports 1 PL'},
 }
-_A['uk'].update({'TNT Ultimate':'TNT Sports Ultimate','TNT Sports 4K':'TNT Sports Ultimate','Sky Sport':'Sky Sports Ultra HD 1','Sky Sports 1':'Sky Sports Ultra HD 1','Sky Sports 2':'Sky Sports Ultra HD 2','Sky Sports':'Sky Sports Ultra HD 1','Sky Sports Main Event 4K':'Sky Sports Ultra HD 1'})
+FOUR_K={'tntultimate':'TNT Sports Ultimate','tntsport':'TNT Sports Ultimate','skysport':'Sky Sports Ultra HD 1','skysport1':'Sky Sports Ultra HD 1','skysport2':'Sky Sports Ultra HD 2'}
 ALIAS={}; _bad=[]
 _byname={(cc,n):cid for cid,n,cc in G}
 for cc,d in _A.items():
@@ -123,6 +124,7 @@ def parse(r):
 def find(cc,body):
     k=key(body)
     if not k: return None
+    if cc=='4k' and k in FOUR_K: return next((c for c,n,_ in G if n==FOUR_K[k]),None)
     for c in ALLOW.get(cc,[cc] if cc else []):
         for kk in (ALIAS.get((c,k)),ALIAS.get((None,k)),k):
             if kk and kk in idx[c]: return idx[c][kk]
@@ -141,7 +143,9 @@ for r in R:
 
 if __name__ == "__main__":
     names, votes = collections.OrderedDict(), collections.defaultdict(collections.Counter)
+    seen = {}  # one playlist name belongs to one guide channel, also where the playlist repeats it in other groups
     for r, cc, body, g in res:
+        g = seen.setdefault(r["name"], g)
         names.setdefault(g, [])
         if r["name"] not in names[g]:
             names[g].append(r["name"])
