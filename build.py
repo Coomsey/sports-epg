@@ -685,6 +685,7 @@ def world_game(p, start):
                   lambda _: f'<title lang="en">{escape(show)}</title><sub-title lang="en">{escape(names)}</sub-title>', p, count=1)
 
 
+COUNTRY = {}  # channel id -> country, for channels.json
 TAKEN_IDS = set()  # channel ids that the earlier parts of the guide already use
 
 
@@ -738,6 +739,7 @@ def build_world():
             taken.add(cid)
             out_id[m.group(1)] = cid
             chans.append(f'  <channel id="{escape(unescape(cid), {chr(34): "&quot;"})}"><display-name>{escape(name)}</display-name></channel>')
+            COUNTRY[unescape(cid)] = src["cc"]
             logo = world.logo_for(name, src, index) or world.logo_for(base, src, index)
             theirs = re.search(r'<icon src="(https://[^"]+)"', m.group(2))
             theirs = urllib.parse.quote(unescape(theirs.group(1)), safe=":/?&=%+,;~@!$()*'#") if theirs and not BAD_ICONS.search(theirs.group(1)) else None
@@ -903,6 +905,62 @@ def channel_logos(chans):
     return out
 
 
+def playlist_match(chans, progs):
+    """Fit the guide to the owner's playlist (playlist.json, made by match_playlist.py): each channel also
+    carries the names the playlist uses for it, and answers to the channel ids the playlist asks for."""
+    try:
+        with open("playlist.json", encoding="utf-8") as f:
+            wanted = json.load(f)
+    except Exception as e:
+        print(f"playlist: {e}", file=sys.stderr)
+        return chans, progs
+    quote = lambda t: escape(t, {chr(34): "&quot;"})
+    entries, names = {}, Counter()
+    for i, c in enumerate(chans):
+        cid = unescape(re.search(r'<channel\b[^>]*?\bid="([^"]+)"', c).group(1))
+        name = unescape(re.search(r"<display-name[^>]*>([^<]*)", c).group(1))
+        entries[cid] = (i, name)
+        names[name] += 1
+    by_name = {name: cid for cid, (_, name) in entries.items() if names[name] == 1}
+    # the playlist's ids for TNT Sports 1-4 are the ones this guide's source gives to 5-8
+    renamed = {f"TNTSport{n}.uk": f"tntsports{n + 4}.uk" for n in range(1, 5) if f"TNTSport{n}.uk" in entries}
+    used = {cid.lower() for cid in entries} - {cid.lower() for cid in renamed}
+    copies = {}  # channel id -> further ids that need a copy of its listings
+    for w in wanted:
+        cid = w["id"] if w["id"] in entries else by_name.get(w["name"])
+        if not cid:
+            continue
+        i, _ = entries[cid]
+        have = set(re.findall(r"<display-name[^>]*>([^<]*)", chans[i]))
+        extra = "".join(f"<display-name>{escape(n)}</display-name>" for n in w["names"] if escape(n) not in have)
+        chans[i] = re.sub(r"((?:\s*<display-name[^>]*>[^<]*</display-name>)+)", lambda m: m.group(1) + extra, chans[i], count=1)
+        ids = [x for x in w["ids"] if x.lower() not in used]
+        if w.get("own") and ids and cid not in renamed:  # a channel that nobody has mapped by hand yet takes the playlist's id
+            renamed[cid] = ids.pop(0)
+            used.add(renamed[cid].lower())
+        used.update(x.lower() for x in ids)
+        if ids:
+            copies[cid] = ids
+    out_c, out_p = [], []
+    for c in chans:
+        cid = unescape(re.search(r'<channel\b[^>]*?\bid="([^"]+)"', c).group(1))
+        for new in [renamed.get(cid, cid)] + copies.get(cid, []):
+            out_c.append(re.sub(r'(<channel\b[^>]*?\bid=")[^"]+"', lambda m: m.group(1) + quote(new) + '"', c, count=1))
+    extra = 0
+    for p in progs:
+        m = re.search(r'channel="([^"]+)"', p[:p.index(">")])
+        cid = unescape(m.group(1))
+        out_p.append(p if cid not in renamed else p.replace(m.group(0), f'channel="{quote(renamed[cid])}"', 1))
+        if cid in copies:
+            lean = re.sub(r"\s*<(desc|category)\b[^>]*(/>|>.*?</\1>)", "", p, flags=re.S)
+            for new in copies[cid]:
+                out_p.append(lean.replace(m.group(0), f'channel="{quote(new)}"', 1))
+                extra += 1
+    print(f"playlist: {sum(len(w['names']) for w in wanted)} names on {len(wanted)} channels, "
+          f"{len(renamed)} ids changed, {sum(map(len, copies.values()))} ids added ({extra} programmes)")
+    return out_c, out_p
+
+
 WIDGET_FIXTURE = re.compile(r"\s(v|vs\.?|at|@)\s", re.I)
 
 
@@ -969,6 +1027,11 @@ def main():
         sys.exit("no guide data fetched; keeping the previous file")
     progs = fixture_headers(progs)
     chans = channel_logos(chans)
+    with open("channels.json", "w", encoding="utf-8") as f:  # what the guide has, before it is fitted to the playlist
+        rows = [(unescape(re.search(r'<channel\b[^>]*?\bid="([^"]+)"', c).group(1)), unescape(re.search(r"<display-name[^>]*>([^<]*)", c).group(1))) for c in chans]
+        json.dump([[i, n, COUNTRY.get(i) or ("uk" if i.lower().endswith(".uk") else "us" if re.search(r"\.us$|schedulesdirect|gracenote", i) else "au")]
+                   for i, n in rows], f, ensure_ascii=False, indent=0)
+    chans, progs = playlist_match(chans, progs)
     out = ('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="sports-epg">\n'
            + "\n".join(chans) + "\n" + "\n".join(progs) + "\n</tv>\n")
     prune_match_art()

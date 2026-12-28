@@ -1,0 +1,8822 @@
+[
+{
+"id": "TF1.fr",
+"name": "TF1",
+"names": [
+"|4K| TF1 HDR/UHD/4K",
+"|4K| TF1 UHD/4K",
+"FR - TF1 HEVC",
+"FR - TF1 FHD ◉",
+"FR - TF 1 UHD",
+"FR - TF 1",
+"FR - TF1 HD",
+"FR - TF1 4K",
+"BE - TF1 HD"
+],
+"ids": [
+"TF1.fr"
+],
+"own": true
+},
+{
+"id": "NESN+.New.England.Sports.Network.Plus.us2",
+"name": "NESN+",
+"names": [
+"|4K| NESN UHD/4K+",
+"SP - NESN PLUS HD"
+],
+"ids": [
+"NewEnglandSportsNetworkPlus.us"
+],
+"own": true
+},
+{
+"id": "M6.fr",
+"name": "M6",
+"names": [
+"|4K| M6 UHD/4K",
+"FR - M6 HEVC",
+"FR - M6 FHD ◉",
+"FR - M6 UHD",
+"FR - M6",
+"FR - M6 HD",
+"FR - M6 4K"
+],
+"ids": [
+"M6.fr"
+],
+"own": true
+},
+{
+"id": "canalplushdr.fr",
+"name": "CANAL+ FR",
+"names": [
+"|4K| CANAL+ HDR/UHD/4K",
+"FR - CANAL+ HEVC",
+"FR - CANAL+ FHD",
+"FR - CANAL+",
+"FR - CANAL+ UHD",
+"FR - CANAL+ HD",
+"FR - CANAL+ 4K"
+],
+"ids": [
+"CanalPlus.fr"
+]
+},
+{
+"id": "La 1 HD",
+"name": "La 1",
+"names": [
+"|4K| LA 1 UHD",
+"ES - LA 1 HD",
+"ES - LA 1 HEVC"
+],
+"ids": [
+"LaOtra.es",
+"LA1.es"
+]
+},
+{
+"id": "RTL.de",
+"name": "RTL DE",
+"names": [
+"|4K| RTL UHD",
+"DE - RTL HD",
+"DE - RTL UHD",
+"DE - RTL 4K"
+],
+"ids": [
+"RTL.de"
+],
+"own": true
+},
+{
+"id": "Sky.Sports.Ultra.HD.1.uk",
+"name": "Sky Sports Ultra HD 1",
+"names": [
+"|4K| SKY SPORT 4K [LIVE-EVENT]",
+"|4K| SKY SPORTS UHD [EVENT]",
+"|4K| SKY SPORTS 1 UHD",
+"UK - SKY SPORTS MAIN EVENTS UHD",
+"UK - SKY SPORTS MAIN EVENT FHD",
+"UK - SKY SPORTS MAIN EVENT",
+"NZ - SKY SPORT 1 HD"
+],
+"ids": [
+"SkySportsMainEvent.uk"
+],
+"own": true
+},
+{
+"id": "Sky.Sports.Ultra.HD.2.uk",
+"name": "Sky Sports Ultra HD 2",
+"names": [
+"|4K| SKY SPORTS 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "skysportsf1.uk",
+"name": "Sky Sports F1",
+"names": [
+"|4K| SKY SPORTS F1 UHD",
+"|4K| SKY SPORTS DARTS UHD",
+"UK - SKY SPORTS DARTS UHD",
+"UK - SKY SPORTS F1 HD",
+"UK - SKY SPORTS DARTS FHD",
+"UK - SKY SPORTS DARTS",
+"F1 - SKY SPORTS F1",
+"F1 - SKY SPORTS F1 FHD",
+"F1 - SKY SPORTS F1 HD"
+],
+"ids": [
+"SkySportsF1.uk"
+]
+},
+{
+"id": "tntsportsultimate.uk",
+"name": "TNT Sports Ultimate",
+"names": [
+"|4K| TNT ULTIMATE 4K+ [LIVE-EVENT]",
+"|4K| TNT SPORTS UHD [EVENT]",
+"UK - TNT SPORT ULTIMATE"
+],
+"ids": [
+"TNTUltimate.uk"
+],
+"own": true
+},
+{
+"id": "Sportsnet360.ca",
+"name": "Sportsnet 360",
+"names": [
+"|4K| SPORTSNET 360 UHD",
+"SP - SPORTSNET 360 HD",
+"CA - SPORTSNET 360 HD",
+"CA - VIP SPORTSNET 360 HD",
+"CA-BK- SPORTSNET 360 HD",
+"CA - SPORTSNET 360 UHD"
+],
+"ids": [
+"ca.Sportsnet 360 HD",
+"Sportsnet360.ca"
+]
+},
+{
+"id": "ESPN.us",
+"name": "ESPN",
+"names": [
+"|4K| ESPN UHD",
+"SP - ESPN 1 HD",
+"SP - ESPN (ACCN) HD"
+],
+"ids": [
+"ESPN.us"
+]
+},
+{
+"id": "DAZN LaLiga HD",
+"name": "DAZN LaLiga",
+"names": [
+"|4K| DAZN LA LIGA TV UHD",
+"ES - DAZN LALIGA SD",
+"ES - DAZN LALIGA FHD",
+"ES - DAZN LALIGA HD"
+],
+"ids": [
+"DaznLaLiga.es"
+]
+},
+{
+"id": "DAZN.1.fr",
+"name": "DAZN 1 FR",
+"names": [
+"FR - DAZN 1 FHD",
+"FR - DAZN FHD",
+"FR - DAZN 1 HD",
+"FR - DAZN 1 SD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "France.2..fr",
+"name": "France 2",
+"names": [
+"FR - FRANCE 2 HEVC",
+"FR - FRANCE 2 FHD ◉",
+"FR - FRANCE 2 UHD",
+"FR - FRANCE 2",
+"FR - FRANCE 2 4K",
+"BE - FRANCE 2 HD"
+],
+"ids": [
+"France2.fr"
+],
+"own": true
+},
+{
+"id": "France.3.fr",
+"name": "France 3",
+"names": [
+"FR - FRANCE 3 HEVC",
+"FR - FRANCE 3 FHD ◉",
+"FR - FRANCE 3 UHD",
+"FR - FRANCE 3",
+"FR - FRANCE 3 4K",
+"BE - FRANCE 3 HD"
+],
+"ids": [
+"France3.fr"
+],
+"own": true
+},
+{
+"id": "W9.fr",
+"name": "W9",
+"names": [
+"FR - W9 HEVC",
+"FR - W9 FHD ◉",
+"FR - W9 UHD",
+"FR - W9",
+"FR - W9 4K"
+],
+"ids": [
+"W9.fr"
+],
+"own": true
+},
+{
+"id": "tmc.fr",
+"name": "TMC",
+"names": [
+"FR - TMC HEVC",
+"FR - TMC FHD",
+"FR - TMC UHD",
+"FR - TMC"
+],
+"ids": [
+"TMC.fr"
+],
+"own": true
+},
+{
+"id": "canalplussport.fr",
+"name": "Canal+ Sport FR",
+"names": [
+"FR - CANAL+ SPORT HEVC",
+"FR - CANAL+ SPORT FHD",
+"FR - CANAL+ SPORT",
+"FR - CANAL+ SPORT UHD",
+"FR - CANAL+SPORT HD",
+"FR - CANAL+ SPORT 4K"
+],
+"ids": [
+"CanalPlusSport.fr"
+]
+},
+{
+"id": "canalplussport360.fr",
+"name": "CANAL+ SPORT 360 FR",
+"names": [
+"FR - CANAL+ SPORT 360 HEVC",
+"FR - CANAL+ 360 HD",
+"FR - CANAL+ SPORT 360 UHD",
+"FR - CANAL+SPORT360 HD",
+"FR - CANAL+ 360 4K"
+],
+"ids": [
+"CanalPlusSport360.fr",
+"CanalPlusDecale.fr"
+]
+},
+{
+"id": "canalplusfoot.fr",
+"name": "CANAL+ FOOT FR",
+"names": [
+"FR - CANAL+ FOOT HEVC",
+"FR - CANAL+ FOOT HD",
+"FR - CANAL+ FOOT UHD",
+"FR - CANAL+FOOT HD"
+],
+"ids": [
+"CanalPlusFoot.fr"
+]
+},
+{
+"id": "CANAL+.PREMIER.LEAGUE.ch",
+"name": "CANAL+ Premier League",
+"names": [
+"FR - CANAL+ PL HEVC",
+"FR - CANAL+ PL FHD",
+"FR - CANAL+ PL",
+"FR - CANAL+ PL UHD",
+"FR - CANAL+PREMIER LEAGUE"
+],
+"ids": [
+"CanalPlusPremierLeague.fr"
+],
+"own": true
+},
+{
+"id": "beinsports1.fr",
+"name": "beIN Sports 1 FR",
+"names": [
+"FR - beIN SPORTS 1 HEVC",
+"FR - BEIN SPORTS 1 FHD",
+"FR - BEIN SPORTS 1",
+"FR - BEIN SPORTS 1 UHD",
+"FR - BEIN SPORTS 1 HD",
+"FR - BEIN SPORTS 1 4K",
+"8K - BEIN SPORTS 1 FRANCE ᴴᴰ",
+"8K - BEIN SPORTS 1 FRANCE ᴿᴬᵂ",
+"BEIN SPORTS 1 FR ULTRA FHD",
+"BEIN SPORTS FRENCH 1 4K",
+"AR - BEIN SPORTS 1 FRANCE HD",
+"AR - BEIN SPORTS 1 FRANCE FHD"
+],
+"ids": [
+"BeinSports1.fr"
+]
+},
+{
+"id": "beinsports2.fr",
+"name": "beIN Sports 2 FR",
+"names": [
+"FR - beIN SPORTS 2 HEVC",
+"FR - BEIN SPORTS 2 FHD",
+"FR - BEIN SPORTS 2",
+"FR - BEIN SPORTS 2 UHD",
+"FR - BEIN SPORTS 2 HD",
+"FR - BEIN SPORTS 2 4K",
+"8K - BEIN SPORTS 2 FRANCE ᴴᴰ",
+"8K - BEIN SPORTS 2 FRANCE ᴿᴬᵂ",
+"BEIN SPORTS 2 FR ULTRA FHD",
+"BEIN SPORTS FRENCH 2 4K",
+"AR - BEIN SPORTS 2 FRANCE HD",
+"AR - BEIN SPORTS 2 FRANCE FHD"
+],
+"ids": [
+"BeinSports2.fr"
+]
+},
+{
+"id": "beinsports3.fr",
+"name": "beIN Sports 3 FR",
+"names": [
+"FR - beIN SPORTS 3 HEVC",
+"FR - BEIN SPORTS 3 FHD",
+"FR - BEIN SPORTS 3",
+"FR - BEIN SPORTS 3 UHD",
+"FR - BEIN SPORTS 3 HD",
+"FR - BEIN SPORTS 3 4K",
+"8K - BEIN SPORTS 3 FRANCE ᴴᴰ",
+"8K - BEIN SPORTS 3 FRANCE ᴿᴬᵂ",
+"BEIN SPORTS 3 FR ULTRA FHD",
+"BEIN SPORTS FRENCH 3 4K",
+"AR - BEIN SPORTS 3 FRANCE HD",
+"AR - BEIN SPORTS 3 FRANCE FHD"
+],
+"ids": [
+"BeinSports3.fr",
+"beINSports3En.qa",
+"BeinSports3EnEn.qa"
+]
+},
+{
+"id": "rmcsport1.fr",
+"name": "RMC Sport 1",
+"names": [
+"FR - RMC SPORT 1 HEVC",
+"FR - RMC SPORT 1 FHD",
+"FR - RMC SPORT 1 FHD •",
+"FR - RMC SPORT 1",
+"FR - RMC SPORT 1 UHD",
+"FR - RMC SPORT 1 4K"
+],
+"ids": [
+"RMCSport1.fr"
+]
+},
+{
+"id": "rmcsport2.fr",
+"name": "RMC Sport 2",
+"names": [
+"FR - RMC SPORT 2 HEVC",
+"FR - RMC SPORT 2 FHD",
+"FR - RMC SPORT 2",
+"FR - RMC SPORT 2 UHD",
+"FR - RMC SPORT 2 4K"
+],
+"ids": [
+"RMCSport2.fr"
+]
+},
+{
+"id": "infosportplus.fr",
+"name": "infosport+",
+"names": [
+"FR - INFOSPORT+ HEVC",
+"FR - INFOSPORT FHD",
+"FR - INFOSPORT",
+"FR - INFOSPORT UHD",
+"FR - INFOSPORT+"
+],
+"ids": [
+"InfosportPlus.fr"
+]
+},
+{
+"id": "léquipe.fr",
+"name": "L'Équipe",
+"names": [
+"FR - L'ÉQUIPE 21 HEVC",
+"FR - L'EQUIPE FHD",
+"FR - EQUIPE 21",
+"FR - EQUIPE 21 UHD",
+"FR - L'ÉQUIPE SPORT ᴿᴬᵂ",
+"FR - L'ÉQUIPE SPORT ᴴᴰ",
+"FR - L'EQUIPE"
+],
+"ids": [
+"LEquipe21.fr"
+],
+"own": true
+},
+{
+"id": "Sport.en.France.fr",
+"name": "Sport en France",
+"names": [
+"FR - SPORTS EN FRANCE HEVC",
+"FR - SPORT EN FRANCE FHD",
+"FR - SPORTS EN FRANCE",
+"FR - SPORTS EN FRANCE UHD",
+"FR - SPORT EN FRANCE"
+],
+"ids": [
+"SportEnFrance.fr"
+],
+"own": true
+},
+{
+"id": "eurosport1.fr",
+"name": "Eurosport 1 FR",
+"names": [
+"FR - EUROSPORT HEVC",
+"FR - EUROSPORT 1 FHD",
+"FR - EUROSPORT 1",
+"FR - EUROSPORT 1 UHD",
+"FR - EUROSPORT 1 HD"
+],
+"ids": [
+"Eurosport1.fr"
+]
+},
+{
+"id": "eurosport2.fr",
+"name": "Eurosport 2 FR",
+"names": [
+"FR - EUROSPORT 2 HEVC",
+"FR - EUROSPORT 2 FHD",
+"FR - EUROSPORT 2",
+"FR - EUROSPORT 2 UHD",
+"FR - EUROSPORT 2 HD"
+],
+"ids": [
+"Eurosport2.fr"
+]
+},
+{
+"id": "RMC.Sport.Live.3.fr",
+"name": "RMC Sport Live 3",
+"names": [
+"FR - RMC SPORT 3 LIVE FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "RMC.Sport.Live.4.fr",
+"name": "RMC Sport Live 4",
+"names": [
+"FR - RMC SPORT 4 LIVE FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beIN.SPORTS.MAX.4.fr",
+"name": "beIN Sports MAX 4 FR",
+"names": [
+"FR - BEIN SPORTS MAX 4 UHD",
+"FR - BEIN SPORTS MAX 4"
+],
+"ids": [
+"Bein4Max.fr"
+],
+"own": true
+},
+{
+"id": "beIN.SPORTS.MAX.5.fr",
+"name": "beIN Sports MAX 5 FR",
+"names": [
+"FR - BEIN SPORTS MAX 5 UHD",
+"FR - BEIN SPORTS MAX 5"
+],
+"ids": [
+"Bein5Max.fr"
+],
+"own": true
+},
+{
+"id": "beIN.SPORTS.MAX.6.fr",
+"name": "beIN Sports MAX 6 FR",
+"names": [
+"FR - BEIN SPORTS MAX 6 UHD",
+"FR - BEIN SPORTS MAX 6"
+],
+"ids": [
+"Bein6Max.fr"
+],
+"own": true
+},
+{
+"id": "beIN.SPORTS.MAX.7.fr",
+"name": "beIN Sports MAX 7 FR",
+"names": [
+"FR - BEIN SPORTS MAX 7 UHD",
+"FR - BEIN SPORTS MAX 7"
+],
+"ids": [
+"Bein7Max.fr"
+],
+"own": true
+},
+{
+"id": "beIN.SPORTS.MAX.8.fr",
+"name": "beIN Sports MAX 8 FR",
+"names": [
+"FR - BEIN SPORTS MAX 8 UHD",
+"FR - BEIN SPORTS MAX 8"
+],
+"ids": [
+"Bein8Max.fr"
+],
+"own": true
+},
+{
+"id": "beIN.SPORTS.MAX.9.fr",
+"name": "beIN Sports MAX 9 FR",
+"names": [
+"FR - BEIN SPORTS MAX 9 UHD",
+"FR - BEIN SPORTS MAX 9"
+],
+"ids": [
+"Bein9Max.fr"
+],
+"own": true
+},
+{
+"id": "beIN.SPORTS.MAX.10.fr",
+"name": "beIN Sports MAX 10 FR",
+"names": [
+"FR - BEIN SPORTS MAX 10 UHD",
+"FR - BEIN SPORTS MAX 10"
+],
+"ids": [
+"Bein10Max.fr"
+],
+"own": true
+},
+{
+"id": "ligue1plus.fr",
+"name": "Ligue 1+",
+"names": [
+"FR - LIGUE1+ HD ( Vendredi Match )",
+"FR - LIGUE1+ HD ( Samedi Match 1)",
+"FR - LIGUE1+ HD ( Samedi Match 2)",
+"FR - LIGUE1+ HD (Canal Multiplex LIVE ONLY )",
+"FR - LIGUE1+ HD (Dimanche 1er match)",
+"FR - LIGUE1+ HD ( Dimanche 2eme Match )",
+"FR - LIGUE1+ HD ( Dimanche 3ème Match )",
+"FR - LIGUE1+ HD ( Dimanche 4ème MATCH )",
+"FR - LIGUE1+ FHD ( Vendredi Match )",
+"FR - LIGUE1+ FHD ( Samedi Match 1)",
+"FR - LIGUE1+ FHD ( Samedi Match 2)",
+"FR - LIGUE1+ FHD (Canal Multiplex Live Only )",
+"FR - LIGUE1+ FHD (Dimanche 1er Match)",
+"FR - LIGUE1+ FHD ( Dimanche 2eme Match )",
+"FR - LIGUE1+ FHD ( Dimanche 3eme Match )",
+"FR - LIGUE1+ FHD ( Dimanche 4eme MATCH )",
+"FR - LIGUE1 + 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus2.fr",
+"name": "Ligue 1+ 2",
+"names": [
+"FR - LIGUE1 + 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus3.fr",
+"name": "Ligue 1+ 3",
+"names": [
+"FR - LIGUE1 + 3"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus4.fr",
+"name": "Ligue 1+ 4",
+"names": [
+"FR - LIGUE1 + 4"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus5.fr",
+"name": "Ligue 1+ 5",
+"names": [
+"FR - LIGUE1 + 5"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus6.fr",
+"name": "Ligue 1+ 6",
+"names": [
+"FR - LIGUE1 + 6"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus7.fr",
+"name": "Ligue 1+ 7",
+"names": [
+"FR - LIGUE1 + 7"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus8.fr",
+"name": "Ligue 1+ 8",
+"names": [
+"FR - LIGUE1 + 8"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus9.fr",
+"name": "Ligue 1+ 9",
+"names": [
+"FR - LIGUE1 + 9"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ligue1plus10.fr",
+"name": "Ligue 1+ 10",
+"names": [
+"FR - LIGUE1 + 10"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.1.fr",
+"name": "CANAL+ Live 1 FR",
+"names": [
+"FR - CANAL+ LIVE 1",
+"FR - CANAL+LIVE 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.2.fr",
+"name": "CANAL+ Live 2 FR",
+"names": [
+"FR - CANAL+ LIVE 2",
+"FR - CANAL+LIVE 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.3.fr",
+"name": "CANAL+ Live 3 FR",
+"names": [
+"FR - CANAL+ LIVE 3",
+"FR - CANAL+LIVE 3"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.4.fr",
+"name": "CANAL+ Live 4 FR",
+"names": [
+"FR - CANAL+ LIVE 4",
+"FR - CANAL+LIVE 4"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.5.fr",
+"name": "CANAL+ Live 5 FR",
+"names": [
+"FR - CANAL+ LIVE 5",
+"FR - CANAL+LIVE 5"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.6.fr",
+"name": "CANAL+ Live 6 FR",
+"names": [
+"FR - CANAL+ LIVE 6",
+"FR - CANAL+LIVE 6"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.7.fr",
+"name": "CANAL+ Live 7 FR",
+"names": [
+"FR - CANAL+ LIVE 7",
+"FR - CANAL+LIVE 7"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.8.fr",
+"name": "CANAL+ Live 8 FR",
+"names": [
+"FR - CANAL+ LIVE 8",
+"FR - CANAL+LIVE 8"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.9.fr",
+"name": "CANAL+ Live 9 FR",
+"names": [
+"FR - CANAL+ LIVE 9",
+"FR - CANAL+LIVE 9"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.10.fr",
+"name": "CANAL+ Live 10 FR",
+"names": [
+"FR - CANAL+ LIVE 10",
+"FR - CANAL+LIVE 10"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.11.fr",
+"name": "CANAL+ Live 11 FR",
+"names": [
+"FR - CANAL+ LIVE 11",
+"FR - CANAL+LIVE 11"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.12.fr",
+"name": "CANAL+ Live 12 FR",
+"names": [
+"FR - CANAL+ LIVE 12",
+"FR - CANAL+LIVE 12"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.13.fr",
+"name": "CANAL+ Live 13 FR",
+"names": [
+"FR - CANAL+ LIVE 13",
+"FR - CANAL+LIVE 13"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.14.fr",
+"name": "CANAL+ Live 14 FR",
+"names": [
+"FR - CANAL+ LIVE 14",
+"FR - CANAL+LIVE 14"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.15.fr",
+"name": "CANAL+ Live 15 FR",
+"names": [
+"FR - CANAL+ LIVE 15",
+"FR - CANAL+LIVE 15"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.16.fr",
+"name": "CANAL+ Live 16 FR",
+"names": [
+"FR - CANAL+ LIVE 16",
+"FR - CANAL+LIVE 16"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.17.fr",
+"name": "CANAL+ Live 17 FR",
+"names": [
+"FR - CANAL+ LIVE 17",
+"FR - CANAL+LIVE 17"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.18.fr",
+"name": "CANAL+ Live 18 FR",
+"names": [
+"FR - CANAL+ LIVE 18",
+"FR - CANAL+LIVE 18"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+LIVE.19.fr",
+"name": "CANAL+ Live 19 FR",
+"names": [
+"FR - CANAL+ LIVE 19"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "novo19.fr",
+"name": "Novo19",
+"names": [
+"FR - NOVO19"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsnews.qa",
+"name": "beIN Sports News MENA",
+"names": [
+"8K - BEIN SPORTS NEWS ᴴᴰ",
+"8K - BEIN SPORTS NEWS SD",
+"8K - BEIN SPORTS NEWS LQ",
+"8K - BEIN SPORTS NEWS ᴿᴬᵂ",
+"BEIN SPORTS NEWS ᵁᴴᴰ 8K",
+"BEIN SPORTS NEWS ULTRA FHD",
+"BEIN SPORTS NEWS 4K",
+"AR - BEIN SPORTS NEWS LQ",
+"AR - BEIN SPORTS NEWS HD",
+"AR - BEIN SPORTS NEWS FHD"
+],
+"ids": [
+"beINSportsNews.qa"
+],
+"own": true
+},
+{
+"id": "beinsportsglobal.qa",
+"name": "beIN Sports Global MENA",
+"names": [
+"8K - BEIN SPORTS GLOBAL ᴴᴰ",
+"8K - BEIN SPORTS GLOBAL SD",
+"8K - BEIN SPORTS GLOBAL LQ",
+"8K - BEIN SPORTS GLOBAL ᴿᴬᵂ",
+"BEIN SPORTS GLOBAL ᵁᴴᴰ 8K",
+"BEIN SPORTS GLOBAL ULTRA FHD",
+"BEIN SPORTS GLOBAL 4K",
+"AR - BEIN SPORTS GLOBAL LQ",
+"AR - BEIN SPORTS GLOBAL HD",
+"AR - BEIN SPORTS GLOBAL FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beIN_SPORTS1_DIGITAL_Mono_EN.bein",
+"name": "beIN Sports 1 MENA",
+"names": [
+"8K - BEIN SPORTS 1 ᴴᴰ",
+"8K - BEIN SPORTS 1 SD",
+"8K - BEIN SPORTS 1 LQ",
+"8K - BEIN SPORTS 1 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 1 ᴿᴬᵂ",
+"BEIN SPORTS1 ᵁᴴᴰ8K",
+"BEIN SPORTS 1 ᵁᴴᴰ 4K",
+"BEIN SPORTS 1 Gᵁᴴᴰ",
+"BEIN SPORTS 1 720",
+"BEIN SPORTS 1 4k",
+"BEIN SPORTS 1 480",
+"BEIN SPORTS 1 UHD",
+"BEIN SPORTS 1 HEVC",
+"BEIN SPORTS 1 ULTRA FHD",
+"BEIN SPORTS 1 4K",
+"AR - BEIN SPORTS 1 ᵁᴴᴰ",
+"AR - BEIN SPORTS 1 LQ",
+"AR - BEIN SPORTS 1 HD",
+"AR - BEIN SPORTS 1 HEVC",
+"AR - BEIN SPORTS 1 UHD",
+"AR - BEIN SPORTS 1 FHD"
+],
+"ids": [
+"beINSports1Ar.qa",
+"beINSports1En.qa"
+]
+},
+{
+"id": "beIN_SPORTS2_DIGITAL_Mono_EN.bein",
+"name": "beIN Sports 2 MENA",
+"names": [
+"8K - BEIN SPORTS 2 ᴴᴰ",
+"8K - BEIN SPORTS 2 SD",
+"8K - BEIN SPORTS 2 LQ",
+"8K - BEIN SPORTS 2 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 2 ᴿᴬᵂ",
+"BEIN SPORTS2 ᵁᴴᴰ 8K",
+"BEIN SPORTS 2 ᵁᴴᴰ 4K",
+"BEIN SPORTS 2 Gᵁᴴᴰ",
+"BEIN SPORTS 2 720",
+"BEIN SPORTS 2 4k",
+"BEIN SPORTS 2 480",
+"BEIN SPORTS 2 UHD",
+"BEIN SPORTS 2 HEVC",
+"BEIN SPORTS 2 ULTRA FHD",
+"BEIN SPORTS 2 4K",
+"AR - BEIN SPORTS 2 ᵁᴴᴰ",
+"AR - BEIN SPORTS 2 LQ",
+"AR - BEIN SPORTS 2 HD",
+"AR - BEIN SPORTS 2 HEVC",
+"AR - BEIN SPORTS 2 UHD",
+"AR - BEIN SPORTS 2 FHD"
+],
+"ids": [
+"beINSports2Ar.qa",
+"beINSports2En.qa"
+]
+},
+{
+"id": "beIN_SPORTS3_DIGITAL_Mono_EN.bein",
+"name": "beIN Sports 3 MENA",
+"names": [
+"8K - BEIN SPORTS 3 ᴴᴰ",
+"8K - BEIN SPORTS 3 SD",
+"8K - BEIN SPORTS 3 LQ",
+"8K - BEIN SPORTS 3 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 3 ᴿᴬᵂ",
+"BEIN SPORTS3 ᵁᴴᴰ 8K",
+"BEIN SPORTS 3 ᵁᴴᴰ 4K",
+"BEIN SPORTS 3 Gᵁᴴᴰ",
+"BEIN SPORTS 3 720",
+"BEIN SPORTS 3 4k",
+"BEIN SPORTS 3 480",
+"BEIN SPORTS 3 UHD",
+"BEIN SPORTS 3 HEVC",
+"BEIN SPORTS 3 ULTRA FHD",
+"BEIN SPORTS 3 4K",
+"AR - BEIN SPORTS 3 ᵁᴴᴰ",
+"AR - BEIN SPORTS 3 LQ",
+"AR - BEIN SPORTS 3 HD",
+"AR - BEIN SPORTS 3 HEVC",
+"AR - BEIN SPORTS 3 UHD",
+"AR - BEIN SPORTS 3 FHD"
+],
+"ids": [
+"beINSports3Ar.qa"
+]
+},
+{
+"id": "beIN_SPORTS4_DIGITAL_Mono_EN.bein",
+"name": "beIN Sports 4 MENA",
+"names": [
+"8K - BEIN SPORTS 4 ᴴᴰ",
+"8K - BEIN SPORTS 4 SD",
+"8K - BEIN SPORTS 4 LQ",
+"8K - BEIN SPORTS 4 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 4 ᴿᴬᵂ",
+"BEIN SPORTS4 ᵁᴴᴰ 8K",
+"BEIN SPORTS 4 ᵁᴴᴰ 4K",
+"BEIN SPORTS 4 Gᵁᴴᴰ",
+"BEIN SPORTS 4 720",
+"BEIN SPORTS 4 4k",
+"BEIN SPORTS 4 480",
+"BEIN SPORTS 4 HEVC",
+"BEIN SPORTS 4 ULTRA FHD",
+"BEIN SPORTS 4 4K",
+"AR - BEIN SPORTS 4 ᵁᴴᴰ",
+"AR - BEIN SPORTS 4 LQ",
+"AR - BEIN SPORTS 4 HD",
+"AR - BEIN SPORTS 4 HEVC",
+"AR - BEIN SPORTS 4 FHD"
+],
+"ids": [
+"beINSports4Ar.qa"
+]
+},
+{
+"id": "beIN_SPORTS5_DIGITAL_Mono_EN.bein",
+"name": "beIN Sports 5 MENA",
+"names": [
+"8K - BEIN SPORTS 5 ᴴᴰ",
+"8K - BEIN SPORTS 5 SD",
+"8K - BEIN SPORTS 5 LQ",
+"8K - BEIN SPORTS 5 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 5 ᴿᴬᵂ",
+"BEIN SPORTS5 ᵁᴴᴰ 8K",
+"BEIN SPORTS 5 ᵁᴴᴰ 4K",
+"BEIN SPORTS 5 Gᵁᴴᴰ",
+"BEIN SPORTS 5 720",
+"BEIN SPORTS 5 4k",
+"BEIN SPORTS 5 480",
+"BEIN SPORTS 5 HEVC",
+"BEIN SPORTS 5 ULTRA FHD",
+"BEIN SPORTS 5 4K",
+"AR - BEIN SPORTS 5 ᵁᴴᴰ",
+"AR - BEIN SPORTS 5 LQ",
+"AR - BEIN SPORTS 5 HD",
+"AR - BEIN SPORTS 5 HEVC",
+"AR - BEIN SPORTS 5 FHD"
+],
+"ids": [
+"beINSports5Ar.qa"
+]
+},
+{
+"id": "beinsports6.qa",
+"name": "beIN Sports 6 MENA",
+"names": [
+"8K - BEIN SPORTS 6 ᴴᴰ",
+"8K - BEIN SPORTS 6 SD",
+"8K - BEIN SPORTS 6 LQ",
+"8K - BEIN SPORTS 6 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 6 ᴿᴬᵂ",
+"BEIN SPORTS6 ᵁᴴᴰ 8K",
+"BEIN SPORTS 6 ᵁᴴᴰ 4K",
+"BEIN SPORTS 6 Gᵁᴴᴰ",
+"BEIN SPORTS 6 720",
+"BEIN SPORTS 6 4k",
+"BEIN SPORTS 6 480",
+"BEIN SPORTS 6 HEVC",
+"BEIN SPORTS 6 ULTRA FHD",
+"BEIN SPORTS 6 4K",
+"AR - BEIN SPORTS 6 ᵁᴴᴰ",
+"AR - BEIN SPORTS 6 LQ",
+"AR - BEIN SPORTS 6 HD",
+"AR - BEIN SPORTS 6 HEVC",
+"AR - BEIN SPORTS 6 FHD"
+],
+"ids": [
+"beINSports6Ar.qa"
+],
+"own": true
+},
+{
+"id": "beIN_SPORTS7_DIGITAL_Mono_EN.bein",
+"name": "beIN Sports 7 MENA",
+"names": [
+"8K - BEIN SPORTS 7 ᴴᴰ",
+"8K - BEIN SPORTS 7 SD",
+"8K - BEIN SPORTS 7 LQ",
+"8K - BEIN SPORTS 7 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 7 ᴿᴬᵂ",
+"BEIN SPORTS7 ᵁᴴᴰ 8K",
+"BEIN SPORTS 7 ᵁᴴᴰ 4K",
+"BEIN SPORTS 7 Gᵁᴴᴰ",
+"BEIN SPORTS 7 720",
+"BEIN SPORTS 7 4k",
+"BEIN SPORTS 7 480",
+"BEIN SPORTS 7 HEVC",
+"BEIN SPORTS 7 ULTRA FHD",
+"BEIN SPORTS 7 4K",
+"AR - BEIN SPORTS 7 ᵁᴴᴰ",
+"AR - BEIN SPORTS 7 LQ",
+"AR - BEIN SPORTS 7 HD",
+"AR - BEIN SPORTS 7 HEVC",
+"AR - BEIN SPORTS 7 FHD"
+],
+"ids": [
+"beINSports7Ar.qa"
+]
+},
+{
+"id": "beinsports8.qa",
+"name": "beIN Sports 8 MENA",
+"names": [
+"8K - BEIN SPORTS 8 ᴴᴰ",
+"8K - BEIN SPORTS 8 SD",
+"8K - BEIN SPORTS 8 LQ",
+"8K - BEIN SPORTS 8 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 8 ᴿᴬᵂ",
+"BEIN SPORTS8 ᵁᴴᴰ 8K",
+"BEIN SPORTS 8 ᵁᴴᴰ 4K",
+"BEIN SPORTS 8 Gᵁᴴᴰ",
+"BEIN SPORTS 8 720",
+"BEIN SPORTS 8 4k",
+"BEIN SPORTS 8 480",
+"BEIN SPORTS 8 HEVC",
+"BEIN SPORTS 8 ULTRA FHD",
+"BEIN SPORTS 8 4K",
+"AR - BEIN SPORTS 8 ᵁᴴᴰ",
+"AR - BEIN SPORTS 8 LQ",
+"AR - BEIN SPORTS 8 HD",
+"AR - BEIN SPORTS 8 HEVC",
+"AR - BEIN SPORTS 8 FHD"
+],
+"ids": [
+"BeinSportsPremium1.qa"
+],
+"own": true
+},
+{
+"id": "beinsports9.qa",
+"name": "beIN Sports 9 MENA",
+"names": [
+"8K - BEIN SPORTS 9 ᴴᴰ",
+"8K - BEIN SPORTS 9 SD",
+"8K - BEIN SPORTS 9 LQ",
+"8K - BEIN SPORTS 9 ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 9 ᴿᴬᵂ",
+"BEIN SPORTS9 ᵁᴴᴰ 8K",
+"BEIN SPORTS 9 ᵁᴴᴰ 4K",
+"BEIN SPORTS 9 Gᵁᴴᴰ",
+"BEIN SPORTS 9 720",
+"BEIN SPORTS 9 4k",
+"BEIN SPORTS 9 480",
+"BEIN SPORTS 9 HEVC",
+"BEIN SPORTS 9 ULTRA FHD",
+"BEIN SPORTS 9 4K",
+"AR - BEIN SPORTS 9 ᵁᴴᴰ",
+"AR - BEIN SPORTS 9 LQ",
+"AR - BEIN SPORTS 9 HD",
+"AR - BEIN SPORTS 9 HEVC",
+"AR - BEIN SPORTS 9 FHD"
+],
+"ids": [
+"BeinSportsPremium2.qa"
+],
+"own": true
+},
+{
+"id": "beinsportsxtra1.qa",
+"name": "beIN Sports XTRA 1 MENA",
+"names": [
+"8K - BEIN SPORTS 1 XTRA ᴴᴰ",
+"8K - BEIN SPORTS 1 XTRA SD",
+"8K - BEIN SPORTS 1 XTRA LQ",
+"8K - BEIN SPORTS 1 XTRA ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 1 XTRA ᴿᴬᵂ",
+"BEIN SPORTS XTRA1 ᵁᴴᴰ 8K",
+"BEIN SPORTS XTRA 1 720",
+"BEIN SPORTS XTRA 1 4k",
+"BEIN SPORTS 1 XTRA HEVC",
+"BEIN SPORTS XTRA 1 ULTRA FHD",
+"BEIN SPORTS XTRA 1 4K",
+"AR - BEIN SPORTS XTRA 1 ᵁᴴᴰ",
+"AR - BEIN SPORTS 1 XTRA LQ",
+"AR - BEIN SPORTS 1 XTRA HD",
+"AR - BEIN SPORTS 1 XTRA HEVC",
+"AR - BEIN SPORTS 1 XSTRA FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra2.qa",
+"name": "beIN Sports XTRA 2 MENA",
+"names": [
+"8K - BEIN SPORTS 2 XTRA ᴴᴰ",
+"8K - BEIN SPORTS 2 XTRA SD",
+"8K - BEIN SPORTS 2 XTRA LQ",
+"8K - BEIN SPORTS 2 XTRA ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 2 XTRA ᴿᴬᵂ",
+"BEIN SPORTS XTRA 2 ᵁᴴᴰ 8K",
+"BEIN SPORTS XTRA 2 720",
+"BEIN SPORTS XTRA 2 4k",
+"BEIN SPORTS 2 XTRA HEVC",
+"BEIN SPORTS XTRA 2 ULTRA FHD",
+"BEIN SPORTS XTRA 2 4K",
+"AR - BEIN SPORTS XTRA 2 ᵁᴴᴰ",
+"AR - BEIN SPORTS 2 XTRA LQ",
+"AR - BEIN SPORTS 2 XTRA HD",
+"AR - BEIN SPORTS 2 XTRA HEVC",
+"AR - BEIN SPORTS 2 XSTRA FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra3.qa",
+"name": "beIN Sports XTRA 3 MENA",
+"names": [
+"8K - BEIN SPORTS 3 XTRA ᴴᴰ",
+"8K - BEIN SPORTS 3 XTRA SD",
+"8K - BEIN SPORTS 3 XTRA LQ",
+"8K - BEIN SPORTS 3 XTRA ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 3 XTRA ᴿᴬᵂ",
+"BEIN SPORTS XTRA 3 720",
+"BEIN SPORTS XTRA 3 4k",
+"BEIN SPORTS 3 XTRA HEVC",
+"BEIN SPORTS XTRA 3 ULTRA FHD",
+"BEIN SPORTS XTRA 3 4K",
+"AR - BEIN SPORTS XTRA 3 ᵁᴴᴰ",
+"AR - BEIN SPORTS 3 XTRA LQ",
+"AR - BEIN SPORTS 3 XTRA HD",
+"AR - BEIN SPORTS 3 XTRA HEVC",
+"AR - BEIN SPORTS 3 XSTRA FHD"
+],
+"ids": [
+"BeinSportsPremium3.qa"
+],
+"own": true
+},
+{
+"id": "beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein",
+"name": "beIN Sports English 1 MENA",
+"names": [
+"8K - BEIN SPORTS 1 ENGLISH ᴴᴰ",
+"8K - BEIN SPORTS 1 ENGLISH SD",
+"8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 1 ENGLISH ᴿᴬᵂ",
+"BEIN SPORTS ENGLISH 1 720",
+"BEIN SPORTS ENGLISH 1 4k",
+"BEIN SPORTS ENGLISH 1 480",
+"BEIN SPORTS 1 EN HEVC",
+"BEIN SPORTS 1 EN ULTRA FHD",
+"BEIN SPORTS 1 EN 4K",
+"AR - BEIN SPORTS 1 ENGLISH HD",
+"AR - BEIN SPORTS 1 ENGLISH HEVC",
+"AR - BEIN SPORTS 1 ENGLISH FHD"
+],
+"ids": [
+"BeinSports1EnEn.qa"
+]
+},
+{
+"id": "beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein",
+"name": "beIN Sports English 2 MENA",
+"names": [
+"8K - BEIN SPORTS 2 ENGLISH ᴴᴰ",
+"8K - BEIN SPORTS 2 ENGLISH SD",
+"8K - BEIN SPORTS 2 ENGLISH ʰᵉᵛᶜ",
+"8K - BEIN SPORTS 2 ENGLISH ᴿᴬᵂ",
+"BEIN SPORTS ENGLISH 2 720",
+"BEIN SPORTS ENGLISH 2 4k",
+"BEIN SPORTS ENGLISH 2 480",
+"BEIN SPORTS 2 EN HEVC",
+"BEIN SPORTS 2 EN ULTRA FHD",
+"BEIN SPORTS 2 EN 4K",
+"AR - BEIN SPORTS 2 ENGLISH HD",
+"AR - BEIN SPORTS 2 ENGLISH HEVC",
+"AR - BEIN SPORTS 2 ENGLISH FHD"
+],
+"ids": [
+"BeinSports2EnEn.qa"
+]
+},
+{
+"id": "bein.qa",
+"name": "beIN 4K MENA",
+"names": [
+"BEIN SPORTS AR 4K [EVENT]",
+"BEIN 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra4.qa",
+"name": "beIN Sports XTRA 4 MENA",
+"names": [
+"BEIN SPORTS XTRA 4 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra5.qa",
+"name": "beIN Sports XTRA 5 MENA",
+"names": [
+"BEIN SPORTS XTRA 5 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra6.qa",
+"name": "beIN Sports XTRA 6 MENA",
+"names": [
+"BEIN SPORTS XTRA 6 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra7.qa",
+"name": "beIN Sports XTRA 7 MENA",
+"names": [
+"BEIN SPORTS XTRA 7 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra8.qa",
+"name": "beIN Sports XTRA 8 MENA",
+"names": [
+"BEIN SPORTS XTRA 8 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beinsportsxtra9.qa",
+"name": "beIN Sports XTRA 9 MENA",
+"names": [
+"BEIN SPORTS XTRA 9 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Alkass.One.HD.ae",
+"name": "Alkass One",
+"names": [
+"AR - ALKASS 1 LQ",
+"AR - AL KASS 1 HEVC"
+],
+"ids": []
+},
+{
+"id": "Alkass.Two.HD.ae",
+"name": "Alkass Two",
+"names": [
+"AR - ALKASS 2 LQ",
+"AR - AL KASS 2 HEVC"
+],
+"ids": [
+"AlKassTwo.qa"
+]
+},
+{
+"id": "alkass3.qa",
+"name": "Alkass 3",
+"names": [
+"AR - ALKASS 3 LQ",
+"AR - AL KASS 3 HEVC"
+],
+"ids": [
+"AlKassThree.qa"
+],
+"own": true
+},
+{
+"id": "alkass4.qa",
+"name": "Alkass 4",
+"names": [
+"AR - ALKASS 4 LQ",
+"AR - AL KASS 4 HEVC"
+],
+"ids": [
+"AlKassFour.qa"
+],
+"own": true
+},
+{
+"id": "alkass6.qa",
+"name": "Alkass 6",
+"names": [
+"AR - ALKASS 6 LQ"
+],
+"ids": [
+"AlKassSix.qa"
+],
+"own": true
+},
+{
+"id": "en:.Abu.Dhabi.Sports.1.ae",
+"name": "Abu Dhabi Sports 1",
+"names": [
+"AR - ABU DHABI SPORT1",
+"AR - ABU DHABI SPORT1 FHD",
+"AR - ABU DHABI SPORT1 UHD",
+"AE - ABU DHABI SPORT 1",
+"AR - ABU DHABI SPORT 1 UHD",
+"AR - ABU DHABI SPORT 1",
+"AR - ABU DHABI SPORT 1 HD"
+],
+"ids": []
+},
+{
+"id": "en:.Abu.Dhabi.Sports.2.ae",
+"name": "Abu Dhabi Sports 2",
+"names": [
+"AR - ABU DHABI SPORT2 FHD",
+"AR - ABU DHABI SPORT2 UHD",
+"AR - ABU DHABI SPORT 2 UHD",
+"AR - ABU DHABI SPORT 2 HD"
+],
+"ids": []
+},
+{
+"id": "ksasports1.sa",
+"name": "KSA Sports 1",
+"names": [
+"AR - KSA SPORT 1 HEVC"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "cuatro.es",
+"name": "Cuatro",
+"names": [
+"ES - CUATRO HD",
+"ES - CUATRO HEVC"
+],
+"ids": [
+"Cuatro.es"
+],
+"own": true
+},
+{
+"id": "telecinco.es",
+"name": "Telecinco",
+"names": [
+"ES - TELECINCO HD",
+"ES - TELECINCO HEVC",
+"ES - TELE CINCO FHD"
+],
+"ids": [
+"Telecinco.es"
+],
+"own": true
+},
+{
+"id": "Teledeporte",
+"name": "Teledeporte",
+"names": [
+"ES - TELE DEPORTE HD",
+"ES - TELEDEPORTE",
+"ES - TELEDEPORTE HD"
+],
+"ids": [
+"Teledeporte.es"
+]
+},
+{
+"id": "gol.es",
+"name": "GOL PLAY",
+"names": [
+"ES - GOL",
+"ES - GOL HD"
+],
+"ids": [
+"GOL.es"
+],
+"own": true
+},
+{
+"id": "M+ Golf HD",
+"name": "M+ Golf",
+"names": [
+"ES - M. GOLF HEVC",
+"ES - M. GOLF HD"
+],
+"ids": [
+"MovistarGolf.es"
+]
+},
+{
+"id": "M+ LaLiga HD",
+"name": "M+ LaLiga",
+"names": [
+"ES - M. LALIGA HD",
+"ES - M. LALIGA HEVC",
+"ES - M. LALIGA 1 HD",
+"ES - M. LALIGA 1 FHD (1080P)",
+"ES - M. LALIGA 1 HEVC",
+"ES - M. LALIGA HD (BK-1)",
+"ES - M. LALIGA HD (BK-2)",
+"ES - M. LALIGA FHD",
+"ES - M. LALIGA 1 FHD"
+],
+"ids": [
+"M.LaLiga.es",
+"LaLigaTV.es",
+"M.LaLiga1.es",
+"MLaLiga1.es",
+"M.LaLigaUHD.es",
+"MLaLiga.es"
+]
+},
+{
+"id": "M+ LaLiga 2 HD",
+"name": "M+ LaLiga 2",
+"names": [
+"ES - M. LALIGA 2 HD",
+"ES - M. LALIGA 2 FHD (1080P)",
+"ES - M. LALIGA 2 FHD"
+],
+"ids": [
+"MLaLiga2.es",
+"M.LaLiga2.es"
+]
+},
+{
+"id": "M+ LaLiga 3 HD",
+"name": "M+ LaLiga 3",
+"names": [
+"ES - M. LALIGA 3 HD [LIVEEVENT]",
+"ES - M. LALIGA 3 FHD",
+"ES - M. LALIGA 3 HD"
+],
+"ids": [
+"M.LaLiga3.es"
+]
+},
+{
+"id": "M+ LaLiga 4",
+"name": "M+ LaLiga 4",
+"names": [
+"ES - M. LALIGA 4 HD [LIVEEVENT]",
+"ES - M. LALIGA 4 FHD",
+"ES - M. LALIGA 4 HD"
+],
+"ids": [
+"es.LaLiga 123 TV"
+]
+},
+{
+"id": "M+ Vamos HD",
+"name": "M+ Vamos",
+"names": [
+"ES - #VAMOS HEVC",
+"ES - #VAMOS HD"
+],
+"ids": [
+"Vamos.es",
+"es.#Vamos"
+]
+},
+{
+"id": "Eurosport 1 HD",
+"name": "Eurosport 1 ES",
+"names": [
+"ES - EUROSPORT 1 HD",
+"ES - EUROSPORT1 HEVC"
+],
+"ids": [
+"Eurosport1.es",
+"ES| EUROSPORT 1 HD"
+]
+},
+{
+"id": "Eurosport 2",
+"name": "Eurosport 2 ES",
+"names": [
+"ES - EUROSPORT 2",
+"ES - EUROSPORT 2 HD"
+],
+"ids": [
+"Eurosport2.es",
+"es.Eurosport 2"
+]
+},
+{
+"id": "esport3.es",
+"name": "Esport 3",
+"names": [
+"ES - ESPORT 3 CATALUNYA"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "M+ Deportes HD",
+"name": "M+ Deportes",
+"names": [
+"ES - M. DEPORTES HD",
+"ES - M. DEPORTES HEVC",
+"ES - M. DEPORTES1 HD",
+"ES - M. DEPORTES1 HEVC",
+"ES - M. DEPORTES 1 HD"
+],
+"ids": [
+"MovistarDeportes.es",
+"MDeportes1.es"
+]
+},
+{
+"id": "M+ Deportes 2 HD",
+"name": "M+ Deportes 2",
+"names": [
+"ES - M. DEPORTES2",
+"ES - M. DEPORTES 2 HD"
+],
+"ids": [
+"MDeportes2.es"
+]
+},
+{
+"id": "M+ Deportes 3",
+"name": "M+ Deportes 3",
+"names": [
+"ES - M. DEPORTES3 [LIVEEVENT]",
+"ES - M. DEPORTES 3 HD"
+],
+"ids": [
+"MDeportes3.es"
+]
+},
+{
+"id": "M+ Deportes 4",
+"name": "M+ Deportes 4",
+"names": [
+"ES - M. DEPORTES4 (LIVEEVEENT)",
+"ES - M. DEPORTES 4 HD"
+],
+"ids": [
+"MDeportes4.es"
+]
+},
+{
+"id": "DAZN 1 HD",
+"name": "DAZN 1",
+"names": [
+"ES - DAZN HD [ PREMIERELEAGUE ]",
+"ES - DAZN [ LIVEEVENT]",
+"ES - DAZN 1",
+"ES: DAZN 1 ᴴᴰ ᵃᵐᶻ",
+"ES - DAZN BAR 1",
+"ES - DAZN BAR 1 FHD",
+"ES - DAZN BAR 1 HD",
+"ES - DAZN 1 HD"
+],
+"ids": [
+"DAZN1.es"
+]
+},
+{
+"id": "DAZN 2 HD",
+"name": "DAZN 2",
+"names": [
+"ES - DAZN 2",
+"ES - DAZN BAR 2",
+"ES - DAZN BAR 2 FHD",
+"ES - DAZN BAR 2 HD",
+"ES - DAZN 2 HD"
+],
+"ids": [
+"DAZN2.es"
+]
+},
+{
+"id": "DAZN 3 HD",
+"name": "DAZN 3",
+"names": [
+"ES - DAZN 3",
+"ES - DAZN 3 HD"
+],
+"ids": []
+},
+{
+"id": "DAZN 4 HD",
+"name": "DAZN 4",
+"names": [
+"ES - DAZN 4",
+"ES - DAZN 4 HD"
+],
+"ids": []
+},
+{
+"id": "DAZN LaLiga 2 HD",
+"name": "DAZN LaLiga 2",
+"names": [
+"ES - DAZN LALIGA 2 HD"
+],
+"ids": []
+},
+{
+"id": "LaLiga TV Hypermotion 2",
+"name": "LaLiga TV Hypermotion 2",
+"names": [
+"ES - LALIGA HYPERMOTION TV 2 HD",
+"ES - LALIGA HYPERMOTION TV 2 FHD"
+],
+"ids": []
+},
+{
+"id": "LaLiga TV Hypermotion HD",
+"name": "LaLiga TV Hypermotion",
+"names": [
+"ES - LALIGA HYPERMOTION TV HD",
+"ES - LALIGA HYPERMOTION FHD"
+],
+"ids": []
+},
+{
+"id": "DAZN F1 HD",
+"name": "DAZN F1",
+"names": [
+"ES - DAZN FORMULA1 4K",
+"ES - DAZN FORMULA1 HD"
+],
+"ids": []
+},
+{
+"id": "M+ Liga de Campeones HD",
+"name": "M+ Liga de Campeones",
+"names": [
+"ES - M. LIGA DE CAMPEONES 1 HD",
+"ES - M. LIGA DE CAMPEONES 1 LOW",
+"ES - M. LIGA DE CAMPEONES 1 SD",
+"ES - M. LIGA DE CAMPEONES 1 UHD",
+"ES - M. LIGA DE CAMPEONES 1 HEVC",
+"ES - M. LIGA DE CAMPEONES 1 RAW"
+],
+"ids": []
+},
+{
+"id": "M+ Liga de Campeones 2 HD",
+"name": "M+ Liga de Campeones 2",
+"names": [
+"ES - M. LIGA DE CAMPEONES 2 HD",
+"ES - M. LIGA DE CAMPEONES 2 LOW",
+"ES - M. LIGA DE CAMPEONES 2 SD",
+"ES - M. LIGA DE CAMPEONES 2 RAW"
+],
+"ids": []
+},
+{
+"id": "M+ Liga de Campeones 3 HD",
+"name": "M+ Liga de Campeones 3",
+"names": [
+"ES - M. LIGA DE CAMPEONES 3 HD",
+"ES - M. LIGA DE CAMPEONES 3 RAW"
+],
+"ids": []
+},
+{
+"id": "M+ Liga de Campeones 4",
+"name": "M+ Liga de Campeones 4",
+"names": [
+"ES - M. LIGA DE CAMPEONES 4 HD",
+"ES - M. LIGA DE CAMPEONES 4 RAW"
+],
+"ids": []
+},
+{
+"id": "M+ Liga de Campeones 5",
+"name": "M+ Liga de Campeones 5",
+"names": [
+"ES - M. LIGA DE CAMPEONES 5 HD",
+"ES - M. LIGA DE CAMPEONES 5 RAW"
+],
+"ids": []
+},
+{
+"id": "M+ Liga de Campeones 6",
+"name": "M+ Liga de Campeones 6",
+"names": [
+"ES - M. LIGA DE CAMPEONES 6 HD"
+],
+"ids": []
+},
+{
+"id": "Rai.1.HD..101.it",
+"name": "Rai 1",
+"names": [
+"IT - RAI 1 SD",
+"IT - RAI 1 HD",
+"IT - RAI 1 UHD"
+],
+"ids": [
+"it.Rai 1",
+"RaiUno.it"
+],
+"own": true
+},
+{
+"id": "Rai.2.HD..102.it",
+"name": "Rai 2",
+"names": [
+"IT - RAI 2 SD",
+"IT - RAI 2 HD",
+"IT - RAI 2 UHD"
+],
+"ids": [
+"RaiDue.it"
+],
+"own": true
+},
+{
+"id": "Italia.1.it",
+"name": "Italia 1",
+"names": [
+"IT - ITALIA 1 SD",
+"IT - ITALIA 1 HD",
+"IT - ITALIA 1 UHD"
+],
+"ids": [
+"Italia1.it"
+],
+"own": true
+},
+{
+"id": "Canale.5.it",
+"name": "Canale 5",
+"names": [
+"IT - CANALE 5 SD",
+"IT - CANALE 5 HD",
+"IT - CANALE 5 UHD"
+],
+"ids": [
+"Canale5.it"
+],
+"own": true
+},
+{
+"id": "cielo.it",
+"name": "cielo",
+"names": [
+"IT - CIELO"
+],
+"ids": [
+"Cielo.it"
+],
+"own": true
+},
+{
+"id": "TV8.HD.it",
+"name": "TV8 IT",
+"names": [
+"IT - TV 8"
+],
+"ids": [
+"TV8.it"
+],
+"own": true
+},
+{
+"id": "Sky.Sport.24.it",
+"name": "Sky Sport 24 IT",
+"names": [
+"IT - SKY SPORT 24 HD",
+"IT - SKY SPORT 24 UHD",
+"IT - SKY SPORT 24 SD"
+],
+"ids": []
+},
+{
+"id": "Sky.Sport.Arena.it",
+"name": "Sky Sport Arena IT",
+"names": [
+"IT - SKY SPORT ARENA SD",
+"IT - SKY SPORT ARENA HD",
+"IT - SKY SPORT ARENA UHD"
+],
+"ids": [
+"SkySportArena.it"
+]
+},
+{
+"id": "Sky.Sport.Tennis.it",
+"name": "Sky Sport Tennis IT",
+"names": [
+"IT - SKY SPORT TENNIS SD",
+"IT - SKY SPORT TENNIS HD",
+"IT - SKY SPORT TENNIS UHD"
+],
+"ids": []
+},
+{
+"id": "Sky.Sport.F1.it",
+"name": "Sky Sport F1 IT",
+"names": [
+"IT - SKY SPORT F1 SD",
+"IT - SKY SPORT F1 HD",
+"IT - SKY SPORT F1 UHD"
+],
+"ids": [
+"SkySportF1.it"
+]
+},
+{
+"id": "Sky.Sport.MotoGP.it",
+"name": "Sky Sport MotoGP IT",
+"names": [
+"IT - SKY SPORT MOTOGP SD",
+"IT - SKY SPORT MOTOGP HD",
+"IT - SKY SPORT MOTOGP UHD"
+],
+"ids": [
+"SkySportMotoGP.it"
+]
+},
+{
+"id": "Sky.Sport.NBA.it",
+"name": "Sky Sport NBA IT",
+"names": [
+"IT - SKY SPORT NBA SD",
+"IT - SKY SPORT NBA HD",
+"IT - SKY SPORT NBA UHD"
+],
+"ids": [
+"SkySportNBA.it"
+]
+},
+{
+"id": "Sky.Sport.Calcio.it",
+"name": "Sky Sport Calcio IT",
+"names": [
+"IT - SKY SPORT CALCIO SD",
+"IT - SKY SPORT CALCIO HD",
+"IT - SKY SPORT CALCIO UHD"
+],
+"ids": []
+},
+{
+"id": "skysport251.it",
+"name": "Sky Sport 251 IT",
+"names": [
+"IT - SKY CALCIO 1 SD",
+"IT - SKY CALCIO 1 HD",
+"IT - SKY CALCIO 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "skysport252.it",
+"name": "Sky Sport 252 IT",
+"names": [
+"IT - SKY CALCIO 2 SD",
+"IT - SKY CALCIO 2 HD",
+"IT - SKY CALCIO 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "skysport253.it",
+"name": "Sky Sport 253 IT",
+"names": [
+"IT - SKY CALCIO 3 SD",
+"IT - SKY CALCIO 3 HD",
+"IT - SKY CALCIO 3 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "skysport254.it",
+"name": "Sky Sport 254 IT",
+"names": [
+"IT - SKY CALCIO 4 SD",
+"IT - SKY CALCIO 4 HD",
+"IT - SKY CALCIO 4 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "skysport255.it",
+"name": "Sky Sport 255 IT",
+"names": [
+"IT - SKY CALCIO 5 SD",
+"IT - SKY CALCIO 5 HD",
+"IT - SKY CALCIO 5 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "skysport256.it",
+"name": "Sky Sport 256 IT",
+"names": [
+"IT - SKY CALCIO 6 HD",
+"IT - SKY CALCIO 6 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Sky.Sport.Uno.it",
+"name": "Sky Sport Uno IT",
+"names": [
+"IT - SKY SPORT UNO SD",
+"IT - SKY SPORT UNO HD",
+"IT - SKY SPORT UNO UHD"
+],
+"ids": [
+"SkySportUno.it"
+]
+},
+{
+"id": "SuperTennis.HD.it",
+"name": "SuperTennis",
+"names": [
+"IT - SKY SUPER TENNIS HD",
+"IT - SKY SUPER TENNIS UHD"
+],
+"ids": [
+"SuperTennis.it"
+]
+},
+{
+"id": "RaiSport.it",
+"name": "Rai Sport",
+"names": [
+"IT - RAI SPORT HD",
+"IT - RAI SPORT UHD"
+],
+"ids": [
+"RaiSport.it"
+]
+},
+{
+"id": "DAZN.1.it.it",
+"name": "DAZN 1 IT",
+"names": [
+"IT - DAZN CHANNEL SD",
+"IT - DAZN CHANNEL HD",
+"IT - DAZN CHANNEL HEVC"
+],
+"ids": [
+"DAZN.it"
+]
+},
+{
+"id": "Nove.it",
+"name": "Nove",
+"names": [
+"IT - NOVE",
+"IT - NOVE UHD"
+],
+"ids": [
+"NOVE.it"
+],
+"own": true
+},
+{
+"id": "EEN.be",
+"name": "VRT 1",
+"names": [
+"BE - EEN UHD",
+"BE - EEN HD"
+],
+"ids": [
+"een.be",
+"BE| EEN HD"
+],
+"own": true
+},
+{
+"id": "LA.UNE.be",
+"name": "La Une",
+"names": [
+"BE - LA UNE UHD",
+"BE - LA UNE HD"
+],
+"ids": [
+"LaUne.be"
+],
+"own": true
+},
+{
+"id": "TIPIK.be",
+"name": "Tipik",
+"names": [
+"BE - TIPIK UHD",
+"BE - TIPIK HD"
+],
+"ids": [
+"Tipik.be"
+],
+"own": true
+},
+{
+"id": "RTL.TVI.be",
+"name": "RTL TVI",
+"names": [
+"BE - RTL TVI UHD",
+"BE - RTL TVI HD"
+],
+"ids": [
+"RTLTVI.be"
+],
+"own": true
+},
+{
+"id": "CANVAS.be",
+"name": "VRT Canvas",
+"names": [
+"BE - CANVAS UHD",
+"BE - CANVAS HD"
+],
+"ids": [
+"Canvas.be",
+"be.Canvas HD"
+],
+"own": true
+},
+{
+"id": "VTM.be",
+"name": "VTM",
+"names": [
+"BE - VTM UHD",
+"BE - VTM HD"
+],
+"ids": [
+"Vtm.be"
+],
+"own": true
+},
+{
+"id": "VTM2.be",
+"name": "VTM 2",
+"names": [
+"BE - VTM 2 UHD",
+"BE - VTM 2 HD"
+],
+"ids": [
+"Q2.be",
+"VTM2.be"
+],
+"own": true
+},
+{
+"id": "playsports1.be",
+"name": "Play Sports 1",
+"names": [
+"BE - PLAY SPORTS 1 UHD",
+"BE - PLAY SPORTS 1 HD"
+],
+"ids": [
+"PlaySports1.be",
+"be.Play Sports HD1"
+]
+},
+{
+"id": "playsports2.be",
+"name": "Play Sports 2",
+"names": [
+"BE - PLAY SPORTS 2 UHD",
+"BE - PLAY SPORTS 2 HD"
+],
+"ids": [
+"PlaySports2.be",
+"be.Play Sports HD2"
+]
+},
+{
+"id": "playsports3.be",
+"name": "Play Sports 3",
+"names": [
+"BE - PLAY SPORTS 3 UHD",
+"BE - PLAY SPORTS 3 HD"
+],
+"ids": [
+"PlaySports3.be",
+"be.Play Sports HD3"
+]
+},
+{
+"id": "voosportworld1.be",
+"name": "VOO Sport World 1",
+"names": [
+"BE - VOO SPORTS WORLD 1 UHD",
+"BE - VOO SPORT WORLD 1 HD"
+],
+"ids": [
+"VOOSportWorld1.be"
+]
+},
+{
+"id": "voosportworld2.be",
+"name": "VOO Sport World 2",
+"names": [
+"BE - VOO SPORTS WORLD 2 UHD",
+"BE - VOO SPORT WORLD 2 HD"
+],
+"ids": [
+"VOOSportWorld2.be"
+]
+},
+{
+"id": "Eurosport.1.nl",
+"name": "Eurosport 1 NL",
+"names": [
+"BE - EUROSPORT 1 HD",
+"BE - EUROSPORT 1 UHD",
+"NL - EUROSPORT 1 HD ◉",
+"NL - EUROSPORT 1 4K"
+],
+"ids": [
+"be.Eurosport HD",
+"Eurosport1.nl"
+],
+"own": true
+},
+{
+"id": "Eurosport.2.nl",
+"name": "Eurosport 2 NL",
+"names": [
+"BE - EUROSPORT 2 HD",
+"BE - EUROSPORT 2 UHD",
+"NL - EUROSPORT 2 HD ◉",
+"NL - EUROSPORT 2 4K"
+],
+"ids": [
+"be.Eurosport 2 HD",
+"Eurosport2.nl"
+],
+"own": true
+},
+{
+"id": "daznproleague1.be",
+"name": "DAZN Pro League 1 BE",
+"names": [
+"BE - ELEVEN PRO LEAGUES 1 HD (FR)"
+],
+"ids": [
+"ElevenProLeague1fr.be"
+]
+},
+{
+"id": "daznproleague2.be",
+"name": "DAZN Pro League 2 BE",
+"names": [
+"BE - ELEVEN PRO LEAGUES 2 HD (FR)"
+],
+"ids": [
+"ElevenProLeague2fr.be"
+]
+},
+{
+"id": "elevensports2.be",
+"name": "Eleven Sports 2 BE",
+"names": [
+"BE - ELEVEN SPORTS 2 HD (FR)"
+],
+"ids": [
+"ElevenSports2FR.be"
+]
+},
+{
+"id": "elevensports3.be",
+"name": "Eleven Sports 3 BE",
+"names": [
+"BE - ELEVEN SPORTS 3 HD (FR)"
+],
+"ids": [
+"ElevenSports3FR.be"
+]
+},
+{
+"id": "dazn1.be",
+"name": "DAZN 1 BE",
+"names": [
+"BE - DAZN 1"
+],
+"ids": []
+},
+{
+"id": "NPO.1.nl",
+"name": "NPO 1",
+"names": [
+"NL - NPO 1 HD ◉",
+"NL - NPO 1 4K"
+],
+"ids": [
+"NPO1.nl"
+],
+"own": true
+},
+{
+"id": "NPO.3.nl",
+"name": "NPO 3",
+"names": [
+"NL - NPO 3 HD ◉",
+"NL - NPO 3 4K"
+],
+"ids": [
+"NPO3.nl"
+],
+"own": true
+},
+{
+"id": "SBS6.nl",
+"name": "SBS6",
+"names": [
+"NL - SBS 6 HD ◉",
+"NL - SBS 6 4K"
+],
+"ids": [
+"SBS6.nl"
+],
+"own": true
+},
+{
+"id": "RTL.7.nl",
+"name": "RTL 7",
+"names": [
+"NL - RTL 7 HD ◉",
+"NL - RTL 7 4K"
+],
+"ids": [
+"RTL7.nl"
+],
+"own": true
+},
+{
+"id": "ESPN.nl",
+"name": "ESPN NL",
+"names": [
+"NL - ESPN HD ◉",
+"NL - ESPN 1 HD ◉",
+"NL - ESPN UHD HEVC",
+"NL - ESPN 1 4K"
+],
+"ids": [
+"ESPN1.nl"
+]
+},
+{
+"id": "ESPN.2.nl",
+"name": "ESPN 2 NL",
+"names": [
+"NL - ESPN 2 HD ◉",
+"NL - ESPN 2 4K"
+],
+"ids": [
+"ESPN2.nl"
+]
+},
+{
+"id": "ESPN.3.nl",
+"name": "ESPN 3 NL",
+"names": [
+"NL - ESPN 3 HD ◉",
+"NL - ESPN 3 4K"
+],
+"ids": [
+"ESPN3.nl"
+]
+},
+{
+"id": "ESPN.4.nl",
+"name": "ESPN 4 NL",
+"names": [
+"NL - ESPN 4 HD ◉",
+"NL - ESPN 4 4K"
+],
+"ids": [
+"ESPN4.nl"
+]
+},
+{
+"id": "Ziggo.Sport.1.nl",
+"name": "Ziggo Sport 1",
+"names": [
+"NL - ZIGGO SPORT HD ◉",
+"NL - ZIGGO SPORT 4K"
+],
+"ids": [
+"ZiggoSport.nl"
+]
+},
+{
+"id": "Ziggo.Sport.2.nl",
+"name": "Ziggo Sport 2",
+"names": [
+"NL - ZIGGO SPORT HD ²",
+"NL - ZIGGO SPORT 2 HD"
+],
+"ids": [
+"ZiggoSportSelect.nl",
+"ZiggoSportVoetbal.nl"
+]
+},
+{
+"id": "Ziggo.Sport.3.nl",
+"name": "Ziggo Sport 3",
+"names": [
+"NL - ZIGGO SPORT 3 HD"
+],
+"ids": [
+"ZiggoSportGolf.nl"
+]
+},
+{
+"id": "Ziggo.Sport.4.nl",
+"name": "Ziggo Sport 4",
+"names": [
+"NL - ZIGGO SPORT 4 HD"
+],
+"ids": [
+"ZiggoSportRacing.nl"
+]
+},
+{
+"id": "Ziggo.Sport.5.nl",
+"name": "Ziggo Sport 5",
+"names": [
+"NL - ZIGGO SPORT 5 HD"
+],
+"ids": [
+"ZiggoSportDocu.nl"
+]
+},
+{
+"id": "Ziggo.Sport.6.nl",
+"name": "Ziggo Sport 6",
+"names": [
+"NL - ZIGGO SPORT 6 HD"
+],
+"ids": []
+},
+{
+"id": "Viaplay.TV.nl",
+"name": "Viaplay TV NL",
+"names": [
+"NL - VIAPLAY TV HD"
+],
+"ids": []
+},
+{
+"id": "Das.Erste.de",
+"name": "Das Erste",
+"names": [
+"DE - DAS ERSTE HD",
+"DE - DAS ERSTE UHD"
+],
+"ids": [
+"ARD.de"
+],
+"own": true
+},
+{
+"id": "ZDF.de",
+"name": "ZDF",
+"names": [
+"DE - ZDF HD",
+"DE - ZDF UHD"
+],
+"ids": [
+"ZDF.de"
+],
+"own": true
+},
+{
+"id": "SAT.1.de",
+"name": "SAT.1",
+"names": [
+"DE - SAT.1 HD",
+"DE - SAT.1 UHD",
+"DE - SAT.1 4K"
+],
+"ids": [
+"Sat1.de"
+],
+"own": true
+},
+{
+"id": "ProSieben.de",
+"name": "ProSieben",
+"names": [
+"DE - PROSIEBEN HD",
+"DE - PROSIEBEN UHD",
+"DE - PROSIEBEN 4K"
+],
+"ids": [
+"Pro7.de"
+],
+"own": true
+},
+{
+"id": "NITRO.de",
+"name": "RTL NITRO",
+"names": [
+"DE - RTL NITRO HD",
+"DE - RTL NITRO UHD",
+"DE - NITRO 4K"
+],
+"ids": [
+"RTLNitro.de"
+],
+"own": true
+},
+{
+"id": "DAZN.1.de",
+"name": "DAZN 1 DE",
+"names": [
+"DE - DAZN BAR 1",
+"DE - DAZN BAR 1 HD",
+"DE - DAZN BAR 1 UHD",
+"DE - DAZN BAR 1 4K"
+],
+"ids": [
+"DAZN1.de"
+]
+},
+{
+"id": "DAZN.2.de",
+"name": "DAZN 2 DE",
+"names": [
+"DE - DAZN BAR 2",
+"DE - DAZN BAR 2 HD",
+"DE - DAZN BAR 2 UHD",
+"DE - DAZN BAR 2 4K"
+],
+"ids": [
+"DAZN2.de",
+"DAZN.de"
+]
+},
+{
+"id": "Sky.Sport.News.de",
+"name": "Sky Sport News DE",
+"names": [
+"DE - SKY SPORT NEWS HD",
+"DE - SKY SPORT NEWS UHD",
+"DE - SKY SPORT NEWS 4K"
+],
+"ids": [
+"SkySportNews.de"
+]
+},
+{
+"id": "Sky.Sport.F1.de",
+"name": "Sky Sport F1 DE",
+"names": [
+"DE - SKY SPORTS F1 HD",
+"DE - SKY SPORTS F1 UHD",
+"DE - SKY SPORT F1 4K"
+],
+"ids": [
+"SkySportF1.de"
+]
+},
+{
+"id": "Sky.Sport.1.de",
+"name": "Sky Sport 1 DE",
+"names": [
+"DE - SKY SPORT 1 HD",
+"DE - SKY SPORT 1 UHD",
+"DE - SKY SPORT 4K [LIVE-EVENT]",
+"DE - SKY SPORT 1 4K"
+],
+"ids": [
+"SkySport1.de"
+]
+},
+{
+"id": "Sky.Sport.2.de",
+"name": "Sky Sport 2 DE",
+"names": [
+"DE - SKY SPORT 2 HD",
+"DE - SKY SPORT 2 UHD",
+"DE - SKY SPORT 2 4K"
+],
+"ids": [
+"SkySport2.de"
+]
+},
+{
+"id": "Sky.Sport.Bundesliga.de",
+"name": "Sky Sport Bundesliga DE",
+"names": [
+"DE - SKY BUNDESLIGA 1 HD",
+"DE - SKY BUNDESLIGA 1 UHD",
+"DE - SKY BUNDESLIGA 4K [LIVE-EVENT]",
+"DE - SKY SPORT BUNDESLIGA FHD",
+"DE - SKY SPORT BUNDESLIGA 1 4K"
+],
+"ids": [
+"SkyBundesliga1.de"
+]
+},
+{
+"id": "Sky.Sport.Top.Event.de",
+"name": "Sky Sport Top Event DE",
+"names": [
+"DE - SKY SPORT TOP EVENT FHD"
+],
+"ids": []
+},
+{
+"id": "Sky.Sport.Tennis.de",
+"name": "Sky Sport Tennis DE",
+"names": [
+"DE - SKY SPORT TENNIS FHD"
+],
+"ids": []
+},
+{
+"id": "Sky.Sport.Premier.League.de",
+"name": "Sky Sport Premier League DE",
+"names": [
+"DE - SKY SPORT PREMIER LEAGUE FHD"
+],
+"ids": []
+},
+{
+"id": "Sky.Sport.Mix.de",
+"name": "Sky Sport Mix DE",
+"names": [
+"DE - SKY SPORT MIX FHD"
+],
+"ids": []
+},
+{
+"id": "Sky.Sport.Golf.de",
+"name": "Sky Sport Golf DE",
+"names": [
+"DE - SKY SPORT GOLF FHD"
+],
+"ids": []
+},
+{
+"id": "Eurosport.1.de",
+"name": "Eurosport 1 DE",
+"names": [
+"DE - EUROSPORT 1 HD",
+"DE - EUROSPORT 1 UHD",
+"DE - EUROSPORT 1 4K"
+],
+"ids": [
+"Eurosport1.de"
+]
+},
+{
+"id": "Eurosport.2.de",
+"name": "Eurosport 2 DE",
+"names": [
+"DE - EUROSPORT 2 HD",
+"DE - EUROSPORT 2 UHD",
+"DE - EUROSPORT 2 4K"
+],
+"ids": [
+"Eurosport2.de"
+]
+},
+{
+"id": "SPORT1.de",
+"name": "SPORT1 DE",
+"names": [
+"DE - SPORT1 HD",
+"DE - SPORT1 UHD",
+"DE - SPORT 1 4K"
+],
+"ids": [
+"Sport1.de"
+]
+},
+{
+"id": "SPORT1+.de",
+"name": "SPORT1+ DE",
+"names": [
+"DE - SPORT1+ UHD UHD"
+],
+"ids": [
+"Sport1Plus.de"
+],
+"own": true
+},
+{
+"id": "sportdigital.Fussball.de",
+"name": "Sportdigital Fussball",
+"names": [
+"DE - SPORTDIGITAL FUSSBALL UHD"
+],
+"ids": [
+"sportdigital.de"
+],
+"own": true
+},
+{
+"id": "Sky.Sport.Austria.de",
+"name": "Sky Sport Austria DE",
+"names": [
+"DE - SKY SPORT AUSTRIA 1 4K",
+"AU - SKY SPORT AUSTRIA 1 UHD"
+],
+"ids": [
+"SkySportAustria1.at"
+]
+},
+{
+"id": "orf1.at",
+"name": "ORF 1",
+"names": [
+"AU - ORF 1 UHD"
+],
+"ids": [
+"ORF1.at"
+],
+"own": true
+},
+{
+"id": "ORF.SPORT.+.de",
+"name": "ORF Sport+",
+"names": [
+"AU - ORF SPORT+ UHD"
+],
+"ids": [
+"ORFSport.at"
+]
+},
+{
+"id": "PULS.4.de",
+"name": "PULS 4 AT",
+"names": [
+"AU - PULS 4 UHD"
+],
+"ids": [
+"Puls4.at"
+],
+"own": true
+},
+{
+"id": "Servus.TV.Österreich.de",
+"name": "ServusTV",
+"names": [
+"AU - SERVUS TV FHD"
+],
+"ids": [
+"ServusTV.de"
+]
+},
+{
+"id": "RTP.1.HD.pt",
+"name": "RTP 1",
+"names": [
+"PT - RTP 1",
+"PT - RTP 1 UHD"
+],
+"ids": [
+"Rtp1.pt"
+],
+"own": true
+},
+{
+"id": "SIC.HD.pt",
+"name": "SIC",
+"names": [
+"PT - SIC",
+"PT - SIC UHD",
+"PT - SIC NA"
+],
+"ids": [
+"Sic.pt"
+],
+"own": true
+},
+{
+"id": "TVI.HD.pt",
+"name": "TVI",
+"names": [
+"PT - TVI",
+"PT - TVI UHD",
+"PT - TVI (NA)"
+],
+"ids": [
+"Tvi.pt"
+],
+"own": true
+},
+{
+"id": "SPORT.TV+.HD.pt",
+"name": "Sport TV+",
+"names": [
+"PT - SPORT TV+",
+"PT - SPORT TV+ HD"
+],
+"ids": [
+"SportTVPlus.pt"
+]
+},
+{
+"id": "SPORT.TV1.HD.pt",
+"name": "Sport TV 1",
+"names": [
+"PT - SPORT TV 1 SD",
+"PT - SPORT TV 1 HD",
+"PT - SPORT TV 1 UHD"
+],
+"ids": [
+"SportTV1.pt"
+]
+},
+{
+"id": "SPORT.TV2.HD.pt",
+"name": "Sport TV 2",
+"names": [
+"PT - SPORT TV 2 SD",
+"PT - SPORT TV 2 HD",
+"PT - SPORT TV 2 UHD"
+],
+"ids": [
+"SportTV2.pt"
+]
+},
+{
+"id": "SPORT.TV3.HD.pt",
+"name": "Sport TV 3",
+"names": [
+"PT - SPORT TV 3 SD",
+"PT - SPORT TV 3 HD",
+"PT - SPORT TV 3 UHD"
+],
+"ids": [
+"SportTV3.pt"
+]
+},
+{
+"id": "SPORT.TV4.HD.pt",
+"name": "Sport TV 4",
+"names": [
+"PT - SPORT TV 4 SD",
+"PT - SPORT TV 4 HD",
+"PT - SPORT TV 4 UHD"
+],
+"ids": [
+"SportTV4.pt"
+]
+},
+{
+"id": "SPORT.TV5.HD.pt",
+"name": "Sport TV 5",
+"names": [
+"PT - SPORT TV 5 SD",
+"PT - SPORT TV 5 HD",
+"PT - SPORT TV 5 UHD"
+],
+"ids": [
+"SportTV5.pt"
+]
+},
+{
+"id": "Sport.TV.6.HD.pt",
+"name": "Sport TV 6",
+"names": [
+"PT - SPORT TV 6 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Sport.TV.7.HD.pt",
+"name": "Sport TV 7",
+"names": [
+"PT - SPORT TV 7 HD"
+],
+"ids": [
+"Canal11.pt"
+],
+"own": true
+},
+{
+"id": "DAZN.1.pt",
+"name": "DAZN 1 PT",
+"names": [
+"PT - DAZN 1 HD",
+"PT - DAZN 1 UHD"
+],
+"ids": [
+"ElevenSports1.pt"
+]
+},
+{
+"id": "DAZN.2.pt",
+"name": "DAZN 2 PT",
+"names": [
+"PT - DAZN 2 HD",
+"PT - DAZN 2 UHD"
+],
+"ids": [
+"ElevenSports2.pt"
+]
+},
+{
+"id": "DAZN.3.pt",
+"name": "DAZN 3 PT",
+"names": [
+"PT - DAZN 3 HD",
+"PT - DAZN 3 UHD"
+],
+"ids": [
+"ElevenSports3.pt"
+]
+},
+{
+"id": "DAZN.4.pt",
+"name": "DAZN 4 PT",
+"names": [
+"PT - DAZN 4 HD",
+"PT - DAZN 4 UHD"
+],
+"ids": [
+"DAZN4.pt"
+]
+},
+{
+"id": "DAZN.5.pt",
+"name": "DAZN 5 PT",
+"names": [
+"PT - DAZN 5 HD",
+"PT - DAZN 5 UHD"
+],
+"ids": [
+"ElevenSports5.pt"
+]
+},
+{
+"id": "Canal.11.HD.pt",
+"name": "Canal 11",
+"names": [
+"PT - CANAL 11 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Eurosport.1.HD.pt",
+"name": "Eurosport 1 PT",
+"names": [
+"PT - EUROSPORT 1 UHD"
+],
+"ids": [
+"Eurosport1.pt"
+]
+},
+{
+"id": "Eurosport.2.HD.pt",
+"name": "Eurosport 2 PT",
+"names": [
+"PT - EUROSPORT 2"
+],
+"ids": [
+"Eurosport2.pt"
+]
+},
+{
+"id": "RSI.La.1.ch",
+"name": "RSI La 1",
+"names": [
+"SW - RSI LA 1 UHD",
+"SW - RSI LA 1 FHD"
+],
+"ids": [
+"RSILA1.ch"
+],
+"own": true
+},
+{
+"id": "RSI.LA.2.ch",
+"name": "RSI La 2",
+"names": [
+"SW - RSI LA 2 UHD",
+"SW - RSI LA 2 FHD"
+],
+"ids": [
+"RSILA2.ch"
+],
+"own": true
+},
+{
+"id": "SRF.1.ch",
+"name": "SRF 1",
+"names": [
+"SW - SRF 1 UHD"
+],
+"ids": [
+"ch.SRF 1"
+],
+"own": true
+},
+{
+"id": "MySports.Eins.ch",
+"name": "mySports One",
+"names": [
+"SW - MYSPORTS FHD",
+"SW - MY SPORTS 1 UHD"
+],
+"ids": [
+"ch.MYSPORTS1 DE",
+"MySports1.ch"
+],
+"own": true
+},
+{
+"id": "MySports.2.F.ch",
+"name": "mySports 2",
+"names": [
+"SW - MY SPORTS 2 UHD"
+],
+"ids": [
+"MySports2.ch"
+],
+"own": true
+},
+{
+"id": "MySports.3.F.ch",
+"name": "mySports 3",
+"names": [
+"SW - MY SPORTS 3 UHD"
+],
+"ids": [
+"MySports3.ch"
+],
+"own": true
+},
+{
+"id": "MySports.4.F.ch",
+"name": "mySports 4",
+"names": [
+"SW - MY SPORTS 4 UHD"
+],
+"ids": [
+"MySports4.ch"
+],
+"own": true
+},
+{
+"id": "MySports.5.F.ch",
+"name": "mySports 5",
+"names": [
+"SW - MY SPORTS 5 UHD"
+],
+"ids": [
+"MySports5.ch"
+],
+"own": true
+},
+{
+"id": "MySports.6.F.ch",
+"name": "mySports 6",
+"names": [
+"SW - MY SPORTS 6 UHD"
+],
+"ids": [
+"MySports6.ch"
+],
+"own": true
+},
+{
+"id": "MySports.7.F.ch",
+"name": "mySports 7",
+"names": [
+"SW - MY SPORTS 7 UHD"
+],
+"ids": [
+"MySports7.ch"
+],
+"own": true
+},
+{
+"id": "bluesport1.ch",
+"name": "blue Sport 1",
+"names": [
+"SW - BLUE SPORT 1 4K"
+],
+"ids": []
+},
+{
+"id": "bluesport2.ch",
+"name": "blue Sport 2",
+"names": [
+"SW - BLUE SPORT 2 4K"
+],
+"ids": []
+},
+{
+"id": "bluesport3.ch",
+"name": "blue Sport 3",
+"names": [
+"SW - BLUE SPORT 3 4K"
+],
+"ids": []
+},
+{
+"id": "blue.Sport.4.Live.ch",
+"name": "blue Sport 4",
+"names": [
+"SW - BLUE SPORT 4 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "blue.Sport.5.Live.ch",
+"name": "blue Sport 5",
+"names": [
+"SW - BLUE SPORT 5 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "TVP.1.pl",
+"name": "TVP 1",
+"names": [
+"PL - TVP 1 FHD",
+"PL - TVP FHD",
+"PL - TVP 1 HD",
+"PL - TVP HD",
+"PL - TVP HD NA",
+"PL - TVP 1 HD NA"
+],
+"ids": [
+"TVP1.pl",
+"TVPPolonia.pl"
+],
+"own": true
+},
+{
+"id": "Fightklub.pl",
+"name": "Fightklub",
+"names": [
+"PL - FIGHTKLUB FHD",
+"PL - FIGHTKLUB HD"
+],
+"ids": [
+"FightKlub.pl"
+],
+"own": true
+},
+{
+"id": "tvpsport.pl",
+"name": "TVP Sport",
+"names": [
+"PL - TVP SPORT FHD",
+"PL - TVP SPORT HD"
+],
+"ids": [
+"TVPSport.pl"
+]
+},
+{
+"id": "eurosport1.pl",
+"name": "Eurosport 1 PL",
+"names": [
+"PL - EUROSPORT 1 FHD",
+"PL - EUROSPORT 1 HD"
+],
+"ids": [
+"Eurosport.pl"
+]
+},
+{
+"id": "eurosport2.pl",
+"name": "Eurosport 2 PL",
+"names": [
+"PL - EUROSPORT 2 FHD",
+"PL - EUROSPORT 2 HD"
+],
+"ids": [
+"Eurosport2.pl"
+]
+},
+{
+"id": "Sportklub.pl",
+"name": "Sportklub PL",
+"names": [
+"PL - SPORTKLUB FHD",
+"PL - SPORTKLUB HD"
+],
+"ids": [
+"SportKlub.pl"
+],
+"own": true
+},
+{
+"id": "polsatsport1.pl",
+"name": "Polsat Sport 1",
+"names": [
+"PL - POLSAT SPORT 1 FHD",
+"PL - POLSAT SPORT 1 HD"
+],
+"ids": [
+"PolsatSport.pl"
+]
+},
+{
+"id": "Polsat.Sport.Fight.pl",
+"name": "Polsat Sport Fight",
+"names": [
+"PL - POLSAT SPORT FIGHT FHD",
+"PL - POLSAT SPORT FIGHT HD"
+],
+"ids": [
+"PolsatSportFight.pl"
+],
+"own": true
+},
+{
+"id": "polsatsport3.pl",
+"name": "Polsat Sport 3",
+"names": [
+"PL - POLSAT SPORT 3 FHD",
+"PL - POLSAT SPORT 3"
+],
+"ids": [
+"PolsatSportNews.pl"
+]
+},
+{
+"id": "polsatsport2.pl",
+"name": "Polsat Sport 2",
+"names": [
+"PL - POLSAT SPORT 2 FHD",
+"PL - POLSAT SPORT 2 HD"
+],
+"ids": [
+"PolsatSportExtra.pl"
+]
+},
+{
+"id": "canalplussport.pl",
+"name": "CANAL+ Sport PL",
+"names": [
+"PL - CANAL+ SPORT FHD",
+"PL - CANAL+ SPORT HD"
+],
+"ids": [
+"CanalPlusSport.pl"
+]
+},
+{
+"id": "canalplussport2.pl",
+"name": "CANAL+ Sport 2 PL",
+"names": [
+"PL - CANAL+ SPORT 2 FHD",
+"PL - CANAL+ SPORT 2 HD"
+],
+"ids": [
+"CanalPlusSport2.pl"
+]
+},
+{
+"id": "CANAL+.Sport.3.pl",
+"name": "CANAL+ Sport 3 PL",
+"names": [
+"PL - CANAL+ SPORT 3 FHD",
+"PL - CANAL+ SPORT 3 HD"
+],
+"ids": [
+"CanalPlusSport3.ke"
+],
+"own": true
+},
+{
+"id": "CANAL+.Sport.4.pl",
+"name": "CANAL+ Sport 4 PL",
+"names": [
+"PL - CANAL+ SPORT 4 FHD",
+"PL - CANAL+ SPORT 4 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+.Sport.5.pl",
+"name": "CANAL+ Sport 5 PL",
+"names": [
+"PL - CANAL+ SPORT 5 FHD",
+"PL - CANAL+ SPORT 5 HD"
+],
+"ids": [
+"CanalPlusSport5.pl"
+],
+"own": true
+},
+{
+"id": "elevensports1.pl",
+"name": "Eleven Sports 1 PL",
+"names": [
+"PL - ELEVEN SPORTS 1 4K",
+"PL - ELEVEN SPORTS 1 FHD",
+"PL - ELEVEN SPORTS 1 HD"
+],
+"ids": [
+"ElevenSport1.pl"
+]
+},
+{
+"id": "elevensports2.pl",
+"name": "Eleven Sports 2 PL",
+"names": [
+"PL - ELEVEN SPORTS 2 FHD",
+"PL - ELEVEN SPORTS 2 HD"
+],
+"ids": [
+"ElevenSport2.pl"
+]
+},
+{
+"id": "elevensports3.pl",
+"name": "Eleven Sports 3 PL",
+"names": [
+"PL - ELEVEN SPORTS 3 FHD",
+"PL - ELEVEN SPORTS 3 HD"
+],
+"ids": [
+"ElevenSport3.pl"
+]
+},
+{
+"id": "elevensports4.pl",
+"name": "Eleven Sports 4 PL",
+"names": [
+"PL - ELEVEN SPORTS 4 FHD",
+"PL - ELEVEN SPORTS 4 HD"
+],
+"ids": [
+"ElevenSport4.pl"
+]
+},
+{
+"id": "Polsat.Sport.Premium.1.pl",
+"name": "Polsat Sport Premium 1",
+"names": [
+"PL - POLSAT SPORT PREMIUM 1 FHD",
+"PL - POLSAT SPORT PREMIUM 1 HD",
+"PL - POLSAT SPORT PREMIUM 1 HD NA"
+],
+"ids": [
+"PolsatSportPremium1.pl"
+],
+"own": true
+},
+{
+"id": "Polsat.Sport.Premium.2.pl",
+"name": "Polsat Sport Premium 2",
+"names": [
+"PL - POLSAT SPORT PREMIUM 2 FHD",
+"PL - POLSAT SPORT PREMIUM 2 HD",
+"PL - POLSAT SPORT PREMIUM 2 HD NA"
+],
+"ids": [
+"PolsatSportPremium2.pl"
+],
+"own": true
+},
+{
+"id": "Polsat.Sport.Premium.3.pl",
+"name": "Polsat Sport Premium 3",
+"names": [
+"PL - POLSAT SPORT PREMIUM 3 FHD",
+"PL - POLSAT SPORT PREMIUM 3 HD"
+],
+"ids": [
+"PolsatSportPremium3.pl"
+],
+"own": true
+},
+{
+"id": "Polsat.Sport.Premium.4.pl",
+"name": "Polsat Sport Premium 4",
+"names": [
+"PL - POLSAT SPORT PREMIUM 4 FHD"
+],
+"ids": [
+"PolsatSportPremium4.pl"
+],
+"own": true
+},
+{
+"id": "Polsat.Sport.Premium.5.pl",
+"name": "Polsat Sport Premium 5",
+"names": [
+"PL - POLSAT SPORT PREMIUM 5 FHD"
+],
+"ids": [
+"PolsatSportPremium5.pl"
+],
+"own": true
+},
+{
+"id": "Polsat.Sport.Premium.6.pl",
+"name": "Polsat Sport Premium 6",
+"names": [
+"PL - POLSAT SPORT PREMIUM 6 FHD"
+],
+"ids": [
+"PolsatSportPremium6.pl"
+],
+"own": true
+},
+{
+"id": "CANAL+.EXTRA.1.HD.pl",
+"name": "CANAL+ Extra 1 PL",
+"names": [
+"PL - CANAL+ EXTRA 1 HD",
+"PL - CANAL+ EXTRA 1 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+.EXTRA.2.HD.pl",
+"name": "CANAL+ Extra 2 PL",
+"names": [
+"PL - CANAL+ EXTRA 2 HD",
+"PL - CANAL+ EXTRA 2 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+.EXTRA.3.HD.pl",
+"name": "CANAL+ Extra 3 PL",
+"names": [
+"PL - CANAL+ EXTRA 3 HD",
+"PL - CANAL+ EXTRA 3 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+.EXTRA.4.HD.pl",
+"name": "CANAL+ Extra 4 PL",
+"names": [
+"PL - CANAL+ EXTRA 4 HD",
+"PL - CANAL+ EXTRA 4 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+.EXTRA.5.HD.pl",
+"name": "CANAL+ Extra 5 PL",
+"names": [
+"PL - CANAL+ EXTRA 5 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+.EXTRA.6.HD.pl",
+"name": "CANAL+ Extra 6 PL",
+"names": [
+"PL - CANAL+ EXTRA 6 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CANAL+.EXTRA.7.HD.pl",
+"name": "CANAL+ Extra 7 PL",
+"names": [
+"PL - CANAL+ EXTRA 7 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ANT1.gr",
+"name": "ANT1 GR",
+"names": [
+"GR - ANT1",
+"GR - ANT1 HD",
+"GR - ANT1 FHD"
+],
+"ids": [
+"ANT1.gr"
+],
+"own": true
+},
+{
+"id": "MEGA.HD.gr",
+"name": "MEGA GR",
+"names": [
+"GR - MEGA TV",
+"GR - MEGA TV HD",
+"GR - MEGA TV FHD",
+"CY - MEGA"
+],
+"ids": [
+"Mega.gr"
+],
+"own": true
+},
+{
+"id": "Eurosport.1.HD.gr",
+"name": "Eurosport 1 GR",
+"names": [
+"GR - EUROSPORT 1 ᴿᴬᵂ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Eurosport.2.HD.gr",
+"name": "Eurosport 2 GR",
+"names": [
+"GR - EUROSPORT 2 ᴿᴬᵂ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasports1HD.gr",
+"name": "Novasports 1",
+"names": [
+"GR - NOVA SPORTS 1 ᴴᴰ",
+"GR - NOVA SPORTS 1 SD",
+"GR - NOVA SPORTS 1 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS 1 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": []
+},
+{
+"id": "Novasports2HD.gr",
+"name": "Novasports 2",
+"names": [
+"GR - NOVA SPORTS 2 ᴴᴰ",
+"GR - NOVA SPORTS 2 SD",
+"GR - NOVA SPORTS 2 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS 2 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": []
+},
+{
+"id": "Novasports3HD.gr",
+"name": "Novasports 3",
+"names": [
+"GR - NOVA SPORTS 3 ᴴᴰ",
+"GR - NOVA SPORTS 3 SD",
+"GR - NOVA SPORTS 3 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS 3 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": []
+},
+{
+"id": "Novasports4HD.gr",
+"name": "Novasports 4",
+"names": [
+"GR - NOVA SPORTS 4 ᴴᴰ",
+"GR - NOVA SPORTS 4 SD",
+"GR - NOVA SPORTS 4 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS 4 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": []
+},
+{
+"id": "Novasports5HD.gr",
+"name": "Novasports 5",
+"names": [
+"GR - NOVA SPORTS 5 ᴴᴰ",
+"GR - NOVA SPORTS 5 SD",
+"GR - NOVA SPORTS 5 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS 5 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": []
+},
+{
+"id": "Novasports6HD.gr",
+"name": "Novasports 6",
+"names": [
+"GR - NOVA SPORTS 6 ᴴᴰ",
+"GR - NOVA SPORTS 6 SD",
+"GR - NOVA SPORTS 6 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS 6 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": []
+},
+{
+"id": "Novasports1.League.HD.gr",
+"name": "Novasports League 1",
+"names": [
+"GR - NOVA SPORTS 1 LEAGUE"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasports2.League.HD.gr",
+"name": "Novasports League 2",
+"names": [
+"GR - NOVA SPORTS 2 LEAGUE"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasports.Premier.League..gr",
+"name": "Novasports Premier League",
+"names": [
+"GR - NOVA SPORTS PREMIER LEAGUE ᴴᴰ",
+"GR - NOVA SPORTS PREMIER LEAGUE SD",
+"GR - NOVA SPORTS PREMIER LEAGUE ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS PREMIERE LEAGUE ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": []
+},
+{
+"id": "Novasports.Prime.gr",
+"name": "Novasports Prime",
+"names": [
+"GR - NOVA SPORTS PRIME ᴴᴰ",
+"GR - NOVA SPORTS PRIME SD",
+"GR - NOVA SPORTS PRIME ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS PRIME ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasports.Start.gr",
+"name": "Novasports Start",
+"names": [
+"GR - NOVA SPORTS START ᴴᴰ",
+"GR - NOVA SPORTS START SD",
+"GR - NOVA SPORTS START ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS START ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasportsextra1HD.gr",
+"name": "Novasports Extra 1",
+"names": [
+"GR - NOVA SPORTS EXTRA 1 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS EXTRA 1 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasportsextra2HD.gr",
+"name": "Novasports Extra 2",
+"names": [
+"GR - NOVA SPORTS EXTRA 2 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS EXTRA 2 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasportsextra3HD.gr",
+"name": "Novasports Extra 3",
+"names": [
+"GR - NOVA SPORTS EXTRA 3 ᴿᴬᵂ ˢᵃᵗ",
+"GR - NOVA SPORTS EXTRA 3 ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Novasports.News.gr",
+"name": "Novasports News",
+"names": [
+"GR - NOVA SPORTS NEWS ᴿᴬᵂ ᴱᴼᴺ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "COSMOTE.Sport.1.HD.gr",
+"name": "Cosmote Sport 1",
+"names": [
+"GR - MAGENTA SPORT 1 ᴴᴰ",
+"GR - MAGENTA SPORT 1 SD",
+"GR - MAGENTA SPORT 1 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "COSMOTE.Sport.2.HD.gr",
+"name": "Cosmote Sport 2",
+"names": [
+"GR - MAGENTA SPORT 2 ᴴᴰ",
+"GR - MAGENTA SPORT 2 SD",
+"GR - MAGENTA SPORT 2 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "COSMOTE.Sport.3.HD.gr",
+"name": "Cosmote Sport 3",
+"names": [
+"GR - MAGENTA SPORT 3 ᴴᴰ",
+"GR - MAGENTA SPORT 3 SD",
+"GR - MAGENTA SPORT 3 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "COSMOTE.Sport.4.HD.gr",
+"name": "Cosmote Sport 4",
+"names": [
+"GR - MAGENTA SPORT 4 ᴴᴰ",
+"GR - MAGENTA SPORT 4 SD",
+"GR - MAGENTA SPORT 4 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "COSMOTE.Sport.5.HD.gr",
+"name": "Cosmote Sport 5",
+"names": [
+"GR - MAGENTA SPORT 5 ᴴᴰ",
+"GR - MAGENTA SPORT 5 SD",
+"GR - MAGENTA SPORT 5 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "COSMOTE.Sport.6.HD.gr",
+"name": "Cosmote Sport 6",
+"names": [
+"GR - MAGENTA SPORT 6 ᴴᴰ",
+"GR - MAGENTA SPORT 6 SD",
+"GR - MAGENTA SPORT 6 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "Magenta.Sport.1.L.gr",
+"name": "Magenta Sport League 1",
+"names": [
+"GR - MAGENTA SPORT LEAGUE 1 ᴴᴰ",
+"GR - MAGENTA SPORT LEAGUE 1 SD",
+"GR - MAGENTA SPORT LEAGUE 1 ᴿᴬᵂ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Magenta.Sport.2.L.gr",
+"name": "Magenta Sport League 2",
+"names": [
+"GR - MAGENTA SPORT LEAGUE 2 ᴴᴰ",
+"GR - MAGENTA SPORT LEAGUE 2 SD",
+"GR - MAGENTA SPORT LEAGUE 2 ᴿᴬᵂ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Magenta.Sport.3.L.gr",
+"name": "Magenta Sport League 3",
+"names": [
+"GR - MAGENTA SPORT LEAGUE 3 ᴴᴰ",
+"GR - MAGENTA SPORT LEAGUE 3 SD",
+"GR - MAGENTA SPORT LEAGUE 3 ᴿᴬᵂ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Magenta.Sport.4.L.gr",
+"name": "Magenta Sport League 4",
+"names": [
+"GR - MAGENTA SPORT LEAGUE 4 ᴴᴰ",
+"GR - MAGENTA SPORT LEAGUE 4 SD",
+"GR - MAGENTA SPORT LEAGUE 4 ᴿᴬᵂ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "COSMOTE.Sport.7.HD.gr",
+"name": "Cosmote Sport 7",
+"names": [
+"GR - MAGENTA SPORT 7 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "COSMOTE.Sport.8.HD.gr",
+"name": "Cosmote Sport 8",
+"names": [
+"GR - MAGENTA SPORT 8 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "COSMOTE.Sport.9.HD.gr",
+"name": "Cosmote Sport 9",
+"names": [
+"GR - MAGENTA SPORT 9 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "Magenta.Sport.HL.gr",
+"name": "Magenta Sport Highlights",
+"names": [
+"GR - MAGENTA SPORT HIGHLIGHTS ᴿᴬᵂ"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cablenet.Sports.1HD.cy",
+"name": "Cablenet Sports 1",
+"names": [
+"GR - CABLENET SPORTS 1 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cablenet.Sports.2HD.cy",
+"name": "Cablenet Sports 2",
+"names": [
+"GR - CABLENET SPORTS 2 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "CablenetSports.3HD.cy",
+"name": "Cablenet Sports 3",
+"names": [
+"GR - CABLENET SPORTS 3 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cytavision.Sports.1HD.cy",
+"name": "Cytavision Sports 1",
+"names": [
+"GR - CYTA SPORT 1 [LIVE-EVENT]",
+"GR - CYTAVISION SPORTS 1 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cytavision.Sports.2HD.cy",
+"name": "Cytavision Sports 2",
+"names": [
+"GR - CYTA SPORT 2 [LIVE-EVENT]",
+"GR - CYTAVISION SPORTS 2 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cytavision.Sports.3HD.cy",
+"name": "Cytavision Sports 3",
+"names": [
+"GR - CYTAVISION SPORTS 3 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cytavision.Sports.4HD.cy",
+"name": "Cytavision Sports 4",
+"names": [
+"GR - CYTAVISION SPORTS 4 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cytavision.Sports.5HD.cy",
+"name": "Cytavision Sports 5",
+"names": [
+"GR - CYTAVISION SPORTS 5 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cytavision.Sports.7HD.cy",
+"name": "Cytavision Sports 7",
+"names": [
+"GR - CYTAVISION SPORTS 7 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Cytavision.Sports.8HD.cy",
+"name": "Cytavision Sports 8",
+"names": [
+"GR - CYTAVISION SPORTS 8 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "markiza.sk",
+"name": "Markíza",
+"names": [
+"CZ - MARKIZA UHD"
+],
+"ids": [
+"Markiza.sk"
+],
+"own": true
+},
+{
+"id": "ČT.sport.cz",
+"name": "ČT sport",
+"names": [
+"CZ - CT SPORT UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Nova.Sport.1.cz",
+"name": "Nova Sport 1 CZ",
+"names": [
+"CZ - NOVA SPORT 1 UHD"
+],
+"ids": [
+"NovaSport.cz"
+],
+"own": true
+},
+{
+"id": "Nova.Sport.2.cz",
+"name": "Nova Sport 2 CZ",
+"names": [
+"CZ - NOVA SPORT 2 UHD"
+],
+"ids": [
+"NovaSport2.cz"
+],
+"own": true
+},
+{
+"id": "Nova.Sport.3.cz",
+"name": "Nova Sport 3 CZ",
+"names": [
+"CZ - NOVA SPORT 3 UHD"
+],
+"ids": [
+"NovaSport3.cz"
+],
+"own": true
+},
+{
+"id": "Nova.Sport.4.cz",
+"name": "Nova Sport 4 CZ",
+"names": [
+"CZ - NOVA SPORT 4 UHD"
+],
+"ids": [
+"NovaSport4.cz"
+],
+"own": true
+},
+{
+"id": "Nova.Sport.5.cz",
+"name": "Nova Sport 5 CZ",
+"names": [
+"CZ - NOVA SPORT 5"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Nova.Sport.6.cz",
+"name": "Nova Sport 6 CZ",
+"names": [
+"CZ - NOVA SPORT 6"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Canal.plus.Sport.2.cz",
+"name": "CANAL+ Sport 2 CZ",
+"names": [
+"CZ - CANAL+ SPORT 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Canal.plus.Sport.CZ.cz",
+"name": "CANAL+ Sport CZ",
+"names": [
+"CZ - CANAL+ SPORT"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Eurosport.1.cz",
+"name": "Eurosport 1 CZ",
+"names": [
+"CZ - EUROSPORT HD"
+],
+"ids": [
+"Eurosport1.cz"
+],
+"own": true
+},
+{
+"id": "Eurosport.2.cz",
+"name": "Eurosport 2 CZ",
+"names": [
+"CZ - EUROSPORT 2 HD"
+],
+"ids": [
+"Eurosport2.cz"
+],
+"own": true
+},
+{
+"id": "Sport1.cz",
+"name": "Sport 1 CZ",
+"names": [
+"CZ - SPORT 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Sport2.cz",
+"name": "Sport 2 CZ",
+"names": [
+"CZ - SPORT 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "jojsport.sk",
+"name": "JOJ Šport",
+"names": [
+"CZ - JOJ SPORT HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "OMEGA.cy",
+"name": "Omega TV CY",
+"names": [
+"CY - OMEGA"
+],
+"ids": [
+"OmegaTV.cy"
+],
+"own": true
+},
+{
+"id": "TOP.Channel.al",
+"name": "Top Channel",
+"names": [
+"ALB - TOP CHANNEL 4K",
+"ALB - TOP CHANNEL UHD"
+],
+"ids": [
+"TopChannel.al"
+],
+"own": true
+},
+{
+"id": "RTSH.1.al",
+"name": "RTSH 1",
+"names": [
+"ALB - RTSH 1 4K",
+"ALB - RTSH 1"
+],
+"ids": [
+"RTSH1.al"
+],
+"own": true
+},
+{
+"id": "SuperSport.1.al",
+"name": "SuperSport 1 AL",
+"names": [
+"ALB - SUPER SPORT 1 4K",
+"ALB - SUPER SPORT 1 UHD"
+],
+"ids": [
+"Sport1.al"
+],
+"own": true
+},
+{
+"id": "SuperSport.2.al",
+"name": "SuperSport 2 AL",
+"names": [
+"ALB - SUPER SPORT 2 4K",
+"ALB - SUPER SPORT 2 UHD"
+],
+"ids": [
+"Sport2.al",
+"SuperSport2.al"
+],
+"own": true
+},
+{
+"id": "SuperSport.3.al",
+"name": "SuperSport 3 AL",
+"names": [
+"ALB - SUPER SPORT 3 4K",
+"ALB - SUPER SPORT 3 UHD"
+],
+"ids": [
+"SuperSport3.al"
+],
+"own": true
+},
+{
+"id": "SuperSport.4.al",
+"name": "SuperSport 4 AL",
+"names": [
+"ALB - SUPER SPORT 4 4K",
+"ALB - SUPER SPORT 4 UHD"
+],
+"ids": [
+"SuperSport4.al"
+],
+"own": true
+},
+{
+"id": "SuperSport.5.al",
+"name": "SuperSport 5 AL",
+"names": [
+"ALB - SUPER SPORT 5 4K",
+"ALB - SUPER SPORT 5 UHD"
+],
+"ids": [
+"SuperSport5.al"
+],
+"own": true
+},
+{
+"id": "SuperSport.6.al",
+"name": "SuperSport 6 AL",
+"names": [
+"ALB - SUPER SPORT 6 4K",
+"ALB - SUPER SPORT 6 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "SuperSport.7.al",
+"name": "SuperSport 7 AL",
+"names": [
+"ALB - SUPER SPORT 7 4K"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "tringsportnews.al",
+"name": "Tring Sport News",
+"names": [
+"ALB - TRING SPORT NEWS",
+"ALB - TRING SPORT NEWS UHD"
+],
+"ids": [
+"TringSportNews.al"
+],
+"own": true
+},
+{
+"id": "tringsport1.al",
+"name": "Tring Sport 1",
+"names": [
+"ALB - TRING SPORT 1 4K",
+"ALB - TRING SPORT 1 UHD"
+],
+"ids": [
+"TringSport1.al"
+],
+"own": true
+},
+{
+"id": "tringsport2.al",
+"name": "Tring Sport 2",
+"names": [
+"ALB - TRING SPORT 2 4K",
+"ALB - TRING SPORT 2 UHD"
+],
+"ids": [
+"TringSport2.al"
+],
+"own": true
+},
+{
+"id": "tringsport3.al",
+"name": "Tring Sport 3",
+"names": [
+"ALB - TRING SPORT 3 4K",
+"ALB - TRING SPORT 3 UHD"
+],
+"ids": [
+"TringSport3.al"
+],
+"own": true
+},
+{
+"id": "tringsport4.al",
+"name": "Tring Sport 4",
+"names": [
+"ALB - TRING SPORT 4 4K",
+"ALB - TRING SPORT 4 UHD"
+],
+"ids": [
+"TringSport4.al"
+],
+"own": true
+},
+{
+"id": "tringsport5.al",
+"name": "Tring Sport 5",
+"names": [
+"ALB - TRING SPORT 5 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "tringsport6.al",
+"name": "Tring Sport 6",
+"names": [
+"ALB - TRING SPORT 6 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "tringsport7.al",
+"name": "Tring Sport 7",
+"names": [
+"ALB - TRING SPORT 7 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "K-Sport.1.al",
+"name": "K-Sport 1",
+"names": [
+"ALB - K SPORT 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "K-Sport.2.al",
+"name": "K-Sport 2",
+"names": [
+"ALB - K SPORT 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "K-Sport.3.al",
+"name": "K-Sport 3",
+"names": [
+"ALB - K SPORT 3 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "K-Sport.4.al",
+"name": "K-Sport 4",
+"names": [
+"ALB - K SPORT 4 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "TVR.1.ro",
+"name": "TVR 1",
+"names": [
+"RO - TVR FHD",
+"RO - TVR UHD",
+"RO - TVR 1"
+],
+"ids": [
+"TVR1.ro"
+],
+"own": true
+},
+{
+"id": "Prima.Sport.1.ro",
+"name": "Prima Sport 1",
+"names": [
+"RO - PRIMA SPORT",
+"RO - PRIMA SPORT 1",
+"RO - PRIMA SPORT 1 UHD",
+"RO - PRIMA SPORT 1 HD",
+"RO - PRIMA SPORT 1 FHD",
+"RO - PRIMA SPORT UHD"
+],
+"ids": [
+"LookSport.ro",
+"LookPlus.ro",
+"TelekomSport1.ro"
+],
+"own": true
+},
+{
+"id": "Digi.Sport.1.ro",
+"name": "Digi Sport 1",
+"names": [
+"RO - DIGI SPORT 1 UHD",
+"RO - DIGI SPORT 1"
+],
+"ids": [
+"DigiSport1.ro"
+],
+"own": true
+},
+{
+"id": "Digi.Sport.2.ro",
+"name": "Digi Sport 2",
+"names": [
+"RO - DIGI SPORT 2 UHD",
+"RO - DIGI SPORT 2"
+],
+"ids": [
+"DigiSport2.ro"
+],
+"own": true
+},
+{
+"id": "Antena.1.ro",
+"name": "Antena 1 RO",
+"names": [
+"RO - ANTENA 1",
+"RO - ANTENA 1 UHD"
+],
+"ids": [
+"Antena1.ro"
+],
+"own": true
+},
+{
+"id": "Digi.Sport.3.ro",
+"name": "Digi Sport 3",
+"names": [
+"RO - DIGI SPORT 3",
+"RO - DIGI SPORT 3 UHD",
+"RO - DIGI SPORT 3 HD"
+],
+"ids": [
+"DigiSport3.ro"
+],
+"own": true
+},
+{
+"id": "Digi.Sport.4.ro",
+"name": "Digi Sport 4",
+"names": [
+"RO - DIGI SPORT 4",
+"RO - DIGI SPORT 4 UHD"
+],
+"ids": [
+"DigiSport4.ro"
+],
+"own": true
+},
+{
+"id": "Eurosport.1.ro",
+"name": "Eurosport 1 RO",
+"names": [
+"RO - EUROSPORT 1 UHD"
+],
+"ids": [
+"Eurosport1.ro"
+],
+"own": true
+},
+{
+"id": "Eurosport.2.ro",
+"name": "Eurosport 2 RO",
+"names": [
+"RO - EUROSPORT 2 UHD",
+"RO - EUROSPORT 2"
+],
+"ids": [
+"Eurosport2.ro"
+],
+"own": true
+},
+{
+"id": "Prima.Sport.2.ro",
+"name": "Prima Sport 2",
+"names": [
+"RO - PRIMA SPORT 2",
+"RO - PRIMA SPORT 2 UHD",
+"RO - PRIMA SPORT 2 FHD",
+"RO - LOOK SPORT 2 UHD"
+],
+"ids": [
+"TelekomSport2.ro",
+"LookSport2.ro"
+],
+"own": true
+},
+{
+"id": "Prima.Sport.3.ro",
+"name": "Prima Sport 3",
+"names": [
+"RO - PRIMA SPORT 3 UHD"
+],
+"ids": [
+"LookSport3.ro"
+],
+"own": true
+},
+{
+"id": "RTS.1.rs",
+"name": "RTS 1 RS",
+"names": [
+"RS - RTS 1 FHD",
+"RS - RTS 1 UHD",
+"RS - RTS UHD"
+],
+"ids": [
+"RTS1.rs"
+],
+"own": true
+},
+{
+"id": "RTL.2.HD.hr",
+"name": "RTL 2 HR",
+"names": [
+"CR - RTL 2"
+],
+"ids": [
+"Rtl2.hr"
+],
+"own": true
+},
+{
+"id": "Sportska.TV.hr",
+"name": "Sportska TV",
+"names": [
+"CR - SPORTSKA TV",
+"MK - SPORTSKA TV"
+],
+"ids": [
+"SportskaTv.hr"
+],
+"own": true
+},
+{
+"id": "Arena.Fight.rs",
+"name": "Arena Fight RS",
+"names": [
+"BA - ARENA FIGHT"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.PREMIUM.1.rs",
+"name": "Arena Premium 1 RS",
+"names": [
+"BA - ARENA SPORT PREMIUM 1",
+"MK: RS - ARENA SPORT 1 PREMIUM HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.PREMIUM.2.rs",
+"name": "Arena Premium 2 RS",
+"names": [
+"BA - ARENA SPORT PREMIUM 2",
+"MK: RS - ARENA SPORT 2 PREMIUM HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.PREMIUM.3.rs",
+"name": "Arena Premium 3 RS",
+"names": [
+"BA - ARENA SPORT PREMIUM 3",
+"MK: RS - ARENA SPORT 3 PREMIUM HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "planettvsi.si",
+"name": "Planet TV",
+"names": [
+"SI - PLANET TV"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sporttv1hd.si",
+"name": "Šport TV 1",
+"names": [
+"SI - SPORT TV 1 HD",
+"MK: RS - SPORT TV 1",
+"MK: SI - SPORT TV 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sporttv2hd.si",
+"name": "Šport TV 2",
+"names": [
+"SI - SPORT TV 2 HD",
+"MK: RS - SPORT TV 2",
+"MK: SI - SPORT TV 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sporttv3slovenia.si",
+"name": "Šport TV 3",
+"names": [
+"MK: RS - SPORT TV 3",
+"MK: SI - SPORT TV 3"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "eurosport1.rs",
+"name": "Eurosport 1 RS",
+"names": [
+"MK: RS - EUROSPORT 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "eurosport2.rs",
+"name": "Eurosport 2 RS",
+"names": [
+"MK: RS - EUROSPORT 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.PREMIUM.4.rs",
+"name": "Arena Premium 4 RS",
+"names": [
+"MK: RS - ARENA SPORT 4 PREMIUM HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.PREMIUM.5.rs",
+"name": "Arena Premium 5 RS",
+"names": [
+"MK: RS - ARENA SPORT 5 PREMIUM HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Tenis.rs",
+"name": "Arena Tenis RS",
+"names": [
+"MK: RS - ARENA TENIS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Adrenalin.rs",
+"name": "Arena Adrenalin",
+"names": [
+"MK: RS - ARENA ADRENALIN HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.1.rs",
+"name": "Arena Sport 1 RS",
+"names": [
+"MK: RS - ARENA SPORT 1 UHD",
+"MK: RS - ARENA SPORT 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.2.rs",
+"name": "Arena Sport 2 RS",
+"names": [
+"MK: RS - ARENA SPORT 2 UHD",
+"MK: RS - ARENA SPORT 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.3.rs",
+"name": "Arena Sport 3 RS",
+"names": [
+"MK: RS - ARENA SPORT 3 UHD",
+"MK: RS - ARENA SPORT 3"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.4.rs",
+"name": "Arena Sport 4 RS",
+"names": [
+"MK: RS - ARENA SPORT 4 UHD",
+"MK: RS - ARENA SPORT 4"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.5.rs",
+"name": "Arena Sport 5 RS",
+"names": [
+"MK: RS - ARENA SPORT 5"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.6.rs",
+"name": "Arena Sport 6 RS",
+"names": [
+"MK: RS - ARENA SPORT 6 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.7.rs",
+"name": "Arena Sport 7 RS",
+"names": [
+"MK: RS - ARENA SPORT 7 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.8.rs",
+"name": "Arena Sport 8 RS",
+"names": [
+"MK: RS - ARENA SPORT 8 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sk1.hr",
+"name": "Sport Klub 1 HR",
+"names": [
+"MK: RS - SPORT KLUB UHD",
+"MK: RS - SPORT KLUB 1 UHD",
+"MK: HR - SPORT KLUB 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sk2hrhr.hr",
+"name": "Sport Klub 2 HR",
+"names": [
+"MK: RS - SPORT KLUB 2 UHD",
+"MK: HR - SPORT KLUB 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sk3hrhr.hr",
+"name": "Sport Klub 3 HR",
+"names": [
+"MK: RS - SPORT KLUB 3 UHD",
+"MK: HR - SPORT KLUB 3 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sk4hrhr.hr",
+"name": "Sport Klub 4 HR",
+"names": [
+"MK: RS - SPORT KLUB 4"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sk5hrhr.hr",
+"name": "Sport Klub 5 HR",
+"names": [
+"MK: RS - SPORT KLUB 5"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sk6hrhr.hr",
+"name": "Sport Klub 6 HR",
+"names": [
+"MK: RS - SPORT KLUB 6"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.1.HD.hr",
+"name": "Arena Sport 1 HR",
+"names": [
+"MK: HR - ARENA SPORT 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.2.HD.hr",
+"name": "Arena Sport 2 HR",
+"names": [
+"MK: HR - ARENA SPORT 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.3.HD.hr",
+"name": "Arena Sport 3 HR",
+"names": [
+"MK: HR - ARENA SPORT 3 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.4.HD.hr",
+"name": "Arena Sport 4 HR",
+"names": [
+"MK: HR - ARENA SPORT 4 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.5.HD.hr",
+"name": "Arena Sport 5 HR",
+"names": [
+"MK: HR - ARENA SPORT 5 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.6.HD.hr",
+"name": "Arena Sport 6 HR",
+"names": [
+"MK: HR - ARENA SPORT 6 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.7.HD.hr",
+"name": "Arena Sport 7 HR",
+"names": [
+"MK: HR - ARENA SPORT 7 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.8.HD.hr",
+"name": "Arena Sport 8 HR",
+"names": [
+"MK: HR - ARENA SPORT 8 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.9.HD.hr",
+"name": "Arena Sport 9 HR",
+"names": [
+"MK: HR - ARENA SPORT 9 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Arena.Sport.10.HD.hr",
+"name": "Arena Sport 10 HR",
+"names": [
+"MK: HR - ARENA SPORT 10 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "bTV.bg",
+"name": "bTV",
+"names": [
+"BG - BTV",
+"BG - BTV UHD"
+],
+"ids": [
+"bTV.bg"
+],
+"own": true
+},
+{
+"id": "Diema.Sport.HD.bg",
+"name": "Diema Sport",
+"names": [
+"BG - DIEMA SPORT 1 UHD",
+"BG - DIEMA SPORT UHD"
+],
+"ids": [
+"DiemaSport.bg"
+],
+"own": true
+},
+{
+"id": "Diema.Sport.2.HD.bg",
+"name": "Diema Sport 2",
+"names": [
+"BG - DIEMA SPORT 2",
+"BG - DIEMA SPORT 2 UHD"
+],
+"ids": [
+"diemasport2.bg"
+],
+"own": true
+},
+{
+"id": "Diema.Sport.3.bg",
+"name": "Diema Sport 3",
+"names": [
+"BG - DIEMA SPORT 3 4K",
+"BG - DIEMA SPORT 3 FHD",
+"BG - DIEMA SPORT 3 UHD"
+],
+"ids": [
+"diemasport3.bg"
+],
+"own": true
+},
+{
+"id": "Eurosport.bg",
+"name": "Eurosport 1 BG",
+"names": [
+"BG - EUROSPORT",
+"BG - EUROSPORT UHD"
+],
+"ids": [
+"Eurosport1.bg"
+],
+"own": true
+},
+{
+"id": "Eurosport.2.bg",
+"name": "Eurosport 2 BG",
+"names": [
+"BG - EUROSPORT 2",
+"BG - EUROSPORT 2 UHD"
+],
+"ids": [
+"Eurosport2.bg"
+],
+"own": true
+},
+{
+"id": "MAX.Sport.1.bg",
+"name": "MAX Sport 1",
+"names": [
+"BG - MAX SPORT 1 UHD"
+],
+"ids": [
+"MAXSport1.bg"
+],
+"own": true
+},
+{
+"id": "MAX.Sport.2.bg",
+"name": "MAX Sport 2",
+"names": [
+"BG - MAX SPORT 2 UHD"
+],
+"ids": [
+"MAXSport2.bg"
+],
+"own": true
+},
+{
+"id": "MAX.Sport.3.bg",
+"name": "MAX Sport 3",
+"names": [
+"BG - MAX SPORT 3 FHD",
+"BG - MAX SPORT 3 UHD"
+],
+"ids": [
+"MAXSport3.bg"
+],
+"own": true
+},
+{
+"id": "MAX.Sport.4.bg",
+"name": "MAX Sport 4",
+"names": [
+"BG - MAX SPORT 4 FHD"
+],
+"ids": [
+"MAXSport4.bg"
+],
+"own": true
+},
+{
+"id": "novasport.bg",
+"name": "Nova Sport BG",
+"names": [
+"BG - NOVA SPORT",
+"BG - NOVA SPORT UHD"
+],
+"ids": [
+"NovaSport.bg"
+],
+"own": true
+},
+{
+"id": "novatv.bg",
+"name": "Nova TV BG",
+"names": [
+"BG - NOVA TV UHD"
+],
+"ids": [
+"Nova.bg"
+],
+"own": true
+},
+{
+"id": "eurosport2.hu",
+"name": "Eurosport 2 HU",
+"names": [
+"HU - EUROSPORT 2 UHD"
+],
+"ids": [
+"Eurosport2.hu"
+],
+"own": true
+},
+{
+"id": "eurosport1.hu",
+"name": "Eurosport 1 HU",
+"names": [
+"HU - EUROSPORT UHD"
+],
+"ids": [
+"Eurosport1.hu"
+],
+"own": true
+},
+{
+"id": "arena4.hu",
+"name": "Arena 4",
+"names": [
+"HU - ARENA 4 HD"
+],
+"ids": [
+"Arena4.hu"
+],
+"own": true
+},
+{
+"id": "match4.hu",
+"name": "Match 4",
+"names": [
+"HU - MATCH 4"
+],
+"ids": [
+"Match4.hu"
+],
+"own": true
+},
+{
+"id": "sport1.hu",
+"name": "Sport 1 HU",
+"names": [
+"HU - SPORT 1 UHD"
+],
+"ids": [
+"Sport1.hu"
+],
+"own": true
+},
+{
+"id": "sport2.hu",
+"name": "Sport 2 HU",
+"names": [
+"HU - SPORT 2 UHD"
+],
+"ids": [
+"Sport2.hu"
+],
+"own": true
+},
+{
+"id": "TV2.hu",
+"name": "TV2 HU",
+"names": [
+"HU - TV2 UHD"
+],
+"ids": [
+"tv2.hu"
+],
+"own": true
+},
+{
+"id": "Матч.ТВ.[RU].ua",
+"name": "Match TV",
+"names": [
+"RUS - MATCH TV"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Матч!.Футбол.1.[RU].ua",
+"name": "Match! Football 1",
+"names": [
+"RUS - MATCH FOOTBALL 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Матч!.Футбол.2.[RU].ua",
+"name": "Match! Football 2",
+"names": [
+"RUS - MATCH FOOTBALL 2",
+"RUS - MATCH! FUTBOL 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Матч!.Футбол.3.[RU].ua",
+"name": "Match! Football 3",
+"names": [
+"RUS - MATCH FOOTBALL 3",
+"RUS - MATCH FOOTBALL 3 UHD",
+"RUS - MATCH! FUTBOL 3 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Sport.1.lt",
+"name": "Sport 1 LT",
+"names": [
+"LT - SPORT 1 BALTIC"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "[SVT1HD].SVT1.HD.se",
+"name": "SVT1",
+"names": [
+"SE - SVT 1"
+],
+"ids": [
+"SVT1.se"
+],
+"own": true
+},
+{
+"id": "[SVT2HD].SVT2.HD.se",
+"name": "SVT2",
+"names": [
+"SE - SVT 2"
+],
+"ids": [
+"SVT2.se"
+],
+"own": true
+},
+{
+"id": "[TV4HD].TV4.HD.se",
+"name": "TV4 SE",
+"names": [
+"SE - TV 4 HD"
+],
+"ids": [
+"TV4.se"
+],
+"own": true
+},
+{
+"id": "[KANL5HD].KANAL.5.HD.se",
+"name": "Kanal 5 SE",
+"names": [
+"SE - KANAL 5"
+],
+"ids": [
+"Kanal5.se"
+],
+"own": true
+},
+{
+"id": "[KANAL9H].Kanal.9.HD.se",
+"name": "Kanal 9",
+"names": [
+"SE - KANAL 9"
+],
+"ids": [
+"Kanal9.se"
+],
+"own": true
+},
+{
+"id": "vsportpremium.se",
+"name": "V Sport Premium SE",
+"names": [
+"SE - V SPORT PREMIUM"
+],
+"ids": [
+"ViasatSportPremium.se"
+]
+},
+{
+"id": "vsportfotboll.se",
+"name": "V Sport Fotboll SE",
+"names": [
+"SE - V SPORT FOTBOLL"
+],
+"ids": [
+"ViasatFotboll.se"
+]
+},
+{
+"id": "vsport1.se",
+"name": "V Sport 1 SE",
+"names": [
+"SE - V SPORT 1"
+],
+"ids": [
+"ViasatSport.se"
+]
+},
+{
+"id": "vsportextra.se",
+"name": "V Sport Extra SE",
+"names": [
+"SE - V SPORT EXTRA"
+],
+"ids": [
+"ViasatSportExtra.se"
+]
+},
+{
+"id": "vsportgolf.se",
+"name": "V Sport Golf SE",
+"names": [
+"SE - V SPORT GOLF"
+],
+"ids": [
+"ViasatGolf.se"
+]
+},
+{
+"id": "[VSPOVIS].V.Sport.Vinter.se",
+"name": "V Sport Vinter SE",
+"names": [
+"SE - V SPORT VINTER"
+],
+"ids": [
+"ViasatHockey.se"
+],
+"own": true
+},
+{
+"id": "vsportmotor.se",
+"name": "V Sport Motor SE",
+"names": [
+"SE - V SPORT MOTOR"
+],
+"ids": [
+"ViasatMotor.se"
+]
+},
+{
+"id": "tv4fotboll.se",
+"name": "TV4 Fotboll",
+"names": [
+"SE - TV4 FOTBOLL HD",
+"SE - TV4 FOTBOLL"
+],
+"ids": [
+"CMoreFotboll.se"
+]
+},
+{
+"id": "[TV4MOSV].TV4.Motor.se",
+"name": "TV4 Motor",
+"names": [
+"SE - TV4 MOTOR HD",
+"SE - TV4 MOTOR"
+],
+"ids": [
+"CMoreGolf.se"
+],
+"own": true
+},
+{
+"id": "[TV4HOSV].TV4.Hockey.se",
+"name": "TV4 Hockey",
+"names": [
+"SE - TV4 HOCKEY HD",
+"SE - TV4 HOCKEY"
+],
+"ids": [
+"CMoreHockey.se"
+],
+"own": true
+},
+{
+"id": "[TV4SPL1].TV4.Sport.Live.1.se",
+"name": "TV4 Sport Live 1",
+"names": [
+"SE - TV4 SPORT LIVE 1"
+],
+"ids": [
+"CMoreLive.se"
+],
+"own": true
+},
+{
+"id": "[TV4SPL2].TV4.Sport.Live.2.se",
+"name": "TV4 Sport Live 2",
+"names": [
+"SE - TV4 SPORT LIVE 2"
+],
+"ids": [
+"CMoreLive2.se"
+],
+"own": true
+},
+{
+"id": "[TV4SPL3].TV4.Sport.Live.3.se",
+"name": "TV4 Sport Live 3",
+"names": [
+"SE - TV4 SPORT LIVE 3"
+],
+"ids": [
+"CMoreLive3.se"
+],
+"own": true
+},
+{
+"id": "[TV4SPL4].TV4.Sport.Live.4.se",
+"name": "TV4 Sport Live 4",
+"names": [
+"SE - TV4 SPORT LIVE 4"
+],
+"ids": [
+"CMoreLive4.se"
+],
+"own": true
+},
+{
+"id": "[TV4TESV].TV4.Tennis.se",
+"name": "TV4 Tennis",
+"names": [
+"SE - TV4 TENNIS"
+],
+"ids": [
+"CMoreLive5.se"
+],
+"own": true
+},
+{
+"id": "eurosport1.se",
+"name": "Eurosport 1 SE",
+"names": [
+"SE - EUROSPORT 1"
+],
+"ids": [
+"Eurosport1.se"
+]
+},
+{
+"id": "eurosport2.se",
+"name": "Eurosport 2 SE",
+"names": [
+"SE - EUROSPORT 2"
+],
+"ids": [
+"Eurosport2.se"
+]
+},
+{
+"id": "tv4sportkanalen.se",
+"name": "TV4 Sportkanalen",
+"names": [
+"SE - TV4 SPORTKANALEN"
+],
+"ids": [
+"Sportkanalen.se"
+]
+},
+{
+"id": "dr1.dk",
+"name": "DR1",
+"names": [
+"DK - DR1 HD"
+],
+"ids": [
+"DR1.dk"
+],
+"own": true
+},
+{
+"id": "dr2.dk",
+"name": "DR2",
+"names": [
+"DK - DR2 HD"
+],
+"ids": [
+"DR2.dk"
+],
+"own": true
+},
+{
+"id": "tv2.dk",
+"name": "TV 2 DK",
+"names": [
+"DK - TV 2 HD"
+],
+"ids": [
+"TV2.dk"
+],
+"own": true
+},
+{
+"id": "tv3max.dk",
+"name": "TV3 Max DK",
+"names": [
+"DK - TV3 MAX HD"
+],
+"ids": [
+"TV3Max.dk"
+],
+"own": true
+},
+{
+"id": "kanal5.dk",
+"name": "Kanal 5 DK",
+"names": [
+"DK - KANAL 5 HD"
+],
+"ids": [
+"Kanal5.dk"
+],
+"own": true
+},
+{
+"id": "6eren.dk",
+"name": "6'eren",
+"names": [
+"DK - 6`EREN HD"
+],
+"ids": [
+"6eren.dk"
+],
+"own": true
+},
+{
+"id": "vsportultra.dk",
+"name": "V Sport Ultra DK",
+"names": [
+"DK - VIASAT SPORT ULTRA HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "vsportgolf.dk",
+"name": "V Sport Golf DK",
+"names": [
+"DK - VIASAT GOLF HD"
+],
+"ids": [
+"ViasatGolf.dk"
+],
+"own": true
+},
+{
+"id": "TV.2.Sport.dk",
+"name": "TV 2 Sport",
+"names": [
+"DK - TV 2 SPORT HD"
+],
+"ids": [
+"TV2Sport.dk"
+]
+},
+{
+"id": "TV.2.Sport.X.dk",
+"name": "TV 2 Sport X",
+"names": [
+"DK - TV 2 SPORT X HD"
+],
+"ids": [
+"TV2SportX.dk"
+]
+},
+{
+"id": "TV3.SPORT.dk",
+"name": "TV3 Sport",
+"names": [
+"DK - TV 3 SPORT HD"
+],
+"ids": [
+"TV3Sport.dk"
+]
+},
+{
+"id": "eurosport1.dk",
+"name": "Eurosport 1 DK",
+"names": [
+"DK - EUROSPORT 1 HD"
+],
+"ids": [
+"Eurosport1.dk"
+],
+"own": true
+},
+{
+"id": "eurosport2.dk",
+"name": "Eurosport 2 DK",
+"names": [
+"DK - EUROSPORT 2 HD"
+],
+"ids": [
+"Eurosport2.dk"
+],
+"own": true
+},
+{
+"id": "nrk1.no",
+"name": "NRK1",
+"names": [
+"NOR - NRK1 HD"
+],
+"ids": [
+"NRK1.no"
+],
+"own": true
+},
+{
+"id": "nrk2.no",
+"name": "NRK2",
+"names": [
+"NOR - NRK2 HD"
+],
+"ids": [
+"NRK2.no"
+],
+"own": true
+},
+{
+"id": "tvnorge.no",
+"name": "TVNorge",
+"names": [
+"NOR - TVNORGE HD"
+],
+"ids": [
+"TVNorge.no"
+],
+"own": true
+},
+{
+"id": "vgtv.no",
+"name": "VGTV",
+"names": [
+"NOR - VGTV HD"
+],
+"ids": [
+"VGTV.no"
+],
+"own": true
+},
+{
+"id": "vsportultra.no",
+"name": "V Sport ultra NO",
+"names": [
+"NOR - VIASAT SPORT ULTRA HD",
+"NOR - V SPORT ULTRA HEVC",
+"NOR - V SPORT ULTRA FHD"
+],
+"ids": [
+"VSportUltraHD.no"
+],
+"own": true
+},
+{
+"id": "vsportpremierleague.no",
+"name": "V Sport Premier League NO",
+"names": [
+"NOR - V SPORT PREMIER LEAGUE UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "vsportpremierleague1.no",
+"name": "V Sport Premier League 1 NO",
+"names": [
+"NOR - V SPORT PREMIER LEAGUE 1 UHD"
+],
+"ids": [
+"VSportPremierLeague1.no"
+],
+"own": true
+},
+{
+"id": "vsportpremierleague2.no",
+"name": "V Sport Premier League 2 NO",
+"names": [
+"NOR - V SPORT PREMIER LEAGUE 2 UHD"
+],
+"ids": [
+"VSportPremierLeague2.no"
+],
+"own": true
+},
+{
+"id": "vsportpremierleague3.no",
+"name": "V Sport Premier League 3 NO",
+"names": [
+"NOR - V SPORT PREMIER LEAGUE 3 UHD"
+],
+"ids": [
+"VSportPremierLeague3.no"
+],
+"own": true
+},
+{
+"id": "vsportpremierleague4.no",
+"name": "V Sport Premier League 4 NO",
+"names": [
+"NOR - V SPORT PREMIER LEAGUE 4 UHD"
+],
+"ids": [
+"VSportPremierLeague4.no"
+],
+"own": true
+},
+{
+"id": "vsportgolf.no",
+"name": "V Sport golf NO",
+"names": [
+"NOR - VIASAT GOLF FHD MULTI"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "tv2sport1.no",
+"name": "TV 2 Sport 1 NO",
+"names": [
+"NOR - TV 2 SPORT 1 HD"
+],
+"ids": [
+"TV2Sport1.no"
+],
+"own": true
+},
+{
+"id": "tv2sport2.no",
+"name": "TV 2 Sport 2 NO",
+"names": [
+"NOR - TV 2 SPORT 2 HD"
+],
+"ids": [
+"TV2Sport2.no"
+],
+"own": true
+},
+{
+"id": "tv2sportpremium.no",
+"name": "TV 2 Sport Premium NO",
+"names": [
+"NOR - TV2 SPORT PREMIUM 1 HD"
+],
+"ids": [
+"TV2SportPremium1.no"
+],
+"own": true
+},
+{
+"id": "eurosport1.no",
+"name": "Eurosport 1 NO",
+"names": [
+"NOR - EUROSPORT 1 HD"
+],
+"ids": [
+"NO| EUROSPORT 1"
+],
+"own": true
+},
+{
+"id": "eurosportnorge.no",
+"name": "Eurosport Norge",
+"names": [
+"NOR - EUROSPORT NORGE HD"
+],
+"ids": [
+"EurosportNorge.no"
+],
+"own": true
+},
+{
+"id": "vsport.no",
+"name": "V Sport+ NO",
+"names": [
+"NOR - VIASPORT PLUS HD"
+],
+"ids": [
+"ViasportPlus.no"
+],
+"own": true
+},
+{
+"id": "vsport1.no",
+"name": "V Sport 1 NO",
+"names": [
+"NOR - VIASPORT 1 HD"
+],
+"ids": [
+"Viasport1.no"
+],
+"own": true
+},
+{
+"id": "vsport2.no",
+"name": "V Sport 2 NO",
+"names": [
+"NOR - VIASPORT 2 HD"
+],
+"ids": [
+"Viasport2.no"
+],
+"own": true
+},
+{
+"id": "vsport3.no",
+"name": "V Sport 3 NO",
+"names": [
+"NOR - VIASPORT 3 HD"
+],
+"ids": [
+"Viasport3.no"
+],
+"own": true
+},
+{
+"id": "yletv1.fi",
+"name": "Yle TV1",
+"names": [
+"FIN - YLE TV1",
+"FIN - YLE TV1 FHD"
+],
+"ids": [
+"YleTV1.fi"
+],
+"own": true
+},
+{
+"id": "yletv2.fi",
+"name": "Yle TV2",
+"names": [
+"FIN - YLE TV2",
+"FIN - YLE TV2 HD",
+"FIN - YLE TV2 FHD"
+],
+"ids": [
+"YleTV2.fi"
+],
+"own": true
+},
+{
+"id": "nelonen.fi",
+"name": "Nelonen",
+"names": [
+"FIN - NELONEN"
+],
+"ids": [
+"Nelonen.fi"
+],
+"own": true
+},
+{
+"id": "mtv3.fi",
+"name": "MTV3 FI",
+"names": [
+"FIN - MTV 3 HD",
+"FIN - MTV 3 FHD"
+],
+"ids": [
+"MTV3.fi"
+],
+"own": true
+},
+{
+"id": "mtvurheilu1.fi",
+"name": "MTV Urheilu 1",
+"names": [
+"FIN - C MORE SPORT 1 HD",
+"FIN - C MORE SPORT 1 FHD"
+],
+"ids": [
+"CMoreSport1.fi"
+],
+"own": true
+},
+{
+"id": "mtvurheilu2.fi",
+"name": "MTV Urheilu 2",
+"names": [
+"FIN - C MORE SPORT 2 FHD"
+],
+"ids": [
+"CMoreSport2.fi"
+],
+"own": true
+},
+{
+"id": "eurosport2.fi",
+"name": "Eurosport 2 FI",
+"names": [
+"FIN - EUROSPORT 2"
+],
+"ids": [
+"Eurosport2.fi"
+],
+"own": true
+},
+{
+"id": "vsport1suomi.fi",
+"name": "V Sport 1 Suomi",
+"names": [
+"FIN - VIASAT SPORT 1 SUOMI HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "vsport2suomi.fi",
+"name": "V Sport 2 Suomi",
+"names": [
+"FIN - VIASAT SPORT 2 SUOMI HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "vsport1.fi",
+"name": "V Sport 1 FI",
+"names": [
+"FIN - V SPORT 1 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "vsportpremium.fi",
+"name": "V Sport premium FI",
+"names": [
+"FIN - V SPORT PREMIUM"
+],
+"ids": [
+"ViasatSportPremium.fi"
+],
+"own": true
+},
+{
+"id": "TVMSport+.mt",
+"name": "TVMSport+",
+"names": [
+"MT - TVM SPORT+"
+],
+"ids": [
+"TVM.mt"
+],
+"own": true
+},
+{
+"id": "I656.50523.schedulesdirect.org",
+"name": "ITV1",
+"names": [
+"UK - ITV 1 ᴴᴰ",
+"UK - ITV 1 UHD",
+"UK - ITV 1 FHD",
+"UK - ITV 1"
+],
+"ids": [
+"ITV1.uk"
+]
+},
+{
+"id": "I674.69375.schedulesdirect.org",
+"name": "ITV4",
+"names": [
+"UK - ITV 4 ᴴᴰ",
+"UK - ITV 4 UHD",
+"UK - ITV 4 FHD",
+"UK - ITV 4"
+],
+"ids": [
+"ITV4.uk"
+]
+},
+{
+"id": "bbc1.uk",
+"name": "BBC One",
+"names": [
+"UK - BBC 1 UHD",
+"UK - BBC 1 FHD",
+"UK - BBC 1"
+],
+"ids": [
+"uk.BBC One HD (England)",
+"BBC1.uk"
+]
+},
+{
+"id": "bbc2.uk",
+"name": "BBC Two",
+"names": [
+"UK - BBC 2 UHD",
+"UK - BBC 2 FHD",
+"UK - BBC 2",
+"UK - BBC TWO UHD"
+],
+"ids": [
+"BBC2.uk",
+"UK| BBC TWO ENGLAND"
+]
+},
+{
+"id": "bbcscotland.uk",
+"name": "BBC Scotland",
+"names": [
+"UK - BBC SCOTLAND FHD",
+"UK - BBC SCOTLAND UHD"
+],
+"ids": [
+"BBCScotland.uk"
+],
+"own": true
+},
+{
+"id": "rté2.ie",
+"name": "RTÉ2",
+"names": [
+"UK - RTE 2 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Channel4.uk",
+"name": "Channel 4",
+"names": [
+"UK - CHANNEL 4 FHD"
+],
+"ids": [
+"Channel4.uk"
+]
+},
+{
+"id": "Channel5.uk",
+"name": "Channel 5",
+"names": [
+"UK - CHANNEL 5 FHD"
+],
+"ids": [
+"Channel5.uk"
+]
+},
+{
+"id": "I1014.122089.schedulesdirect.org",
+"name": "BBC Three",
+"names": [
+"UK - BBC 3"
+],
+"ids": [
+"UK| BBC 3"
+]
+},
+{
+"id": "s4c.uk",
+"name": "S4C",
+"names": [
+"UK - S4C HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "bbcalba.uk",
+"name": "BBC Alba",
+"names": [
+"UK - BBC ALBA"
+],
+"ids": [
+"BBCAlba.uk"
+],
+"own": true
+},
+{
+"id": "skysportspremiereleague.uk",
+"name": "Sky Sports Premier League",
+"names": [
+"UK - SKY SPORTS PL UHD",
+"UK - SKY SPORTS PL FHD",
+"UK - SKY SPORTS PREMIER LEAGUE"
+],
+"ids": [
+"SkySportsPremiereLeague.uk"
+]
+},
+{
+"id": "skysportsfootball.uk",
+"name": "Sky Sports Football",
+"names": [
+"UK - SKY SPORTS FOOTBALL UHD",
+"UK - SKY SPORTS FOOTBALL FHD",
+"UK - SKY SPORTS FOOTBALL"
+],
+"ids": [
+"Sky.Sports.Football.HD.uk"
+]
+},
+{
+"id": "skysportsnews.uk",
+"name": "Sky Sports News",
+"names": [
+"UK - SKY SPORTS NEWS UHD",
+"UK - SKY SPORTS NEWS FHD",
+"UK - SKY SPORTS NEWS"
+],
+"ids": [
+"SkySportsNews.uk"
+]
+},
+{
+"id": "skysportsnfl.uk",
+"name": "Sky Sports NFL",
+"names": [
+"UK - SKY SPORTS NFL UHD",
+"UK - SKY SPORTS NFL FHD",
+"UK - SKY SPORTS NFL"
+],
+"ids": [
+"Sky.Sports.NFL.uk"
+],
+"own": true
+},
+{
+"id": "SkySportsArena.uk",
+"name": "Sky Sports+",
+"names": [
+"UK - SKY SPORTS ARENA UHD",
+"UK - SKY SPORTS ARENA FHD",
+"UK - SKY SPORTS ARENA"
+],
+"ids": [
+"SkySportsArena.uk"
+]
+},
+{
+"id": "skysportscricket.uk",
+"name": "Sky Sports Cricket",
+"names": [
+"UK - SKY SPORTS CRICKET UHD",
+"UK - SKY SPORTS CRICKET FHD",
+"UK - SKY SPORTS CRICKET",
+"PSL - SKY SPORTS CRICKET HD",
+"CR - SKY SPORTS CRICKET 1",
+"CR - SKY SPORTS CRICKET UHD"
+],
+"ids": [
+"SkySportsCricket.uk"
+]
+},
+{
+"id": "skysportsmix.uk",
+"name": "Sky Sports Mix",
+"names": [
+"UK - SKY SPORTS MIX HD",
+"UK - SKY SPORTS MIX FHD",
+"UK - SKY SPORTS MIX"
+],
+"ids": [
+"SkySportsMix.uk"
+]
+},
+{
+"id": "skysportsracing.uk",
+"name": "Sky Sports Racing",
+"names": [
+"UK - SKY SPORTS RACING UHD",
+"UK - SKY SPORTS RACING FHD",
+"UK - SKY SPORTS RACING"
+],
+"ids": [
+"SkySportsRacing.uk"
+]
+},
+{
+"id": "skysportsgolf.uk",
+"name": "Sky Sports Golf",
+"names": [
+"UK - SKY SPORTS GOLF UHD",
+"UK - SKY SPORTS GOLF FHD",
+"UK - SKY SPORTS GOLF"
+],
+"ids": [
+"SkySportsGolf.uk"
+]
+},
+{
+"id": "tntsports1.uk",
+"name": "TNT Sports 1",
+"names": [
+"UK - TNT SPORTS 1 UHD",
+"UK - TNT SPORTS 1 FHD"
+],
+"ids": [
+"TNTSport1.uk"
+]
+},
+{
+"id": "tntsports2.uk",
+"name": "TNT Sports 2",
+"names": [
+"UK - TNT SPORTS 2 UHD",
+"UK - TNT SPORTS 2 FHD"
+],
+"ids": [
+"TNTSport2.uk"
+]
+},
+{
+"id": "tntsports3.uk",
+"name": "TNT Sports 3",
+"names": [
+"UK - TNT SPORTS 3 UHD",
+"UK - TNT SPORTS 3 FHD"
+],
+"ids": [
+"TNTSport3.uk"
+]
+},
+{
+"id": "tntsports4.uk",
+"name": "TNT Sports 4",
+"names": [
+"UK - TNT SPORTS 4 UHD",
+"UK - TNT SPORTS ESPN UHD",
+"UK - TNT SPORTS ESPN FHD"
+],
+"ids": [
+"TNTSport4.uk",
+"BTSport4ESPN.uk"
+]
+},
+{
+"id": "tntsportsboxoffice.uk",
+"name": "TNT Sports Box Office",
+"names": [
+"UK - BT BOX OFFICE HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "laligatv.uk",
+"name": "LaLiga TV",
+"names": [
+"UK - PREMIER SPORT LALIGA TV UHD",
+"UK - PREMIER SPORT LALIGA TV FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "premiersports1.uk",
+"name": "Premier Sports 1",
+"names": [
+"UK - PREMIER SPORTS 1 UHD",
+"UK - VIAPLAY SPORT 1 FHD"
+],
+"ids": [
+"ViaplaySports1.uk"
+]
+},
+{
+"id": "premiersports2.uk",
+"name": "Premier Sports 2",
+"names": [
+"UK - PREMIER SPORT 2 UHD",
+"UK - PREMIER SPORTS 2 FHD"
+],
+"ids": [
+"ViaplaySports2.uk"
+]
+},
+{
+"id": "skysportsaction.uk",
+"name": "Sky Sports Action",
+"names": [
+"UK - SKY SPORTS ACTION FHD"
+],
+"ids": []
+},
+{
+"id": "skysportstennis.uk",
+"name": "Sky Sports Tennis",
+"names": [
+"UK - SKY SPORTS TENNIS HD"
+],
+"ids": [
+"SkySportsTennis.uk"
+]
+},
+{
+"id": "I910.24226.schedulesdirect.org",
+"name": "Racing TV",
+"names": [
+"UK - RACING UK FHD"
+],
+"ids": [
+"RacingUK.uk"
+]
+},
+{
+"id": "199.dstv_com",
+"name": "SuperSport Events",
+"names": [
+"UK - SUPERSPORT EVENTS UHD"
+],
+"ids": []
+},
+{
+"id": "208.dstv_com",
+"name": "SuperSport Africa",
+"names": [
+"UK - SUPERSPORT 4K"
+],
+"ids": [
+"AstroSuperSport.my"
+]
+},
+{
+"id": "241.dstv_com",
+"name": "SuperSport Maximo",
+"names": [
+"UK - SUPERSPORT MAXIMO UHD",
+"UK - SUPERSPORT MAXIMO HD"
+],
+"ids": []
+},
+{
+"id": "209.dstv_com",
+"name": "SuperSport Action",
+"names": [
+"UK - SUPERSPORT ACTION UHD",
+"UK - SUPERSPORT ACTION HD",
+"VIP - SUPER SPORT ACTION HD"
+],
+"ids": []
+},
+{
+"id": "203.dstv_com",
+"name": "SuperSport Premier League",
+"names": [
+"UK - SUPERSPORT PL UHD",
+"UK - SUPERSPORT PL HD",
+"VIP - SUPERSPORT PREMIER LEAGUE FHD"
+],
+"ids": []
+},
+{
+"id": "204.dstv_com",
+"name": "SuperSport La Liga",
+"names": [
+"UK - SUPERSPORT LIGA UHD",
+"UK - SUPERSPORT LIGA HD",
+"VIP - SUPERSPORT LALIGA FHD"
+],
+"ids": []
+},
+{
+"id": "214.dstv_com",
+"name": "SuperSport Tennis",
+"names": [
+"UK - SUPERSPORT TENNIS UHD",
+"UK - SUPERSPORT TENNIS HD"
+],
+"ids": []
+},
+{
+"id": "212.dstv_com",
+"name": "SuperSport Cricket",
+"names": [
+"UK - SUPERSPORT CRICKET UHD",
+"UK - SUPERSPORT CRICKET HD",
+"VIP - SUPERSPORT CRICKET FHD"
+],
+"ids": []
+},
+{
+"id": "200.dstv_com",
+"name": "SuperSport Blitz",
+"names": [
+"UK - SUPERSPORT BLITZ UHD",
+"UK - SUPERSPORT BLITZ HD",
+"VIP - SUPER SPORT BLITZ HD"
+],
+"ids": []
+},
+{
+"id": "202.dstv_com",
+"name": "SuperSport PSL",
+"names": [
+"UK - SUPERSPORT PSL UHD",
+"UK - SUPERSPORT PSL HD",
+"VIP - SUPERSPORT PSL HD"
+],
+"ids": []
+},
+{
+"id": "213.dstv_com",
+"name": "SuperSport Golf",
+"names": [
+"UK - SUPERSPORT GOLF UHD",
+"UK - SUPERSPORT GOLF HD"
+],
+"ids": []
+},
+{
+"id": "201.dstv_com",
+"name": "SuperSport Grandstand",
+"names": [
+"UK - SUPERSPORT GRANDSTAND UHD",
+"UK - SUPERSPORT GRANDSTAND HD",
+"VIP - SUPERSPORT GRANDSTAND FHD"
+],
+"ids": []
+},
+{
+"id": "215.dstv_com",
+"name": "SuperSport MotorSport",
+"names": [
+"UK - SUPERSPORT MOTORSPORT UHD",
+"UK - SUPERSPORT MOTORSPORT HD",
+"VIP - SUPERSPORT MOTORSPORT FHD"
+],
+"ids": []
+},
+{
+"id": "205.dstv_com",
+"name": "SuperSport Football",
+"names": [
+"UK - SUPERSPORT FOOTBALL UHD",
+"UK - SUPERSPORT FOOTBALL HD",
+"VIP - SUPERSPORT FOOTBALL FHD"
+],
+"ids": []
+},
+{
+"id": "211.dstv_com",
+"name": "SuperSport Rugby",
+"names": [
+"UK - SUPERSPORT RUGBY UHD",
+"UK - SUPERSPORT RUGBY HD",
+"VIP - SUPERSPORT RUGBY FHD"
+],
+"ids": [
+"SuperSportRugby.za"
+]
+},
+{
+"id": "rté1.ie",
+"name": "RTÉ One",
+"names": [
+"IE - RTE ONE FHD"
+],
+"ids": [
+"RTEOne.ie"
+],
+"own": true
+},
+{
+"id": "virginmediaone.ie",
+"name": "Virgin Media One",
+"names": [
+"IE - VIRGIN MEDIA ONE"
+],
+"ids": [
+"VirginMediaOne.ie"
+],
+"own": true
+},
+{
+"id": "virginmediatwo.ie",
+"name": "Virgin Media Two",
+"names": [
+"IE - VIRGIN MEDIA TWO"
+],
+"ids": [
+"VirginMediaTwo.ie"
+],
+"own": true
+},
+{
+"id": "virginmediathree.ie",
+"name": "Virgin Media Three",
+"names": [
+"IE - VIRGIN MEDIA THREE"
+],
+"ids": [
+"VirginMediaThree.ie"
+],
+"own": true
+},
+{
+"id": "tg4.ie",
+"name": "TG4",
+"names": [
+"IE - TG4",
+"IE - TG 4 UHD"
+],
+"ids": [
+"TG4.ie"
+],
+"own": true
+},
+{
+"id": "ABC.National.Feed.us2",
+"name": "ABC US",
+"names": [
+"USA - ABC EAST HD",
+"CA - ABC EAST HD",
+"CAR-AMP| ABC"
+],
+"ids": [
+"ca.ABC (WCVB) Boston, MA HD"
+],
+"own": true
+},
+{
+"id": "WFXT-DT.ca2",
+"name": "FOX US",
+"names": [
+"USA - FOX EAST HD",
+"CA - FOX EAST HD"
+],
+"ids": [
+"ca.FOX (WFXT) Boston, MA"
+],
+"own": true
+},
+{
+"id": "NBC.East.Stream.us2",
+"name": "NBC",
+"names": [
+"USA - NBC EAST HD",
+"CA - NBC EAST",
+"CAR-AMP| NBC"
+],
+"ids": [
+"ca.NBC (WBTS-LD) Boston, MA HD"
+],
+"own": true
+},
+{
+"id": "I247.11867.schedulesdirect.org",
+"name": "TBS East",
+"names": [
+"USA - TBS HD"
+],
+"ids": [
+"TBS.us"
+]
+},
+{
+"id": "truTV.HD.us2",
+"name": "truTV",
+"names": [
+"USA - TRUTV HD"
+],
+"ids": [
+"truTV.us"
+],
+"own": true
+},
+{
+"id": "USANetwork.us",
+"name": "USA Network",
+"names": [
+"USA - USA NETWORK HD",
+"CAR - USA NETWORK"
+],
+"ids": [
+"USANetwork.us"
+]
+},
+{
+"id": "TNT.us",
+"name": "TNT",
+"names": [
+"USA - TNT HD",
+"SP - TNT (EAST) HD",
+"SP - TNT (WEST) HD",
+"CAR-AMP| TNT"
+],
+"ids": [
+"TNT.us",
+"US| TNT HD",
+"US| TNT WEST HD"
+]
+},
+{
+"id": "HBO.us",
+"name": "HBO",
+"names": [
+"USA - HBO (EAST) HD",
+"USA - HBO (WEST) HD",
+"CA - HBO 1 HD"
+],
+"ids": [
+"HBO.us",
+"US-HBO - Pacific Feed",
+"HBO.ca"
+]
+},
+{
+"id": "HBO2.us",
+"name": "HBO 2",
+"names": [
+"USA - HBO 2 (EAST) HD",
+"USA - HBO 2 (WEST) HD",
+"CA - HBO 2 HD",
+"CA - VIP HBO 2 HD"
+],
+"ids": [
+"US-HBO 2 - Eastern Feed",
+"hbo-2-pacific",
+"HBO2.ca",
+"ca.HBO Canada 2 HD"
+]
+},
+{
+"id": "TSN1.ca",
+"name": "TSN 1",
+"names": [
+"SP - TSN 1 HD",
+"CA - TSN 1 HD",
+"CA - VIP TSN 1 HD",
+"CA-BK- TSN1 HD",
+"CA - TSN1 UHD"
+],
+"ids": [
+"ca.TSN1",
+"TSN1.ca",
+"ca.tsn1"
+]
+},
+{
+"id": "TSN2.ca",
+"name": "TSN 2",
+"names": [
+"SP - TSN 2 HD",
+"CA - TSN 2 HD",
+"CA - VIP TSN 2 HD",
+"CA-BK- TSN2 HD",
+"CA - TSN2 UHD"
+],
+"ids": [
+"ca.TSN2",
+"TSN2.ca"
+]
+},
+{
+"id": "TSN3.ca",
+"name": "TSN 3",
+"names": [
+"SP - TSN 3 HD",
+"CA - TSN 3 HD",
+"CA - VIP TSN 3 HD",
+"CA-BK- TSN3 HD",
+"CA - TSN3 UHD"
+],
+"ids": [
+"ca.TSN3",
+"TSN3.ca"
+]
+},
+{
+"id": "TSN4.ca",
+"name": "TSN 4",
+"names": [
+"SP - TSN 4 HD",
+"CA - TSN 4 HD",
+"CA - VIP TSN 4 HD",
+"CA-BK- TSN4 HD",
+"CA - TSN4 UHD"
+],
+"ids": [
+"ca.TSN4",
+"TSN4.ca"
+]
+},
+{
+"id": "TSN5.ca",
+"name": "TSN 5",
+"names": [
+"SP - TSN 5 HD",
+"CA - TSN 5 HD",
+"CA - VIP TSN 5 HD",
+"CA-BK- TSN5 HD",
+"CA - TSN5 UHD"
+],
+"ids": [
+"ca.TSN5",
+"TSN5.ca"
+]
+},
+{
+"id": "SportsnetWorld.ca",
+"name": "Sportsnet World",
+"names": [
+"SP - SPORTSNET WORLD HD",
+"CA - SPORTSNET WORLD UHD"
+],
+"ids": [
+"ca.Sportsnet World",
+"SportsnetWorld.ca"
+]
+},
+{
+"id": "SportsnetPacific.ca",
+"name": "Sportsnet Pacific",
+"names": [
+"SP - SPORTSNET PACIFIC HD",
+"CA - SPORTSNET PACIFIC HD",
+"CA - VIP SPORTSNET PACIFIC HD",
+"CA-BK- SPORTSNET PACIFIC HD",
+"CA - SPORTSNET PACIFIC UHD"
+],
+"ids": [
+"ca.Sportsnet (Pacific) - Satellite/Digital HD",
+"SportsnetPacific.ca"
+]
+},
+{
+"id": "SportsnetOntario.ca",
+"name": "Sportsnet Ontario",
+"names": [
+"SP - SPORTSNET ONTARIO HD",
+"CA - SPORTSNET ONTARIO HD",
+"CA - VIP SPORTSNET ONTARIO HD",
+"CA-BK- SPORTSNET ONTARIO HD",
+"CA - SPORTSNET ONTARIO UHD"
+],
+"ids": [
+"ca.Sportsnet (Ontario) - Satellite/Digital HD",
+"SportsnetOntario.ca"
+]
+},
+{
+"id": "SportsnetOne.ca",
+"name": "Sportsnet One",
+"names": [
+"SP - SPORTSNET ONE HD",
+"CA - SPORTSNET ONE HD",
+"CA - VIP SPORTSNET ONE HD",
+"CA-BK- SPORTSNET ONE HD",
+"CA - SPORTSNET ONE UHD"
+],
+"ids": [
+"ca.Sportsnet One HD",
+"SportsnetOne.ca"
+]
+},
+{
+"id": "SportsnetWest.ca",
+"name": "Sportsnet West",
+"names": [
+"SP - SPORTSNET WEST HD",
+"CA - SPORTSNET WEST HD",
+"CA - VIP SPORTSNET WEST HD",
+"CA-BK- SPORTSNET WEST HD",
+"CA - SPORTSNET WEST UHD"
+],
+"ids": [
+"ca.Sportsnet (West) - Satellite/Digital",
+"SportsnetWest.ca"
+]
+},
+{
+"id": "SportsnetEast.ca",
+"name": "Sportsnet East",
+"names": [
+"SP - SPORTSNET EAST HD",
+"CA - SPORTSNET EAST HD",
+"CA - VIP SPORTSNET EAST HD",
+"CA-BK- SPORTSNET EAST HD",
+"CA - SPORTSNET EAST UHD"
+],
+"ids": [
+"ca.Sportsnet (East) HD",
+"SportsnetEast.ca"
+]
+},
+{
+"id": "MASN.-.Mid.Atlantic.Sports.Network.us2",
+"name": "MASN",
+"names": [
+"SP - MASN"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ESPNNews.us",
+"name": "ESPN News",
+"names": [
+"SP - ESPN NEWS HD"
+],
+"ids": [
+"US-ESPN News"
+]
+},
+{
+"id": "I209.12444.schedulesdirect.org",
+"name": "ESPN 2 US",
+"names": [
+"SP - ESPN 2 HD"
+],
+"ids": [
+"ESPN2.us"
+]
+},
+{
+"id": "I208.45654.schedulesdirect.org",
+"name": "ESPNU",
+"names": [
+"SP - ESPN U HD"
+],
+"ids": [
+"ESPNU.us"
+]
+},
+{
+"id": "I612.111871.schedulesdirect.org",
+"name": "Accn Espn",
+"names": [
+"SP - ACC NETWORK HD"
+],
+"ids": [
+"ACCNetwork.us"
+]
+},
+{
+"id": "I619.194412.schedulesdirect.org",
+"name": "NBC Sport Network",
+"names": [
+"SP - NBC SPORTS HD",
+"USA - NBCS NETWORK UHD",
+"USA - NBCS NETWORK HD"
+],
+"ids": [
+"NBCSportsNetwork.us"
+]
+},
+{
+"id": "I630.71465.gracenote.com",
+"name": "NBC Sports Boston",
+"names": [
+"SP - NBC SPORTS BOSTON HD",
+"SP - CSN BOSTON HD"
+],
+"ids": [
+"US-NBC Sports Boston"
+]
+},
+{
+"id": "CBSSportsNetwork.us",
+"name": "CBS Sports Network",
+"names": [
+"SP - CBS SPORTS HD"
+],
+"ids": [
+"US-CBS Sports Network USA"
+]
+},
+{
+"id": "I428.49882.gracenote.com",
+"name": "Sportsnet Pittsburgh",
+"names": [
+"SP - AT&T SPORTSNET PITTSBURGH HD"
+],
+"ids": []
+},
+{
+"id": "I674.178238.gracenote.com",
+"name": "Space City Home Network",
+"names": [
+"SP - AT&T SPORTSNET SOUTHWEST HD"
+],
+"ids": [
+"ATTSW AT&T SportsNet Southwest"
+]
+},
+{
+"id": "I392.76942.gracenote.com",
+"name": "Bein Sports US",
+"names": [
+"SP - BEIN SPORTS HD"
+],
+"ids": [
+"beINSports.us"
+]
+},
+{
+"id": "beIN.Sports.En.Español.HD.us2",
+"name": "beIN Sports en Español US",
+"names": [
+"SP - BEIN SPORTS XTRA N (ES) HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "BigTenNetwork.us",
+"name": "Big Ten Network",
+"names": [
+"SP - BIG TEN NETWORK HD"
+],
+"ids": [
+"US-Big Ten Network"
+]
+},
+{
+"id": "I438.73565.gracenote.com",
+"name": "NBC Sports California",
+"names": [
+"SP - CSN CALIFORNIA HD"
+],
+"ids": [
+"US-NBC Sports California"
+]
+},
+{
+"id": "I25.183131.gracenote.com",
+"name": "Chicago Sports Network",
+"names": [
+"SP - CSN CHICAGO HD"
+],
+"ids": [
+"US-NBC Sports Chicago"
+]
+},
+{
+"id": "NBC.Sports.Philadelphia.HD.us2",
+"name": "NBC Sports Philadelphia",
+"names": [
+"SP - CSN PHILADELPHIA HD"
+],
+"ids": [
+"US-NBC SportsPhiladelphia"
+],
+"own": true
+},
+{
+"id": "I424.32537.gracenote.com",
+"name": "Monumental Sports Network",
+"names": [
+"SP - CSN WASHINGTON HD",
+"USA - NBCS WASHINGTON HD"
+],
+"ids": [
+"US-NBC Sports Washington",
+"NBCSNWashington.us"
+]
+},
+{
+"id": "The.Fight.Network.HD.ca2",
+"name": "Fight Network",
+"names": [
+"SP - FIGHT NETWORK (CA)",
+"SP - FIGHT NETWORK HD",
+"CA - FIGHT NETWORK HD"
+],
+"ids": [
+"ca.Fight Network Canada HD",
+"us.The Fight Network (United States) SDTV",
+"FightNetwork.ca"
+],
+"own": true
+},
+{
+"id": "I621.66879.schedulesdirect.org",
+"name": "Fox Soccer Plus",
+"names": [
+"SP - FOX SOCCER PLUS HD",
+"CAR-AMP| FOX SOCCER PLUS"
+],
+"ids": [
+"US-FOX Soccer Plus"
+]
+},
+{
+"id": "foxsports1.us",
+"name": "FOX Sports 1",
+"names": [
+"SP - FOX SPORTS 1 USA HD"
+],
+"ids": [
+"US-Fox Sports 1"
+]
+},
+{
+"id": "foxsports2.us",
+"name": "FOX Sports 2",
+"names": [
+"SP - FOX SPORTS 2 USA HD",
+"CAR-AMP| FOX SPORTS 2"
+],
+"ids": [
+"US-Fox Sports 2"
+]
+},
+{
+"id": "I671.71240.gracenote.com",
+"name": "Fanduel Sports Network Midwest",
+"names": [
+"SP - FOX SPORTS MID WEST"
+],
+"ids": [
+"ENG| FOX SPORTS MID WEST"
+]
+},
+{
+"id": "I421.30189.schedulesdirect.org",
+"name": "Fox Sports Racing",
+"names": [
+"SP - FOX SPORTS RACING"
+],
+"ids": [
+"FoxSportsRacing.ca"
+]
+},
+{
+"id": "I669.71253.gracenote.com",
+"name": "Fanduel Sports Network Wisconsin",
+"names": [
+"SP - FOX SPORTS WISCONSIN HD"
+],
+"ids": [
+"ENG| FOX SPORTS WISCONSIN HD"
+]
+},
+{
+"id": "I413.65596.gracenote.com",
+"name": "Altitude Sports",
+"names": [
+"SP - ALTITUDE SPORTS HD"
+],
+"ids": []
+},
+{
+"id": "GolfChannel.us",
+"name": "Golf Channel",
+"names": [
+"SP - GOLF CHANNEL HD",
+"SP - NBC GOLF HD",
+"CAR-AMP| GOLF CHANNEL"
+],
+"ids": [
+"GolfChannel.us",
+"US| NBC GOLF"
+]
+},
+{
+"id": "I202.116034.gracenote.com",
+"name": "Marquee Sports Network",
+"names": [
+"SP - MARQUEE SPORTS NETWORK HD"
+],
+"ids": []
+},
+{
+"id": "MLBNetwork.us",
+"name": "MLB Network",
+"names": [
+"SP - MLB NETWORK HD",
+"CA - MLB NETWORK HD"
+],
+"ids": [
+"US-MLB Network"
+]
+},
+{
+"id": "MLB.Network.Strike.Zone.HD.us2",
+"name": "MLB Strike Zone",
+"names": [
+"SP - MLB STRIKE ZONE HD"
+],
+"ids": [
+"MLB Strike Zone -MLBSZ1"
+],
+"own": true
+},
+{
+"id": "I634.80169.gracenote.com",
+"name": "MSG Network",
+"names": [
+"SP - MSG HD"
+],
+"ids": [
+"MadisonSquareGarden.us"
+]
+},
+{
+"id": "I216.32281.schedulesdirect.org",
+"name": "NBA TV",
+"names": [
+"SP - NBA TV HD",
+"SP - NBA TV (CA)",
+"USA - NBA TV HD",
+"CA - NBA TV HD",
+"CA - VIP NBA TV HD"
+],
+"ids": [
+"US-NBA TV USA",
+"ca.NBA TV Canada",
+"NBATV.ca"
+]
+},
+{
+"id": "I211.65025.schedulesdirect.org",
+"name": "NFL Redzone",
+"names": [
+"SP - NFL REDZONE HD",
+"NFL - NFL REDZONE HD",
+"NFL - NFL REDZONE LQ"
+],
+"ids": [
+"US-NFL Red Zone"
+]
+},
+{
+"id": "NFLNetwork.us",
+"name": "NFL Network",
+"names": [
+"SP - NFL NETWORK HD",
+"NFL - NFL NETWORK HD",
+"CA - NFL NETWORK HD"
+],
+"ids": [
+"US-NFL Network"
+]
+},
+{
+"id": "I215.58690.schedulesdirect.org",
+"name": "NHL Network",
+"names": [
+"SP - NHL NETWORK HD"
+],
+"ids": [
+"US-NHL Network USA"
+]
+},
+{
+"id": "I663.71232.gracenote.com",
+"name": "Fanduel Sports Network Detroit",
+"names": [
+"SP - DETROIT SPORTSNET"
+],
+"ids": []
+},
+{
+"id": "I611.89535.schedulesdirect.org",
+"name": "SEC Network",
+"names": [
+"SP - SEC NETWORK HD"
+],
+"ids": [
+"US-SEC Network"
+]
+},
+{
+"id": "CBS.Sports.Golazo.Network.us2",
+"name": "CBS Sports Golazo Network",
+"names": [
+"SP - CBS SPORTS GOLAZO"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "I691.77423.gracenote.com",
+"name": "Spectrum SportsNet",
+"names": [
+"SP - SPECTRUM SPORTSNET",
+"SP - SPORTSNET LA LAKERS HD"
+],
+"ids": [
+"SpectrumSportsNet.us",
+"SPECSN SpectrumSportsNet HD"
+]
+},
+{
+"id": "I690.87106.gracenote.com",
+"name": "Spectrum SportsNet LA",
+"names": [
+"SP - SPORTSNET LA DODGERS HD"
+],
+"ids": []
+},
+{
+"id": "I639.51654.gracenote.com",
+"name": "SNY",
+"names": [
+"SP - SPORTSNET NEW YORK HD"
+],
+"ids": [
+"us.SNY SportsnetNY"
+]
+},
+{
+"id": "I217.33395.schedulesdirect.org",
+"name": "Tennis Channel",
+"names": [
+"SP - TENNIS HD"
+],
+"ids": [
+"US-The Tennis Channel"
+]
+},
+{
+"id": "ROOT.Sports.Northwest.HD.us2",
+"name": "ROOT Sports Northwest",
+"names": [
+"SP - ROOT SPORTS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "I1702.46275.gracenote.com",
+"name": "YES Network",
+"names": [
+"SP - YES NETWORK HD"
+],
+"ids": [
+"US| YES NETWORK HD"
+]
+},
+{
+"id": "Willow.Cricket.HD.us2",
+"name": "Willow",
+"names": [
+"SP - WILLOW CRICKET HD",
+"SP - WILLOW CRICKET HD (CA)",
+"PSL - WILLOW CRICKET HD",
+"CR - WILLOW CRICKET UHD",
+"CR - WILLOW CRICKET HD",
+"CR - WILLOW CRICKET HD ◉"
+],
+"ids": [
+"US-Willow Cricket"
+],
+"own": true
+},
+{
+"id": "I152.10098.schedulesdirect.org",
+"name": "CBS",
+"names": [
+"USA - CBS EAST HD",
+"CA - CBS EAST HD",
+"CAR-AMP| CBS"
+],
+"ids": [
+"ca.CBS (WBZ) Boston, MA HD"
+]
+},
+{
+"id": "I193.24521.gracenote.com",
+"name": "Telemundo",
+"names": [
+"USA - TELEMUNDO (WEST)",
+"USA - TELEMUNDO (EAST)"
+],
+"ids": [
+"TelemundoWKAQ.us"
+]
+},
+{
+"id": "I402.11118.schedulesdirect.org",
+"name": "Univision",
+"names": [
+"USA - UNIVISION NETWORK HD",
+"USA - UNIVISION HD"
+],
+"ids": [
+"UnivisionCanada.ca"
+]
+},
+{
+"id": "One.Soccer.ca2",
+"name": "OneSoccer",
+"names": [
+"CA - ONE SOCCER HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Réseau.des.Sports.Info.ca2",
+"name": "RDS Info",
+"names": [
+"CAFR - RDS INFO"
+],
+"ids": [
+"RDSInfo.ca"
+],
+"own": true
+},
+{
+"id": "Réseau.des.Sports.(RDS).HD.ca2",
+"name": "RDS",
+"names": [
+"CAFR - RDS HD",
+"CAFR - RDS (HQ) (R)",
+"CAFR - RDS (LQ) (R)",
+"CAFR - RDS"
+],
+"ids": [
+"RDS.ca"
+],
+"own": true
+},
+{
+"id": "Noovo.ca2",
+"name": "Noovo",
+"names": [
+"CAFR - NOOVO ◉",
+"CAFR - NOOVO"
+],
+"ids": [
+"Noovo.ca"
+],
+"own": true
+},
+{
+"id": "RDS2.HD.ca2",
+"name": "RDS 2",
+"names": [
+"CAFR - RDS 2 HD"
+],
+"ids": [
+"RDS2.ca"
+],
+"own": true
+},
+{
+"id": "TVA.Sports.HD.ca2",
+"name": "TVA Sports",
+"names": [
+"CAFR - TVA SPORTS HD",
+"CAFR - TVA SPORTS"
+],
+"ids": [
+"TVASports.ca"
+],
+"own": true
+},
+{
+"id": "TVA.Sports.2.HD.ca2",
+"name": "TVA Sports 2",
+"names": [
+"CAFR - TVA SPORTS 2 HD"
+],
+"ids": [
+"TVASports2.ca"
+],
+"own": true
+},
+{
+"id": "mjh-7mate-mel",
+"name": "7mate Melbourne",
+"names": [
+"AU - 7MATE MELBOURNE"
+],
+"ids": []
+},
+{
+"id": "mjh-7two-mel",
+"name": "7two Melbourne",
+"names": [
+"AU - 7TWO MELBOURNE"
+],
+"ids": []
+},
+{
+"id": "mjh-7two-syd",
+"name": "7two Sydney",
+"names": [
+"AU - 7TWO SYDNEY"
+],
+"ids": [
+"7TWO.au"
+]
+},
+{
+"id": "mjh-seven-syd",
+"name": "Seven Sydney",
+"names": [
+"AU - CHANNEL 7 SYDNEY HD"
+],
+"ids": []
+},
+{
+"id": "mjh-gem-qld",
+"name": "9Gem Brisbane",
+"names": [
+"AU - 9GEM BRISBANE"
+],
+"ids": []
+},
+{
+"id": "mjh-gem-vic",
+"name": "9Gem Melbourne",
+"names": [
+"AU - 9GEM MELBOURNE"
+],
+"ids": []
+},
+{
+"id": "mjh-gem-wa",
+"name": "9Gem Perth",
+"names": [
+"AU - 9GEM PERTH"
+],
+"ids": []
+},
+{
+"id": "mjh-gem-nsw",
+"name": "9Gem Sydney",
+"names": [
+"AU - 9GEM SYDNEY"
+],
+"ids": [
+"9Gem.au"
+]
+},
+{
+"id": "mjh-go-vic",
+"name": "9Go! Melbourne",
+"names": [
+"AU - 9GO! MELBOURNE"
+],
+"ids": []
+},
+{
+"id": "mjh-go-wa",
+"name": "9Go! Perth",
+"names": [
+"AU - 9GO! PERTH"
+],
+"ids": []
+},
+{
+"id": "mjh-go-nsw",
+"name": "9Go! Sydney",
+"names": [
+"AU - 9GO! SYDNEY"
+],
+"ids": [
+"9Go.au"
+]
+},
+{
+"id": "mjh-abc-qld",
+"name": "ABC TV Brisbane",
+"names": [
+"AU - ABC BRISBANE"
+],
+"ids": []
+},
+{
+"id": "mjh-abc-news",
+"name": "ABC NEWS",
+"names": [
+"AU - ABC NEWS SYDNEY"
+],
+"ids": []
+},
+{
+"id": "mjh-abc-tv-plus",
+"name": "ABC Family",
+"names": [
+"AU - ABC COMEDY MELBOURNE"
+],
+"ids": [
+"ABCComedy.au"
+]
+},
+{
+"id": "mjh-abc-kids",
+"name": "ABC Kids",
+"names": [
+"AU - ABC KIDS NATIONAL",
+"AU - ABC KIDS PERTH"
+],
+"ids": [
+"ABC Kids"
+]
+},
+{
+"id": "mjh-abc-vic",
+"name": "ABC TV Melbourne",
+"names": [
+"AU - ABC MELBOURNE"
+],
+"ids": []
+},
+{
+"id": "mjh-abc-me",
+"name": "ABC Entertains",
+"names": [
+"AU - ABC ME MELBOURNE",
+"AU - ABC ME NATIONAL"
+],
+"ids": []
+},
+{
+"id": "mjh-abc-wa",
+"name": "ABC TV Perth",
+"names": [
+"AU - ABC PERTH"
+],
+"ids": []
+},
+{
+"id": "mjh-abc-nsw",
+"name": "ABC TV Sydney",
+"names": [
+"AU - ABC SYDNEY"
+],
+"ids": [
+"ABC.au"
+]
+},
+{
+"id": "mjh-al-jazeera",
+"name": "Al Jazeera",
+"names": [
+"AU - AL JAZEERA (NZ)",
+"NZ - AL JAZEERA HD"
+],
+"ids": []
+},
+{
+"id": "beINSports1.au",
+"name": "beIN Sports 1",
+"names": [
+"AU - BEIN SPORTS 1"
+],
+"ids": [
+"beINSports1.au"
+]
+},
+{
+"id": "mjh-channel-9-wa",
+"name": "Channel 9 Perth",
+"names": [
+"AU - CHANNEL 9 PERTH"
+],
+"ids": []
+},
+{
+"id": "mjh-channel-9-nsw",
+"name": "Channel 9 Sydney",
+"names": [
+"AU - CHANNEL 9 SYDNEY"
+],
+"ids": [
+"Channel9.au"
+]
+},
+{
+"id": "FS1",
+"name": "Fox Cricket",
+"names": [
+"AU - FOX SPORTS 501",
+"AU - FOX CRICKET HD"
+],
+"ids": []
+},
+{
+"id": "SP2",
+"name": "Fox League",
+"names": [
+"AU - FOX SPORTS 502"
+],
+"ids": []
+},
+{
+"id": "FS3",
+"name": "Fox Sports 503",
+"names": [
+"AU - FOX SPORTS 503"
+],
+"ids": [
+"FoxSports3.au"
+]
+},
+{
+"id": "FAF",
+"name": "Fox Footy",
+"names": [
+"AU - FOX SPORTS 504"
+],
+"ids": []
+},
+{
+"id": "FSP",
+"name": "Fox Sports 505",
+"names": [
+"AU - FOX SPORTS 505"
+],
+"ids": []
+},
+{
+"id": "SPS",
+"name": "Fox Sports 506",
+"names": [
+"AU - FOX SPORTS 506"
+],
+"ids": []
+},
+{
+"id": "FSS",
+"name": "Fox Sports 507",
+"names": [
+"AU - FOX SPORTS 507"
+],
+"ids": []
+},
+{
+"id": "FSN",
+"name": "Fox Sports News",
+"names": [
+"AU - FOX SPORTS NEWS"
+],
+"ids": [
+"FoxSportsNews.au"
+]
+},
+{
+"id": "SkyRacing1.au",
+"name": "Sky Racing 1",
+"names": [
+"AU - SKY RACING 1 HD"
+],
+"ids": []
+},
+{
+"id": "SkyRacing2.au",
+"name": "Sky Racing 2",
+"names": [
+"AU - SKY RACING 2 HD"
+],
+"ids": []
+},
+{
+"id": "mjh-racing-fast",
+"name": "Racing.com",
+"names": [
+"AU - RACING",
+"AU - RACING.COM MELBOURNE",
+"AU - RACING.COM NATIONAL",
+"AU - RACING.COM PERTH"
+],
+"ids": []
+},
+{
+"id": "mjh-redbull-tv",
+"name": "Redbull TV",
+"names": [
+"AU - REDBULL TV (NZ)",
+"AU - REDBULL TV MELBOURNE",
+"AU - REDBULL TV NATIONAL",
+"AU - REDBULL TV PERTH"
+],
+"ids": []
+},
+{
+"id": "mjh-sbs-sbst",
+"name": "SBS",
+"names": [
+"AU - SBS BRISBANE",
+"AU - SBS MELBOURNE",
+"AU - SBS PERTH",
+"AU - SBS SYDNEY"
+],
+"ids": []
+},
+{
+"id": "mjh-sbs-3syd",
+"name": "SBS Food",
+"names": [
+"AU - SBS FOOD MELBOURNE",
+"AU - SBS FOOD NATIONAL",
+"AU - SBS FOOD PERTH"
+],
+"ids": [
+"SBSFood.au"
+]
+},
+{
+"id": "mjh-sbs-2syd",
+"name": "SBS2",
+"names": [
+"AU - SBS VICELAND MELBOURNE",
+"AU - SBS VICELAND NATIONAL",
+"AU - SBS VICELAND PERTH"
+],
+"ids": [
+"SBSViceland.au"
+]
+},
+{
+"id": "mjh-sbs-4syd",
+"name": "SBS World Movies",
+"names": [
+"AU - SBS WORLD MOVIES NATIONAL",
+"AU - SBS WORLD MOVIES PERTH"
+],
+"ids": [
+"SBSWorldMovies.au"
+]
+},
+{
+"id": "mjh-tvnz-1",
+"name": "TVNZ 1",
+"names": [
+"NZ - TVNZ 1 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "mjh-tvnz-2",
+"name": "TVNZ 2",
+"names": [
+"NZ - TVNZ 2 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "mjh-tvnz-duke",
+"name": "TVNZ DUKE",
+"names": [
+"NZ - TVNZ DUKE HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sky.51",
+"name": "Sky Sport 1",
+"names": [
+"NZ - SKY SPORT 1 HD"
+],
+"ids": [
+"SkySport1.nz"
+]
+},
+{
+"id": "sky.52",
+"name": "Sky Sport 2",
+"names": [
+"NZ - SKY SPORT 2 HD"
+],
+"ids": [
+"SkySport2.nz"
+]
+},
+{
+"id": "sky.53",
+"name": "Sky Sport 3",
+"names": [
+"NZ - SKY SPORT 3 HD"
+],
+"ids": [
+"SkySport3.nz"
+]
+},
+{
+"id": "sky.54",
+"name": "Sky Sport 4",
+"names": [
+"NZ - SKY SPORT 4 HD"
+],
+"ids": [
+"SkySport4.nz"
+]
+},
+{
+"id": "sky.55",
+"name": "Sky Sport 5",
+"names": [
+"NZ - SKY SPORT 5 HD"
+],
+"ids": [
+"SkySport5.nz"
+]
+},
+{
+"id": "sky.56",
+"name": "Sky Sport 6",
+"names": [
+"NZ - SKY SPORT 6 HD"
+],
+"ids": [
+"SkySport6.nz"
+]
+},
+{
+"id": "sky.57",
+"name": "Sky Sport 7",
+"names": [
+"NZ - SKY SPORT 7 HD"
+],
+"ids": [
+"SkySport7.nz"
+]
+},
+{
+"id": "Sky.Sport.8.nz",
+"name": "Sky Sport 8",
+"names": [
+"NZ - SKY SPORT 8 HD"
+],
+"ids": [
+"SkySport8.nz"
+],
+"own": true
+},
+{
+"id": "sky.59",
+"name": "Sky Sport 9",
+"names": [
+"NZ - SKY SPORT 9 HD"
+],
+"ids": [
+"SkySport9.nz"
+]
+},
+{
+"id": "sky.50",
+"name": "Sky Sport Select",
+"names": [
+"NZ - SKY SPORT 10 SELECT HD"
+],
+"ids": []
+},
+{
+"id": "espncaribbean.jm",
+"name": "ESPN Caribbean",
+"names": [
+"CAR - ESPN",
+"CAR-AMP| ESPN"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "espn2.jm",
+"name": "ESPN 2 Caribbean",
+"names": [
+"CAR - ESPN2",
+"CAR-AMP| ESPN 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "tvjsports.jm",
+"name": "TVJ Sports",
+"names": [
+"CAR - TVJ SPORTS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "I353.14755.schedulesdirect.org",
+"name": "Bloomberg TV",
+"names": [
+"CAR-AMP| BLOOMBERG TV"
+],
+"ids": []
+},
+{
+"id": "flowsports.jm",
+"name": "Flow Sports",
+"names": [
+"CAR-AMP| FLOWSPORTS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "band.br",
+"name": "Band",
+"names": [
+"BR - BAND UHD"
+],
+"ids": [
+"Band.br"
+],
+"own": true
+},
+{
+"id": "globosãopaulo.br",
+"name": "Globo",
+"names": [
+"BR - GLOBO UHD",
+"BR - GLOBO SAT UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sbtsãopaulo.br",
+"name": "SBT",
+"names": [
+"BR - SBT UHD"
+],
+"ids": [
+"SBT.br"
+],
+"own": true
+},
+{
+"id": "tnt.br",
+"name": "TNT BR",
+"names": [
+"BR - TNT"
+],
+"ids": [
+"TNT.br"
+],
+"own": true
+},
+{
+"id": "bandsports.br",
+"name": "BandSports",
+"names": [
+"BR - BAND SPORTS"
+],
+"ids": [
+"BandSports.br"
+]
+},
+{
+"id": "combate.br",
+"name": "Combate",
+"names": [
+"BR - COMBATE UHD"
+],
+"ids": [
+"Combate.br"
+]
+},
+{
+"id": "espn.br",
+"name": "ESPN BR",
+"names": [
+"BR - ESPN",
+"BR - ESPN UHD",
+"BR - ESPN BRASIL UHD"
+],
+"ids": [
+"ESPN.br"
+]
+},
+{
+"id": "espn2.br",
+"name": "ESPN 2 BR",
+"names": [
+"BR - ESPN 2 UHD"
+],
+"ids": [
+"ESPN2.br"
+]
+},
+{
+"id": "premiereclubes.br",
+"name": "Premiere Clubes",
+"names": [
+"BR - PREMIERE 1",
+"BR - PREMIERE CLUBES UHD"
+],
+"ids": [
+"PremiereClubes.br"
+]
+},
+{
+"id": "premiere4.br",
+"name": "Premiere 4",
+"names": [
+"BR - PREMIERE 4 UHD"
+],
+"ids": [
+"Premiere4.br"
+],
+"own": true
+},
+{
+"id": "premiere5.br",
+"name": "Premiere 5",
+"names": [
+"BR - PREMIERE 5 UHD"
+],
+"ids": [
+"Premiere5.br"
+],
+"own": true
+},
+{
+"id": "premiere6.br",
+"name": "Premiere 6",
+"names": [
+"BR - PREMIERE 6 UHD"
+],
+"ids": [
+"Premiere6.br"
+],
+"own": true
+},
+{
+"id": "premiere7.br",
+"name": "Premiere 7",
+"names": [
+"BR - PREMIERE 7"
+],
+"ids": [
+"Premiere7.br"
+],
+"own": true
+},
+{
+"id": "sportv.br",
+"name": "SporTV",
+"names": [
+"BR - SPORTV UHD"
+],
+"ids": [
+"Sportv.br"
+]
+},
+{
+"id": "sportv2.br",
+"name": "SporTV2",
+"names": [
+"BR - SPORTV 2 UHD"
+],
+"ids": [
+"Sportv2.br"
+]
+},
+{
+"id": "sportv3.br",
+"name": "SporTV3",
+"names": [
+"BR - SPORTV 3 UHD"
+],
+"ids": [
+"SporTV3.br"
+]
+},
+{
+"id": "asports.pk",
+"name": "A Sports",
+"names": [
+"PSL - A SPORTS HD",
+"PAK - A - SPORTS",
+"PAK - A - SPORTS UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ptvsports.pk",
+"name": "PTV Sports",
+"names": [
+"PSL - PTV SPORTS HD",
+"PAK - PTV SPORTS HD",
+"PAK - PTV SPORTS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "STAR.SPORTS.1.HD.HINDI.in",
+"name": "Star Sports 1 Hindi",
+"names": [
+"PSL - STAR SPORTS 1 HINDI HD",
+"PSL - STAR SPORTS HINDI 1",
+"SPORTS - STAR SPORTS HINDI 1 FHD",
+"SPORTS - STAR SPORTS 1 HINDI UHD"
+],
+"ids": [
+"StarSports1Hindi.in"
+],
+"own": true
+},
+{
+"id": "I625.80621.schedulesdirect.org",
+"name": "Willow Xtra",
+"names": [
+"CR - WILLOW CRICKET EXTRA HD"
+],
+"ids": []
+},
+{
+"id": "Sony.Ten.1.HD.in",
+"name": "Sony Ten 1",
+"names": [
+"CR - SONY TEN 1 HD",
+"SPORTS - TEN 1 UHD",
+"SPORTS - TEN 1 FHD"
+],
+"ids": []
+},
+{
+"id": "SONY.SPORTS.TEN.3.HD.in",
+"name": "Sony Ten 3",
+"names": [
+"CR - SONY TEN 3 HD",
+"SPORTS - TEN 3 UHD",
+"SPORTS - TEN 3 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "DD.Sports.in",
+"name": "DD Sports",
+"names": [
+"SPORTS - DD SPORTS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Sony.Ten.5.HD.in",
+"name": "Sony Ten 5",
+"names": [
+"SPORTS - SONY SIX UHD",
+"SPORTS - SONY SIX (Back-UP)"
+],
+"ids": []
+},
+{
+"id": "STAR.SPORTS.1.HD.in",
+"name": "Star Sports 1",
+"names": [
+"SPORTS - STAR SPORTS 1 ENGLISH UHD",
+"SPORTS - STAR SPORTS 1 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "STAR.SPORTS.1.TAMIL.HD.in",
+"name": "Star Sports 1 Tamil",
+"names": [
+"SPORTS - STAR SPORTS TAMIL"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "STAR.SPORTS.2.HD.in",
+"name": "Star Sports 2",
+"names": [
+"SPORTS - STAR SPORTS 2 FHD",
+"SPORTS - STAR SPORTS 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "STAR.SPORTS.3.in",
+"name": "Star Sports 3",
+"names": [
+"SPORTS - STAR SPORTS 3"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "STAR.SPORTS.SELECT.1.HD.in",
+"name": "Star Sports Select 1",
+"names": [
+"SPORTS - STAR SPORTS SELECT 1 FHD",
+"SPORTS - STAR SPORTS SELECT 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "STAR.SPORTS.SELECT.2.HD.in",
+"name": "Star Sports Select 2",
+"names": [
+"SPORTS - STAR SPORTS SELECT 2 FHD",
+"SPORTS - STAR SPORTS SELECT 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Sony.Ten.2.HD.in",
+"name": "Sony Ten 2",
+"names": [
+"SPORTS - TEN 2 UHD",
+"SPORTS - TEN 2 FHD"
+],
+"ids": []
+},
+{
+"id": "SONY.SPORTS.TEN.4.TAMIL.in",
+"name": "Sony Ten 4",
+"names": [
+"SPORTS - TEN 4 FHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "TRT.1.tr",
+"name": "TRT 1",
+"names": [
+"TR - TRT 1 UHD"
+],
+"ids": [
+"TRT1.tr"
+],
+"own": true
+},
+{
+"id": "TV8.tr",
+"name": "TV8 TR",
+"names": [
+"TR - TV 8 HD",
+"TR - TV 8 UHD"
+],
+"ids": [
+"TV8.tr"
+],
+"own": true
+},
+{
+"id": "Bein.Sports.Haber.tr",
+"name": "beIN Sports Haber TR",
+"names": [
+"TR - BEIN SPORTS HABER HD"
+],
+"ids": [
+"beINSportsHaber.tr"
+],
+"own": true
+},
+{
+"id": "Beinsports.tr",
+"name": "beIN Sports 1 TR",
+"names": [
+"TR - BEIN SPORT 1 HD",
+"TR - BEIN SPORT 1 4K",
+"TR - BEIN SPORT 1 UHD HEVC",
+"TR - BEIN SPORT 1 FHD",
+"TR - BEIN SPORT 1 UHD"
+],
+"ids": [
+"beINSports1.tr"
+]
+},
+{
+"id": "Beinsports.2.tr",
+"name": "beIN Sports 2 TR",
+"names": [
+"TR - BEIN SPORT 2 HD",
+"TR - BEIN SPORT 2 UHD HEVC",
+"TR - BEIN SPORT 2 UHD"
+],
+"ids": [
+"beINSports2.tr"
+]
+},
+{
+"id": "Beinsports.3.tr",
+"name": "beIN Sports 3 TR",
+"names": [
+"TR - BEIN SPORT 3 HD",
+"TR - BEIN SPORT 3 FHD",
+"TR - BEIN SPORT 3 UHD HEVC",
+"TR - BEIN SPORT 3 UHD"
+],
+"ids": [
+"beINSports3.tr"
+]
+},
+{
+"id": "Beinsports.4.tr",
+"name": "beIN Sports 4 TR",
+"names": [
+"TR - BEIN SPORT 4 HD",
+"TR - BEIN SPORT 4 FHD",
+"TR - BEIN SPORT 4 UHD HEVC",
+"TR - BEIN SPORT 4 UHD"
+],
+"ids": [
+"beINSports4.tr"
+]
+},
+{
+"id": "TRT.SPOR.tr",
+"name": "TRT Spor",
+"names": [
+"TR - TRT SPOR FHD",
+"TR - TRT SPOR UHD"
+],
+"ids": [
+"TRTSpor.tr"
+],
+"own": true
+},
+{
+"id": "A.SPOR.tr",
+"name": "A Spor",
+"names": [
+"TR - A SPOR FHD",
+"TR - A SPOR UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "EUROSPORT.1.HD.tr",
+"name": "Eurosport 1 TR",
+"names": [
+"TR - EUROSPORT 1 UHD"
+],
+"ids": [
+"Eurosport1.tr"
+],
+"own": true
+},
+{
+"id": "EUROSPORT.2.HD.tr",
+"name": "Eurosport 2 TR",
+"names": [
+"TR - EUROSPORT 2 UHD"
+],
+"ids": [
+"Eurosport2.tr"
+],
+"own": true
+},
+{
+"id": "S.Sport.Plus.tr",
+"name": "S Sport Plus",
+"names": [
+"TR - S SPORT PLUS HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "SSport.tr",
+"name": "S Sport",
+"names": [
+"TR - S SPORT 1"
+],
+"ids": []
+},
+{
+"id": "SSport.2.tr",
+"name": "S Sport 2",
+"names": [
+"TR - S SPORT 2"
+],
+"ids": []
+},
+{
+"id": "sport1.il",
+"name": "Sport 1 IL",
+"names": [
+"IS - SPORT 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "sport2.il",
+"name": "Sport 2 IL",
+"names": [
+"IS - SPORT 2 UHD"
+],
+"ids": [
+"Sport2.il"
+],
+"own": true
+},
+{
+"id": "sport3.il",
+"name": "Sport 3 IL",
+"names": [
+"IS - SPORT 3 UHD"
+],
+"ids": [
+"Sport3.il"
+],
+"own": true
+},
+{
+"id": "sport4.il",
+"name": "Sport 4 IL",
+"names": [
+"IS - SPORT 4 UHD"
+],
+"ids": [
+"Sport4.il"
+],
+"own": true
+},
+{
+"id": "5SPORT.HD.il",
+"name": "Sport 5 IL",
+"names": [
+"IS - SPORT 5 UHD"
+],
+"ids": [
+"Sport5.il"
+],
+"own": true
+},
+{
+"id": "sport5gold.il",
+"name": "Sport 5 Gold IL",
+"names": [
+"IS - SPORT 5 GOLD UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "5PLUS.HD.il",
+"name": "Sport 5+ IL",
+"names": [
+"IS - SPORT 5 PLUS UHD"
+],
+"ids": [
+"Sport5Plus.il"
+],
+"own": true
+},
+{
+"id": "sport5stars.il",
+"name": "Sport 5 Stars IL",
+"names": [
+"IS - SPORT 5 STARS UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "DSPORTS.(ARG).dtvsp",
+"name": "DSports",
+"names": [
+"LAT - DIRECT TV SPORTS 1",
+"LAT - DIRECT TV SPORTS 1 UHD",
+"LAT - DIRECTV SPORTS 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "DSPORTS.2.HD.dtvsp",
+"name": "DSports 2",
+"names": [
+"LAT - DIRECT TV SPORTS 2",
+"LAT - DIRECT TV SPORTS 2 UHD",
+"LAT - DIRECTV SPORTS 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "foxsports3.mx",
+"name": "Fox Sports 3 México",
+"names": [
+"LAT - CLARO-FOX SPORTS 3 MX",
+"LAT - MXC| FOX SPORTS 3",
+"LAT - MXC| FOX SPORTS 3 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Canal.ESPN.(Argentina).ar",
+"name": "ESPN Argentina",
+"names": [
+"LAT - ESPN",
+"LAT - ESPN UHD",
+"LAT - ESPN ARGENTINA"
+],
+"ids": []
+},
+{
+"id": "Canal.ESPN.3.(Argentina).ar",
+"name": "ESPN 3 Argentina",
+"names": [
+"LAT - ESPN 3",
+"LAT - ESPN 3 UHD"
+],
+"ids": []
+},
+{
+"id": "tntsportspremium.ar",
+"name": "TNT Sports Argentina",
+"names": [
+"LAT - TNT SPORTS UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "espnpremiumargentina.ar",
+"name": "ESPN Premium Argentina",
+"names": [
+"LAT - ESPN PREMIUM"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "espn2argentina.ar",
+"name": "ESPN 2 Argentina",
+"names": [
+"LAT - ESPN 2"
+],
+"ids": [
+"ESPN2.ar"
+],
+"own": true
+},
+{
+"id": "foxsports.ar",
+"name": "Fox Sports Argentina",
+"names": [
+"LAT - FOX SPORTS 1 UHD",
+"LAT - FOX SPORTS PREMIUM"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "foxsports2.ar",
+"name": "Fox Sports 2 Argentina",
+"names": [
+"LAT - FOX SPORTS 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "foxsports3.ar",
+"name": "Fox Sports 3 Argentina",
+"names": [
+"LAT - FOX SPORTS 3 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "tvpública.ar",
+"name": "TV Pública",
+"names": [
+"LAT - TV PUBLICA"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Canal.TyC.Sports.ar",
+"name": "TyC Sports",
+"names": [
+"LAT - TYC",
+"LAT - TYC SPORTS",
+"LAT - TYC SPORTS UHD"
+],
+"ids": []
+},
+{
+"id": "tntsportspremium.cl",
+"name": "TNT Sports Chile",
+"names": [
+"LAT - TNT SPORTS HD",
+"LAT - TNT SPORT CHILE",
+"LAT - TNT SPORT CHILE UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Win.Sports.co",
+"name": "Win Sports",
+"names": [
+"LAT - WIN SPORTS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "Win.Sports+.co",
+"name": "Win Sports+",
+"names": [
+"LAT - WIN SPORTS PLUS UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "ESPN.co",
+"name": "ESPN Colombia",
+"names": [
+"LAT - ESPN"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "azteca7.mx",
+"name": "Azteca 7",
+"names": [
+"LAT - MXC| AZTECA 7"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "canal5.mx",
+"name": "Canal 5 MX",
+"names": [
+"LAT - MXC| CANAL 5 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "foxsports.mx",
+"name": "Fox Sports México",
+"names": [
+"LAT - MXC| FOX SPORTS 1 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "foxsports2.mx",
+"name": "Fox Sports 2 México",
+"names": [
+"LAT - MXC| FOX SPORTS 2",
+"LAT - MXC| FOX SPORTS 2 UHD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "FOX.SPORTS.PREMIUM.mx",
+"name": "Fox Sports Premium MX",
+"names": [
+"LAT - MXC| FOX SPORTS PREMIUM"
+],
+"ids": []
+},
+{
+"id": "ESPN.MX.mx",
+"name": "ESPN México",
+"names": [
+"LAT - MXC| ESPN HD"
+],
+"ids": []
+},
+{
+"id": "espn2.mx",
+"name": "ESPN 2 México",
+"names": [
+"LAT - MXC| ESPN 2 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "espn3.mx",
+"name": "ESPN 3 México",
+"names": [
+"LAT - MXC| ESPN 3 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "tudn.mx",
+"name": "TUDN México",
+"names": [
+"LAT - MXC| TUDN"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "espn.pe",
+"name": "ESPN Perú",
+"names": [
+"PE - ESPN PERU"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "foxsports2.pe",
+"name": "Fox Sports 2 Perú",
+"names": [
+"PE - FOX SPORTS 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "golperu.pe",
+"name": "GOLPERU",
+"names": [
+"PE - GOLPERU"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "[VTVMUR].VTV.PLUS.uy",
+"name": "VTV+ Uruguay",
+"names": [
+"LAT - VTV PLUS URUGUAY"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "canalplussport1.ng",
+"name": "Canal+ Sport 1 Africa",
+"names": [
+"AF - CANAL+ SPORT 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "canalplussport2.ng",
+"name": "Canal+ Sport 2 Africa",
+"names": [
+"AF - CANAL+ SPORT 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "canalplussport3.ng",
+"name": "Canal+ Sport 3 Africa",
+"names": [
+"AF - CANAL+ SPORT 3"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "218.dstv_com",
+"name": "ESPN Africa",
+"names": [
+"AZ - ESPN ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "219.dstv_com",
+"name": "ESPN 2 Africa",
+"names": [
+"AZ - ESPN 2 ᴿᴬᵂ"
+],
+"ids": []
+},
+{
+"id": "VTV2.HD.vn",
+"name": "VTV2",
+"names": [
+"VN - VTV2 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "VTV3.HD.vn",
+"name": "VTV3",
+"names": [
+"VN - VTV3 HD"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "nowsports1.hk",
+"name": "Now Sports 1",
+"names": [
+"HK - NOW SPORTS 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "nowsports2.hk",
+"name": "Now Sports 2",
+"names": [
+"HK - NOW SPORTS 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "nowsports3.hk",
+"name": "Now Sports 3",
+"names": [
+"HK - NOW SPORTS 3"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "nowsports4.hk",
+"name": "Now Sports 4",
+"names": [
+"HK - NOW SPORTS 4"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "nowsports5.hk",
+"name": "Now Sports 5",
+"names": [
+"HK - NOW SPORTS 5"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "nowsports6.hk",
+"name": "Now Sports 6",
+"names": [
+"HK - NOW SPORTS 6"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "nowsports7.hk",
+"name": "Now Sports 7",
+"names": [
+"HK - NOW SPORTS 7"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "NBA.TV.Philippines.ph",
+"name": "NBA TV Philippines",
+"names": [
+"PH - NBA TV PHILIPPINES"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "One.Sports.HD.ph",
+"name": "One Sports",
+"names": [
+"PH - ONE SPORTS"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beIN.Sports.2.HD.id",
+"name": "beIN Sports 2 ID",
+"names": [
+"ID - BEIN SPORTS 2"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "beIN.Sports.1.HD.id",
+"name": "beIN Sports 1 ID",
+"names": [
+"ID - BEIN SPORTS 1"
+],
+"ids": [],
+"own": true
+},
+{
+"id": "SCTV.HD.id",
+"name": "SCTV",
+"names": [
+"ID - SCTV"
+],
+"ids": [],
+"own": true
+}
+]
