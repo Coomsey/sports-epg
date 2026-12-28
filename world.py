@@ -469,6 +469,43 @@ SOURCES += [
 ]
 
 
+# Logos that neither the catalogue nor the guide sources have right (addresses from the iptv-org logo list).
+IMGUR = "https://i.imgur.com/"
+WIKIA = "https://static.wikia.nocookie.net/logopedia/images/"
+LOGO_LINKS = {
+    "Main Event UFC": IMGUR + "uO7usc5.png", "Star Sports Khel": "https://dtil.tmsimg.com/assets/s143809_ld_h15_ab.png?lock=720x540",
+    "Sportdigital1+": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sportdigital1%2B_Logo_2025.svg/960px-Sportdigital1%2B_Logo_2025.svg.png",
+    "Sportska TV": IMGUR + "TbLLi8j.png", "GAORA Sports": IMGUR + "UgKRfuw.png", "KBS N Sports": IMGUR + "xZ2s9eY.png",
+    "MBC Sports+": WIKIA + "8/84/Mbcsports_logo2.svg/revision/latest/scale-to-width-down/512", "tvN Sports": IMGUR + "NUKYwPr.png",
+    "SBS Sports": IMGUR + "L2SdLkb.png", "PPTV": IMGUR + "GZhuLxL.png", "VTV+ Uruguay": IMGUR + "HndFaFP.png",
+    "True Sport 1": IMGUR + "JGXzw5v.png", "True Sport 2": IMGUR + "l11xhF2.png", "True Sport 3": IMGUR + "rsAqjtw.png",
+    "True Sport 4": IMGUR + "WxAQArO.png", "True Sport 5": IMGUR + "XlIQTJR.png", "True Sport 7": IMGUR + "bW79Nal.png",
+    "True Tennis": IMGUR + "Zu72OYA.png", "CANAL+ Sport 3 CZ": WIKIA + "4/4c/CANAL%2B_SPORT_3.svg/revision/latest/scale-to-width-down/512",
+    "CANAL+ Sport CZ": WIKIA + "2/25/Canal%2B_Sport_2023.svg/revision/latest/scale-to-width-down/512",
+    "Premier Sports SG": IMGUR + "8V6xddy.png", "Premier Sports Asia": IMGUR + "8V6xddy.png", "Premier Sports 1 MN": IMGUR + "t5qCejI.png",
+    "Premier Sports Network 1 MN": IMGUR + "t5qCejI.png", "Premier Sports Network 2 MN": IMGUR + "eMNWhDq.png",
+    "Premier Sports Network 3 MN": IMGUR + "KSBrV8Q.png", "Premier Sports Network 4 MN": IMGUR + "XHBJ7UB.png",
+    "Premier Sports Network 5 MN": IMGUR + "LkIe9gR.png", "Sporty TV Africa": IMGUR + "OwXiKMH.jpeg", "Sporty TV Nigeria": IMGUR + "OwXiKMH.jpeg",
+    "Sportcast Tennis TW": "https://www.sportcast.com.tw/images/logo.png",
+    "TNT Sports Ultimate": IMGUR + "fAyvqdH.png",
+    "CANAL+ Sport 4 SK": WIKIA + "8/82/CANAL%2B_SPORT_4.svg/revision/latest/scale-to-width-down/512",
+    "CANAL+ Sport 5 SK": WIKIA + "3/39/CANAL%2B_SPORT_5.svg/revision/latest/scale-to-width-down/512",
+    "CANAL+ Sport 6 SK": WIKIA + "3/3b/Canal%2B_Sport_6.svg/revision/latest/scale-to-width-down/512",
+    "CANAL+ Sport 7 SK": WIKIA + "0/03/Canal%2B_Sport_7.svg/revision/latest/scale-to-width-down/512",
+    "CANAL+ Sport 8 SK": WIKIA + "6/64/Canal%2B_Sport_8.svg/revision/latest/scale-to-width-down/512",
+}
+FANDUEL = "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/FanDuel_Sports_Network_logo.svg/960px-FanDuel_Sports_Network_logo.svg.png"
+
+
+def linked_logo(name):
+    """The address of a listed logo: as a plain PNG through the image relay where the site allows that."""
+    from urllib.parse import quote
+    link = FANDUEL if name.startswith("Fanduel Sports Network") else LOGO_LINKS.get(name)
+    if link and link.startswith(IMGUR):  # imgur turns the relay away, and loads directly
+        return link
+    return link and f"https://wsrv.nl/?url={quote(link.split('://', 1)[1], safe='')}&w=400&output=png&filename=logo.png"
+
+
 def brand_logo(name, index):
     return next((path for pattern, path in BRANDS if re.match(pattern, name) and path in index), None)
 
@@ -518,12 +555,15 @@ ANY_COUNTRY = {  # logos the name match cannot find by itself
     "Abu Dhabi Sports 1": "united-arab-emirates/abu-dhabi-sports-tv-ae.png",
     "Abu Dhabi Sports 2": "united-arab-emirates/abu-dhabi-sports-tv-ae.png",
     "Fox Sports Premium MX": "mexico/fox-sports-premium-mx.png",
+    "RTL Lëtzebuerg": "luxembourg/rtl-letzebuerg-lu.png", "RTL Zwee": "luxembourg/rtl-zwee-lu.png",
+    "JOJ Šport": "slovakia/joj-sport-sk.png", "JOJ Šport 2": "slovakia/joj-sport-2-sk.png",
+    "Eurosport 1 TR": "germany/eurosport-1-de.png", "Eurosport 2 TR": "germany/eurosport-2-de.png",
 }
 BRANDS = [  # last resort: the brand's own logo
     (r"^ESPN\b", "world-latin-america/espn-lam.png"), (r"^SPOTV ?2", "philippines/spotv2-ph.png"), (r"^SPOTV", "philippines/spotv-ph.png"),
     (r"^CANAL\+ Extra .* PL$", "poland/canal-plus-sport-pl.png"), (r"^CANAL\+ Sport .*CZ$", "czech-republic/canal-plus-sport-2-cz.png"),
     (r"^Match TV$", "russia/match-tv-ru.png"), (r"^Premier Sports", "united-kingdom/premier-sports-1-uk.png"),
-    (r"^Sky Sport CH", "germany/sky-sport-de.png"), (r"^Prima Sport CZ", "czech-republic/prima-cz.png"), (r"^CTV Speed", "canada/ctv-ca.png"),
+    (r"^Sky Sport CH", "germany/sky-sport/sky-sport-de.png"), (r"^Prima Sport CZ", "czech-republic/prima-cz.png"), (r"^CTV Speed", "canada/ctv-ca.png"),
     (r"^TyC Sports", "argentina/tyc-sports-ar.png"), (r"^Sportklub PL$", "croatia/sportklub-hr.png"),
     (r"^PULS 4", "austria/puls4-at.png"), (r"^Eurosport 1", "germany/eurosport-1-de.png"), (r"^Eurosport 2", "germany/eurosport-2-de.png"), (r"^MLB Strike", "united-states/mlb-network-strike-zone-us.png"),
 ]

@@ -741,7 +741,7 @@ def build_world():
             logo = world.logo_for(name, src, index) or world.logo_for(base, src, index)
             theirs = re.search(r'<icon src="(https://[^"]+)"', m.group(2))
             theirs = urllib.parse.quote(unescape(theirs.group(1)), safe=":/?&=%+,;~@!$()*'#") if theirs and not BAD_ICONS.search(theirs.group(1)) else None
-            logo = logo or theirs or world.brand_logo(name, index) or second_logo(src.get("icons"), raw, name)
+            logo = world.linked_logo(name) or logo or theirs or second_logo(src.get("icons"), raw, name) or world.brand_logo(name, index)
             if logo:
                 CHANNEL_LOGOS[cid] = logo
             if world.is_general(name, src):
@@ -817,7 +817,7 @@ def build_au_fta():
 LOGO_BASE = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/"
 CHANNEL_LOGOS = {  # channel id -> logo, so a channel shows its logo as soon as the guide is added
     "mjh-redbull-tv": "international/red-bull-tv-int.png", "mjh-al-jazeera": "united-kingdom/aljazeera-uk.png",
-    "mjh-bbc-news": "united-kingdom/bbc-news-hz-uk.png",
+    "mjh-bbc-news": "united-kingdom/bbc-news-hz-uk.png", "mjh-bbc-news-fast": "united-kingdom/bbc-news-hz-uk.png",
     "FSN": "australia/fox-sports-news-au.png", "FS1": "australia/fox-sports-cricket-501-au.png",
     "SP2": "australia/fox-sports-league-502-au.png", "FS3": "australia/fox-sports-503-au.png",
     "FAF": "australia/fox-sports-footy-504-au.png", "FSP": "australia/fox-sports-505-au.png",
@@ -879,11 +879,13 @@ FTA_LOGOS = [  # free-to-air channel id pattern -> logo
 def channel_logos(chans):
     """Put each channel's logo in its channel entry (in place of any logo the source had), and give
     each channel an upper-case copy of its name, since some apps match playlist names letter for letter."""
+    import world
     out = []
     for c in chans:
         m = re.search(r'<channel id="([^"]+)"', c)
         cid = m.group(1) if m else ""
-        path = CHANNEL_LOGOS.get(cid)
+        shown = re.search(r"<display-name[^>]*>([^<]*)", c)
+        path = CHANNEL_LOGOS.get(cid) or world.linked_logo(unescape(shown.group(1)) if shown else "")
         if not path:
             path = next((f"australia/{f}.png" for pat, f in FTA_LOGOS if re.search(pat, cid)), None)
         if path:
@@ -896,6 +898,8 @@ def channel_logos(chans):
             first = re.search(r"<display-name[^>]*>[^<]*</display-name>", c).group(0)
             c = c.replace(first, first + "".join(f"<display-name>{n}</display-name>" for n in extra), 1)
         out.append(c)
+    bare = [re.search(r"<display-name[^>]*>([^<]*)", c).group(1) for c in out if "<icon" not in c]
+    print(f"logos: {len(out) - len(bare)} of {len(out)} channels" + (f", missing: {', '.join(bare)}" if bare else ""))
     return out
 
 
