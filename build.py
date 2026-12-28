@@ -2,6 +2,7 @@
 """Builds epg.xml: Australian Fox Sports + UK Sky Sports / TNT Sports + US sports channels."""
 import gzip, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 import headers
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from xml.sax.saxutils import escape
@@ -102,11 +103,11 @@ ART = {
     "cricket": ("Cricket", r"cricket|\btest\b|\bashes\b|\bbbl\b|big bash|\bt20\b|\bodi\b", (16, 110, 62), (6, 32, 26)),
     "nfl": ("NFL", r"\bnfl\b|super bowl|redzone", (12, 44, 110), (120, 16, 28)),
     "nba": ("NBA", r"\bnba\b", (214, 92, 20), (60, 18, 10)),
-    "basketball": ("Basketball", r"basketball|\bwnba\b|\bnbl\b|\bwnbl\b|\bncaab\b", (226, 110, 30), (40, 20, 60)),
-    "f1": ("Formula 1", r"\bf1\b|formula (1|one)|grand prix", (200, 16, 24), (20, 20, 24)),
+    "basketball": ("Basketball", r"euroleague|baloncesto|basquete|košark|koszyk|kosárlabda|krepšin|baschet|basketbol|basket\b|μπάσκετ|баскетбол|농구|籃球|basketball|\bwnba\b|\bnbl\b|\bwnbl\b|\bncaab\b", (226, 110, 30), (40, 20, 60)),
+    "f1": ("Formula 1", r"formel ?1|f[oó]rmula 1|formu[lł]a 1|forma-1|формула[ -]1|\bf1\b|formula (1|one)|grand prix", (200, 16, 24), (20, 20, 24)),
     "motorsport": ("Motorsport", r"nascar|motogp|rally|supercars|indycar|motorsport|isle of man|speedway|superbike", (228, 120, 12), (30, 22, 20)),
     "golf": ("Golf", r"golf|\bpga\b|ryder cup|solheim|\bliv\b|masters", (20, 120, 80), (10, 40, 56)),
-    "tennis": ("Tennis", r"tennis|\batp\b|\bwta\b|wimbledon|us open|australian open|roland", (178, 196, 30), (22, 70, 40)),
+    "tennis": ("Tennis", r"\bteniss?\b|tênis|tenisas|теннис|теніс|τένις|테니스|テニス|網球|tennis|\batp\b|\bwta\b|wimbledon|us open|australian open|roland", (178, 196, 30), (22, 70, 40)),
     "rugbyleague": ("Rugby League", r"\bnrl\b|rugby league|state of origin|super league", (40, 140, 60), (10, 30, 40)),
     "rugby": ("Rugby", r"rugby|six nations|premiership rugby", (22, 64, 120), (10, 18, 40)),
     "afl": ("AFL", r"\bafl\b|\baflw\b|\bvfl\b|aussie rules|\bfooty\b", (170, 22, 36), (20, 30, 90)),
@@ -114,13 +115,13 @@ ART = {
     "ufc": ("UFC", r"\bufc\b|\bmma\b|cage warriors", (190, 20, 20), (12, 12, 14)),
     "wwe": ("Wrestling", r"\bwwe\b|\baew\b|wrestling", (130, 20, 150), (20, 10, 40)),
     "baseball": ("Baseball", r"\bmlb\b|baseball", (16, 50, 120), (150, 20, 34)),
-    "hockey": ("Ice Hockey", r"\bnhl\b|hockey", (20, 110, 170), (10, 24, 50)),
+    "hockey": ("Ice Hockey", r"hokej|hokejs|ishockey|eishockey|jääkiekko|jégkorong|хокке[йя]|хоке[йя]|\bnhl\b|hockey", (20, 110, 170), (10, 24, 50)),
     "snooker": ("Snooker", r"snooker|\bpool\b", (14, 100, 70), (40, 14, 14)),
     "cycling": ("Cycling", r"cycling|tour de france|giro|vuelta", (230, 180, 20), (60, 40, 10)),
     "racing": ("Racing", r"racing|\braces\b", (90, 40, 130), (16, 14, 40)),
     "bowls": ("Bowls", r"\bbowls\b", (20, 110, 90), (14, 30, 40)),
     "collegefootball": ("College\nFootball", r"college football|\bncaaf?\b|bowl game", (120, 30, 30), (20, 30, 70)),
-    "football": ("Football", r"premier league|\bpl\b|\befl\b|football|soccer|champions league|uefa|\bfa cup\b|la liga|serie a|bundesliga|\bmls\b|ligue 1|carabao|\bspfl\b|a-league|saturday|goals", (56, 20, 120), (12, 80, 110)),
+    "football": ("Football", r"eredivisie|primeira|super lig|coppa italia|copa del rey|dfb.pokal|coupe de france|scottish prem|saudi pro|efl league|fotbal|f[uú]tbol|futebol|fu(ß|ss)ball|pi[lł]ka no[zż]na|nogomet|fudbal|fotboll|fodbold|jalkapallo|labdar[uú]g|voetbal|calcio|ποδόσφαιρο|футбол|축구|サッカー|足球|bóng đá|sepak ?bola|premier league|\bpl\b|\befl\b|football|soccer|champions league|uefa|\bfa cup\b|la liga|serie a|bundesliga|\bmls\b|ligue 1|carabao|\bspfl\b|a-league|saturday|goals", (56, 20, 120), (12, 80, 110)),
     "news": ("Sports News", r"\bnews\b|sportscenter|first take|get up", (24, 60, 130), (10, 16, 36)),
     "sport": ("Live Sport", None, (30, 60, 120), (14, 16, 30)),
 }
@@ -245,6 +246,7 @@ SEARCH_NAMES = {
     "man utd": "Manchester United", "man city": "Manchester City", "nottm forest": "Nottingham Forest",
     "leicester": "Leicester City", "psg": "Paris SG", "atletico madrid": "Atletico Madrid",
     "hearts": "Heart of Midlothian", "hibs": "Hibernian", "sheff utd": "Sheffield United",
+    "man united": "Manchester United", "atlético": "Atletico Madrid", "internazionale": "Inter Milan",
     "sheff wed": "Sheffield Wednesday", "qpr": "Queens Park Rangers", "west brom": "West Bromwich Albion",
 }
 
@@ -374,6 +376,12 @@ def want_photo(home, away, foot, start, live, sport, title=""):
     if start < now - timedelta(hours=6):
         return
     key = f"{home}|{away}|{start.date()}"
+    if key not in PHOTO_CACHE and key not in PHOTO_WANTED:
+        h, a = team_words(home), team_words(away)
+        for other in list(PHOTO_WANTED) + list(PHOTO_CACHE):  # the same game under other spellings
+            oh, oa, day = other.split("|")
+            if day == str(start.date()) and same_team(h, team_words(oh)) and same_team(a, team_words(oa)):
+                return
     if key not in PHOTO_CACHE:
         rank = (0 if TOP_GAMES.search(title) else 1, start)
         PHOTO_WANTED[key] = min(PHOTO_WANTED.get(key, rank), rank)
@@ -633,24 +641,90 @@ def title_game(prog):
     return prog.replace(t.group(0), f"<title{t.group(1)}>{show}</title><sub-title{t.group(1)}>{game}</sub-title>", 1)
 
 
+CHANNEL = re.compile(r'<channel\b[^>]*?\bid="([^"]+)"[^>]*>(.*?)</channel>', re.S)
+BAD_ICONS = re.compile(r"sms\.cz|a1\.hr|skylife\.co\.kr|psn\.mn/?$|telerama")  # addresses that do not give a picture
+ICONS = {}  # country -> {name: picture address}
+
+
+def second_logo(country, *names):
+    """A channel's logo from another guide of the same country."""
+    import world
+    if not country:
+        return None
+    if country not in ICONS:
+        ICONS[country] = {}
+        try:
+            xml = gzip.decompress(get(world.IEPG.format(country))).decode("utf-8", "replace")
+            for m in CHANNEL.finditer(xml):
+                shown, icon = re.search(r"<display-name[^>]*>([^<]*)", m.group(2)), re.search(r'<icon src="(https://[^"]+)"', m.group(2))
+                if shown and icon:
+                    ICONS[country].setdefault(world.icon_key(unescape(shown.group(1))), unescape(icon.group(1)))
+        except Exception as e:
+            print(f"logos {country}: {e}", file=sys.stderr)
+    return next((ICONS[country][k] for k in map(world.icon_key, names) if k in ICONS[country]), None)
+
+
+SHORT_GAME = 50  # minutes; anything shorter than this is a highlights show
+
+
+def world_game(p, start):
+    """A listing in another language that is about a known fixture gets the competition and the teams in
+    English, so the game carries the same name and header on every station."""
+    import headers
+    text = {k: unescape(m.group(1)).strip() if (m := re.search(rf"<{k}[^>]*>([^<]*)", p)) else "" for k in ("title", "sub-title", "desc")}
+    sp = re.search(r'stop="([^"]+)"', p)
+    stop = when(sp.group(1)) if sp else start + timedelta(hours=2)
+    game = headers.spot(text["title"], text["sub-title"], text["desc"], start, stop)
+    if not game:
+        return p
+    comp, home, away, sport, live = game
+    show = f"Live {comp}" if live else f"{comp} Highlights" if stop - start < timedelta(minutes=SHORT_GAME) else comp
+    names = f"{home} v {away}" if sport == "soccer" else f"{away} at {home}"
+    p = re.sub(r"\s*<sub-title[^>]*>.*?</sub-title>|\s*<sub-title[^>]*/>", "", p, flags=re.S)
+    return re.sub(r"<title[^>]*>[^<]*</title>",
+                  lambda _: f'<title lang="en">{escape(show)}</title><sub-title lang="en">{escape(names)}</sub-title>', p, count=1)
+
+
+TAKEN_IDS = set()  # channel ids that the earlier parts of the guide already use
+
+
 def build_world():
     """Rights-holding sports channels in other countries (see world.py)."""
     import world
     index = world.load_logo_index()
     now = datetime.now(timezone.utc)
     first, last = now - timedelta(hours=6), now + timedelta(days=world.DAYS)
-    chans, progs, seen, cache = [], [], set(), {}
-    for src in world.SOURCES:
+    chans, progs, seen, cache, taken = [], [], set(), {}, set(TAKEN_IDS)
+    uses = Counter(src["url"] for src in world.SOURCES)
+    for number, src in enumerate(world.SOURCES):
         try:
             if src["url"] not in cache:
                 cache[src["url"]] = gzip.decompress(get(src["url"])).decode("utf-8", "replace")
             xml = cache[src["url"]]
         except Exception as e:
             print(f"{src['tag']} failed: {e}", file=sys.stderr)
+            uses[src["url"]] -= 1
             continue
-        want, ids = re.compile(src["names"]), {}
-        for m in re.finditer(r'<channel id="([^"]+)">\s*<display-name[^>]*>([^<]*)', xml):
-            raw = unescape(m.group(2)).strip()
+        uses[src["url"]] -= 1
+        if not uses[src["url"]]:
+            del cache[src["url"]]
+        want, ids, out_id, general = re.compile(src["names"]), {}, {}, set()
+        listed, found = None, list(CHANNEL.finditer(xml))
+        if number >= world.FIRST_LIVE_ONLY:  # only channels with listings; of two entries for one channel, the fuller one
+            listed = Counter()
+            for m in re.finditer(r"<programme\b[^>]*>", xml):
+                c, st = re.search(r'channel="([^"]+)"', m.group(0)), re.search(r'start="([^"]+)"', m.group(0))
+                try:
+                    if c and st and first <= when(st.group(1)) <= last:
+                        listed[unescape(c.group(1))] += 1
+                except ValueError:
+                    pass
+            found = sorted((m for m in found if listed[unescape(m.group(1))]), key=lambda m: -listed[unescape(m.group(1))])
+        for m in found:
+            shown = re.search(r"<display-name[^>]*>([^<]*)", m.group(2))
+            if not shown:
+                continue
+            raw = unescape(shown.group(1)).strip()
             if src.get("strip"):
                 raw = re.sub(src["strip"], "", raw)
             if not want.match(raw) or m.group(1) in ids:
@@ -660,17 +734,25 @@ def build_world():
                 continue
             seen.add(name)
             ids[m.group(1)] = name
-            chans.append(f'  <channel id="{escape(m.group(1), {chr(34): "&quot;"})}"><display-name>{escape(name)}</display-name></channel>')
+            cid = m.group(1) if m.group(1) not in taken else f"{m.group(1)}.{src['cc']}2"
+            taken.add(cid)
+            out_id[m.group(1)] = cid
+            chans.append(f'  <channel id="{escape(unescape(cid), {chr(34): "&quot;"})}"><display-name>{escape(name)}</display-name></channel>')
             logo = world.logo_for(name, src, index) or world.logo_for(base, src, index)
+            theirs = re.search(r'<icon src="(https://[^"]+)"', m.group(2))
+            theirs = urllib.parse.quote(unescape(theirs.group(1)), safe=":/?&=%+,;~@!$()*'#") if theirs and not BAD_ICONS.search(theirs.group(1)) else None
+            logo = logo or theirs or world.brand_logo(name, index) or second_logo(src.get("icons"), raw, name)
             if logo:
-                CHANNEL_LOGOS[m.group(1)] = logo
-            if name in src.get("general", ()):
-                NO_FALLBACK_ART.add(m.group(1))
+                CHANNEL_LOGOS[cid] = logo
+            if world.is_general(name, src):
+                NO_FALLBACK_ART.add(cid)
+                general.add(m.group(1))
         got = []
-        for m in re.finditer(r"<programme [^>]*>.*?</programme>", xml, re.S):
+        for m in re.finditer(r"<programme\b[^>]*>.*?</programme>", xml, re.S):
             head = m.group(0)[:m.group(0).index(">")]
             c = re.search(r'channel="([^"]+)"', head)
-            if not c or unescape(c.group(1)) not in ids and c.group(1) not in ids:
+            key = c and (c.group(1) if c.group(1) in ids else unescape(c.group(1)) if unescape(c.group(1)) in ids else None)
+            if not key:
                 continue
             st = re.search(r'start="([^"]+)"', head)
             try:
@@ -679,13 +761,18 @@ def build_world():
             except ValueError:
                 continue
             p = m.group(0)
+            if out_id[key] != key:
+                p = p.replace(f'channel="{c.group(1)}"', f'channel="{escape(unescape(out_id[key]), {chr(34): "&quot;"})}"', 1)
             if src.get("spanish"):
                 p = world.clean_spanish(p)
             p = re.sub(r"\s*<icon [^>]*/>", "", p)
+            p = world_game(title_game(p), when(st.group(1)))
             if src.get("trim"):
-                p = re.sub(r"(<desc[^>]*>)([^<]{240})[^<]*", lambda d: d.group(1) + d.group(2).rsplit(" ", 1)[0] + "…", p)
-                p = re.sub(r"\s*<(credits|rating|video|audio|episode-num|previously-shown|star-rating|length|country|date)\b[^>]*(/>|>.*?</\1>)", "", p, flags=re.S)
-            got.append("  " + title_game(p))
+                p = re.sub(r"(<desc[^>]*>)([^<]{160})[^<]*", lambda d: d.group(1) + d.group(2).rsplit(" ", 1)[0] + "…", p)
+                p = re.sub(r"\s*<(credits|rating|video|audio|episode-num|previously-shown|star-rating|length|country|date|url|premiere|new)\b[^>]*(/>|>.*?</\1>)", "", p, flags=re.S)
+            if key in general:
+                p = re.sub(r"\s*<(desc|category)\b[^>]*(/>|>.*?</\1>)", "", p, flags=re.S)
+            got.append("  " + re.sub(r">\s+<", "><", p))
         print(f"  {src['tag']}: {len(ids)} channels, {len(got)} programmes")
         progs += add_art(tidy(got))
     return chans, progs
@@ -729,6 +816,8 @@ def build_au_fta():
 
 LOGO_BASE = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/"
 CHANNEL_LOGOS = {  # channel id -> logo, so a channel shows its logo as soon as the guide is added
+    "mjh-redbull-tv": "international/red-bull-tv-int.png", "mjh-al-jazeera": "united-kingdom/aljazeera-uk.png",
+    "mjh-bbc-news": "united-kingdom/bbc-news-hz-uk.png",
     "FSN": "australia/fox-sports-news-au.png", "FS1": "australia/fox-sports-cricket-501-au.png",
     "SP2": "australia/fox-sports-league-502-au.png", "FS3": "australia/fox-sports-503-au.png",
     "FAF": "australia/fox-sports-footy-504-au.png", "FSP": "australia/fox-sports-505-au.png",
@@ -799,7 +888,8 @@ def channel_logos(chans):
             path = next((f"australia/{f}.png" for pat, f in FTA_LOGOS if re.search(pat, cid)), None)
         if path:
             c = re.sub(r'\s*<icon [^>]*/>', "", c)
-            c = c.replace("</channel>", f'<icon src="{LOGO_BASE}{path}"/></channel>', 1)
+            address = path if path.startswith("https://") else LOGO_BASE + path
+            c = c.replace("</channel>", f'<icon src="{escape(address, {chr(34): "&quot;"})}"/></channel>', 1)
         names = re.findall(r"<display-name[^>]*>([^<]*)</display-name>", c)
         extra = [n.upper() for n in names[:1] if n.upper() not in names]
         if extra:
@@ -868,6 +958,7 @@ def main():
                 ok += 1
             chans += c
             progs += p
+            TAKEN_IDS.update(re.findall(r'<channel\b[^>]*?\bid="([^"]+)"', "".join(c)))
         except Exception as e:
             print(f"{name} failed: {e}", file=sys.stderr)
     if not ok:

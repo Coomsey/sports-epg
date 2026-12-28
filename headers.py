@@ -21,6 +21,7 @@ LEAGUES = [
     (r"\bnrl\b|rugby league|state of origin", "rugby-league", ["3"]),
     (r"women'?s super league|\bwsl\b", "soccer", ["eng.w.1"]),
     (r"women'?s champions league", "soccer", ["uefa.wchampions"]),
+    (r"afc champions", "soccer", ["afc.champions"]),
     (r"champions league", "soccer", ["uefa.champions"]),
     (r"conference league", "soccer", ["uefa.europa.conf"]),
     (r"europa", "soccer", ["uefa.europa"]),
@@ -29,6 +30,11 @@ LEAGUES = [
     (r"premier league|super sunday|\bsnf\b|\bmnf\b|friday night football|\bpl\b", "soccer", ["eng.1"]),
     (r"\befl\b|championship|league one|league two", "soccer", ["eng.2", "eng.3", "eng.4"]),
     (r"spfl|scottish", "soccer", ["sco.1"]),
+    (r"nations league", "soccer", ["uefa.nations"]),
+    (r"copa del rey", "soccer", ["esp.copa_del_rey"]), (r"la ?liga 2", "soccer", ["esp.2"]),
+    (r"coppa italia", "soccer", ["ita.coppa_italia"]), (r"serie b", "soccer", ["ita.2"]),
+    (r"dfb.pokal", "soccer", ["ger.dfb_pokal"]), (r"2\. bundesliga", "soccer", ["ger.2"]),
+    (r"coupe de france", "soccer", ["fra.coupe_de_france"]), (r"ligue 2", "soccer", ["fra.2"]),
     (r"la ?liga|laliga", "soccer", ["esp.1"]),
     (r"serie a", "soccer", ["ita.1"]),
     (r"bundesliga", "soccer", ["ger.1"]),
@@ -154,6 +160,127 @@ def logo(address):
             continue
     LOGOS[address] = img
     return img
+
+
+# ---- games in other languages ---------------------------------------------------------
+# (ESPN sport, league code, the name the guide gives the competition)
+SPOT_BOARDS = [
+    ("soccer", "eng.1", "Premier League"), ("soccer", "eng.2", "EFL Championship"), ("soccer", "eng.3", "EFL League One"),
+    ("soccer", "eng.4", "EFL League Two"), ("soccer", "eng.fa", "FA Cup"), ("soccer", "eng.league_cup", "Carabao Cup"),
+    ("soccer", "sco.1", "Scottish Premiership"), ("soccer", "uefa.champions", "Champions League"),
+    ("soccer", "uefa.europa", "Europa League"), ("soccer", "uefa.europa.conf", "Conference League"),
+    ("soccer", "uefa.nations", "Nations League"), ("soccer", "esp.1", "LaLiga"), ("soccer", "esp.2", "LaLiga 2"),
+    ("soccer", "esp.copa_del_rey", "Copa del Rey"), ("soccer", "ita.1", "Serie A"), ("soccer", "ita.2", "Serie B"),
+    ("soccer", "ita.coppa_italia", "Coppa Italia"), ("soccer", "ger.1", "Bundesliga"), ("soccer", "ger.2", "2. Bundesliga"),
+    ("soccer", "ger.dfb_pokal", "DFB-Pokal"), ("soccer", "fra.1", "Ligue 1"), ("soccer", "fra.2", "Ligue 2"),
+    ("soccer", "fra.coupe_de_france", "Coupe de France"), ("soccer", "ned.1", "Eredivisie"), ("soccer", "por.1", "Primeira Liga"),
+    ("soccer", "tur.1", "Super Lig"), ("soccer", "ksa.1", "Saudi Pro League"), ("soccer", "aus.1", "A-League"),
+    ("soccer", "afc.champions", "AFC Champions League"),
+    ("basketball", "nba", "NBA"), ("football", "nfl", "NFL"), ("hockey", "nhl", "NHL"), ("baseball", "mlb", "MLB"),
+]
+OTHER_SPORT = re.compile(
+    r"basket|kosark|koszyk|kosarlabda|krepsin|mpasket|баскет|μπασκετ|籃球|농구|euroleag|eurolig|evrolig|euroliig|euroliga|aba lig"
+    r"|handbal|handball|handbol|hand-?ball|rukomet|haz[ae]na|pilka reczna|kezilabda|гандбол|futsal|футзал|voll?ey|volei|odbojk|siatk|волейб"
+    r"|hockey|hokej|hokey|хокке|хокей|jaakiekko|jegkorong|rugby|рагб|regbi|waterpolo|water polo|e-?sport|efootball|ea sports fc \d")
+WOMEN = re.compile(r"\bwomen|femin|femen|feminin|\bfrauen|\bdamen|\bdamer|\bdames\b|\bkvinn|\bkvind|\bzen[eya]?\b|\bzien\b|\bkobiet|\bnaiset|\bnoi\b|жен|жін|γυναικ|\(z\)|\(k\)|\(w\)|\bwsl\b|\bnwsl\b", re.I)
+SEPARATOR = re.compile(r"\s+(?:-|–|—|x|vs?\.?|/|gegen|contre)\s+", re.I)
+EXTRA_NAMES = {"munchen": "munich", "monachium": "munich", "munique": "munich", "utd": "united", "marsylia": "marseille",
+               "lipsk": "leipzig", "londyn": "", "olympique lyon": "lyon", "wolverhampton": "wolverhampton wanderers",
+               "inter milan": "internazionale", "sporting cp": "sporting", "liverpul": "liverpool", "mediolan": "milan",
+               "man": "manchester", "b": "bayern", "neapol": "napoli", "rzym": "roma", "turin": "torino"}
+CYRILLIC = {"а": "a", "б": "b", "в": "v", "г": "g", "ґ": "g", "д": "d", "е": "e", "є": "e", "ё": "e", "ж": "j", "з": "z", "и": "i",
+            "і": "i", "ї": "i", "й": "i", "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t",
+            "у": "u", "ү": "u", "ў": "u", "ф": "f", "х": "h", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "sh", "ы": "i", "э": "e",
+            "ю": "yu", "я": "ya", "ь": "", "ъ": "", "'": "", "ʼ": "",
+            "α": "a", "β": "v", "γ": "g", "δ": "d", "ε": "e", "ζ": "z", "η": "i", "θ": "th", "ι": "i", "κ": "k", "λ": "l", "μ": "m",
+            "ν": "n", "ξ": "x", "ο": "o", "π": "p", "ρ": "r", "σ": "s", "ς": "s", "τ": "t", "υ": "i", "φ": "f", "χ": "h", "ψ": "ps", "ω": "o"}
+GAMES = []
+
+
+def plain(text):
+    """Lower case without accents; Cyrillic and Greek stay in their letters."""
+    text = unicodedata.normalize("NFKD", unescape(text or "").lower())
+    return "".join(c for c in text if not unicodedata.combining(c)).replace("ł", "l").replace("ø", "o").replace("đ", "d").replace("ı", "i")
+
+
+def spell(name):
+    """A club name from another language in the letters and words that English listings use."""
+    name = plain(name)
+    if re.search(r"[α-ωа-яґєіїў]", name):
+        name = "".join(CYRILLIC.get(c, c) for c in name).replace("mp", "b") if re.search(r"[α-ω]", name) else "".join(CYRILLIC.get(c, c) for c in name)
+    name = " ".join(re.sub(r"[^a-z0-9& ]", " ", name).split())
+    return " ".join(EXTRA_NAMES.get(w, w) for w in EXTRA_NAMES.get(name, name).split())
+
+
+def load_games():
+    if not GAMES:
+        for sport, league, comp in SPOT_BOARDS:
+            GAMES.extend((when, comp, sport, h, a) for when, h, a in board(sport, league))
+        GAMES.sort(key=lambda g: g[0])
+    return GAMES
+
+
+def alike(listing, side):
+    """For names spelled out from another alphabet: does it sound like this club?"""
+    from difflib import SequenceMatcher
+    mine = "".join(listing.split())
+    return len(mine) > 3 and any(SequenceMatcher(None, mine, "".join(sorted_name)).ratio() >= 0.74
+                                 for sorted_name in (plain(side["short"]).replace(" ", ""), plain(side["full"]).replace(" ", "")))
+
+
+def sides(text):
+    """Every 'A - B' in a listing, with the round, date or competition around it cut away."""
+    text = re.sub(r"[\"“”„«»]", "", unescape(text or ""))
+    found = []
+    for m in SEPARATOR.finditer(text):
+        for cut in (r"[:;,|·()\[\]]|\.\s", r"[:;|·()\[\]]"):
+            left = [s for s in re.split(cut, text[:m.start()]) if s.strip()]
+            right = [s for s in re.split(cut, text[m.end():]) if s.strip()]
+            if not left or not right:
+                continue
+            a = SEPARATOR.split(left[-1])[-1].strip()
+            b = re.sub(r"\s+\d[\d/.\-']*.*$", "", SEPARATOR.split(right[0])[0]).strip()
+            if a and b and len(a) <= 45 and len(b) <= 45 and (a, b) not in found:
+                found.append((a, b))
+    return found
+
+
+def side_name(side):
+    """The short name, unless it ends in a lone letter ("Melbourne V")."""
+    short = side["short"] or side["full"]
+    return side["full"] if re.search(r"\s[A-Z]$", short) else short
+
+
+def spot(title, sub, desc, start, stop):
+    """The fixture that a listing in any language is about: (competition, home, away, sport, live) or None."""
+    from bisect import bisect_left
+    pairs = sides(sub) + sides(title)
+    if not pairs:
+        return None
+    words = plain(f"{title} {sub} {desc}")
+    if WOMEN.search(words):
+        return None
+    other = bool(OTHER_SPORT.search(words))
+    games = load_games()
+    times = [g[0] for g in games]
+    span = timedelta(hours=36)
+    near = games[bisect_left(times, start - span):bisect_left(times, start + timedelta(hours=6))]
+    for close in (False, True):  # first the names as written, then by sound for other alphabets
+        for a, b in pairs:
+            foreign = bool(re.search(r"[α-ωа-яґєіїў]", plain(a + b)))
+            if close and not foreign:
+                continue
+            a2, b2 = spell(a), spell(b)
+            if len(a2) < 3 or len(b2) < 3:
+                continue
+            test = alike if close else matches
+            for when, comp, sport, h, away in near:
+                if sport == "soccer" and other:
+                    continue
+                if (test(a2, h) and test(b2, away)) or (test(a2, away) and test(b2, h)):
+                    live = start <= when + timedelta(minutes=20) and stop >= when + timedelta(minutes=70)
+                    return comp, side_name(h), side_name(away), sport, live
+    return None
 
 
 # ---- recurring shows ------------------------------------------------------------------

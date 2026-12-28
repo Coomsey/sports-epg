@@ -1,0 +1,1565 @@
+{
+ "Premier League": {
+  "source": "https://www.premierleague.com/en/news/3703577",
+  "tv": {
+   "AL": [
+    "DigitAlb SuperSport"
+   ],
+   "AT": [
+    "Sky Sport"
+   ],
+   "DE": [
+    "Sky Sport"
+   ],
+   "BE": [
+    "Play Sports"
+   ],
+   "BG": [
+    "Nova",
+    "Diema Sport"
+   ],
+   "HR": [
+    "Arena Sport"
+   ],
+   "ME": [
+    "Arena Sport"
+   ],
+   "MK": [
+    "Arena Sport"
+   ],
+   "RS": [
+    "Arena Sport"
+   ],
+   "SI": [
+    "Arena Sport"
+   ],
+   "CY": [
+    "Cytavision"
+   ],
+   "CZ": [
+    "Canal+ Sport"
+   ],
+   "SK": [
+    "Canal+ Sport"
+   ],
+   "FR": [
+    "Canal+"
+   ],
+   "LU": [
+    "Canal+"
+   ],
+   "PL": [
+    "Canal+"
+   ],
+   "DK": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "FI": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "NL": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "NO": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "SE": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "EE": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "LV": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "LT": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "GR": [
+    "Novasports"
+   ],
+   "HU": [
+    "Spíler",
+    "TV2"
+   ],
+   "IS": [
+    "Stöð 2 Sport"
+   ],
+   "IL": [
+    "Sport 1"
+   ],
+   "IE": [
+    "Sky Sports",
+    "TNT Sports",
+    "Premier Sports"
+   ],
+   "GB": [
+    "Sky Sports",
+    "TNT Sports",
+    "BBC"
+   ],
+   "IT": [
+    "Sky Sport"
+   ],
+   "MT": [
+    "TSN Malta"
+   ],
+   "PT": [
+    "DAZN"
+   ],
+   "ES": [
+    "DAZN"
+   ],
+   "CH": [
+    "Canal+",
+    "Sky Sport"
+   ],
+   "TR": [
+    "beIN Sports"
+   ],
+   "MENA": [
+    "beIN Sports"
+   ],
+   "RO": [
+    "Digi Sport",
+    "Prima Sport"
+   ],
+   "UA": [
+    "Setanta Sports"
+   ],
+   "GE": [
+    "Setanta Sports"
+   ],
+   "AM": [
+    "Setanta Sports"
+   ],
+   "AZ": [
+    "Setanta Sports"
+   ],
+   "KZ": [
+    "Setanta Sports"
+   ],
+   "AU": [
+    "Stan Sport"
+   ],
+   "TH": [
+    "beIN Sports",
+    "Mono"
+   ],
+   "CN": [
+    "Migu"
+   ],
+   "TW": [
+    "ELTA Sports"
+   ],
+   "HK": [
+    "Now Sports"
+   ],
+   "ID": [
+    "SCTV",
+    "Vidio",
+    "Champions TV"
+   ],
+   "JP": [
+    "U-Next"
+   ],
+   "MY": [
+    "Astro"
+   ],
+   "MN": [
+    "Premier Sports Network"
+   ],
+   "NZ": [
+    "Sky Sport"
+   ],
+   "SG": [
+    "Hub Premier"
+   ],
+   "IN": [
+    "Star Sports",
+    "JioHotstar"
+   ],
+   "BD": [
+    "Star Sports",
+    "JioHotstar"
+   ],
+   "PK": [
+    "Star Sports",
+    "JioHotstar"
+   ],
+   "KR": [
+    "Coupang Play"
+   ],
+   "VN": [
+    "FPT Play"
+   ],
+   "AFRICA": [
+    "SuperSport",
+    "Canal+"
+   ],
+   "BR": [
+    "ESPN"
+   ],
+   "LATAM": [
+    "ESPN"
+   ],
+   "CARIB": [
+    "ESPN"
+   ],
+   "CA": [
+    "Fubo"
+   ],
+   "MX": [
+    "Fox Sports",
+    "TNT Sports"
+   ],
+   "US": [
+    "NBC",
+    "USA Network",
+    "Peacock"
+   ]
+  }
+ },
+ "Champions League": {
+  "source": "https://www.uefa.com/uefachampionsleague/news/ (broadcast partners)",
+  "tv": {
+   "AL": [
+    "Tring Sport",
+    "Top Channel"
+   ],
+   "AM": [
+    "Fast Sports"
+   ],
+   "AT": [
+    "Sky Sport",
+    "Canal+",
+    "ORF",
+    "ServusTV"
+   ],
+   "AZ": [
+    "CBC Sport"
+   ],
+   "BE": [
+    "VTM",
+    "RTL",
+    "Pickx",
+    "Play Sports"
+   ],
+   "BA": [
+    "Arena Sport"
+   ],
+   "HR": [
+    "Arena Sport"
+   ],
+   "ME": [
+    "Arena Sport"
+   ],
+   "MK": [
+    "Arena Sport"
+   ],
+   "RS": [
+    "Arena Sport"
+   ],
+   "BG": [
+    "bTV",
+    "RING",
+    "MAX Sport"
+   ],
+   "CY": [
+    "Cytavision"
+   ],
+   "CZ": [
+    "Nova Sport"
+   ],
+   "SK": [
+    "Nova Sport"
+   ],
+   "DK": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "SE": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "EE": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "LV": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "LT": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "FI": [
+    "MTV Urheilu"
+   ],
+   "FR": [
+    "Canal+"
+   ],
+   "GE": [
+    "Setanta Sports",
+    "Silk Sport"
+   ],
+   "DE": [
+    "DAZN",
+    "Prime Video"
+   ],
+   "GR": [
+    "Magenta Sport",
+    "Cosmote Sport",
+    "MEGA"
+   ],
+   "HU": [
+    "RTL",
+    "Sport 1"
+   ],
+   "IS": [
+    "Stöð 2 Sport",
+    "Viaplay"
+   ],
+   "IL": [
+    "Sport 5"
+   ],
+   "IT": [
+    "Sky Sport",
+    "Prime Video"
+   ],
+   "KZ": [
+    "Q Sport",
+    "QazSport"
+   ],
+   "LU": [
+    "RTL",
+    "DAZN"
+   ],
+   "MT": [
+    "TVMSport"
+   ],
+   "NL": [
+    "Ziggo Sport"
+   ],
+   "NO": [
+    "TV 2 Sport"
+   ],
+   "PL": [
+    "Canal+",
+    "TVP"
+   ],
+   "PT": [
+    "Sport TV",
+    "DAZN"
+   ],
+   "IE": [
+    "RTÉ",
+    "Premier Sports",
+    "Virgin Media"
+   ],
+   "RO": [
+    "Digi Sport",
+    "Prima Sport"
+   ],
+   "RU": [
+    "Okko"
+   ],
+   "SI": [
+    "Kanal A",
+    "Sport Klub"
+   ],
+   "ES": [
+    "M+ Liga de Campeones"
+   ],
+   "CH": [
+    "blue Sport",
+    "SRF",
+    "RTS",
+    "RSI"
+   ],
+   "TR": [
+    "TRT"
+   ],
+   "UA": [
+    "Megogo"
+   ],
+   "GB": [
+    "TNT Sports",
+    "Prime Video"
+   ],
+   "MENA": [
+    "beIN Sports"
+   ],
+   "HK": [
+    "beIN Sports"
+   ],
+   "ID": [
+    "beIN Sports"
+   ],
+   "MY": [
+    "beIN Sports"
+   ],
+   "PH": [
+    "beIN Sports"
+   ],
+   "SG": [
+    "beIN Sports"
+   ],
+   "TH": [
+    "beIN Sports"
+   ],
+   "AFRICA": [
+    "SuperSport",
+    "Canal+"
+   ],
+   "AR": [
+    "Fox Sports",
+    "ESPN"
+   ],
+   "BR": [
+    "TNT",
+    "SBT"
+   ],
+   "CA": [
+    "DAZN",
+    "OneSoccer"
+   ],
+   "CARIB": [
+    "Flow Sports"
+   ],
+   "LATAM": [
+    "ESPN"
+   ],
+   "MX": [
+    "Fox Sports"
+   ],
+   "US": [
+    "TUDN",
+    "CBS Sports",
+    "Paramount+"
+   ],
+   "AU": [
+    "Stan Sport"
+   ],
+   "BD": [
+    "Sony Ten"
+   ],
+   "PK": [
+    "Sony Ten"
+   ],
+   "IN": [
+    "Sony Ten"
+   ],
+   "CN": [
+    "iQIYI"
+   ],
+   "JP": [
+    "WOWOW"
+   ],
+   "MN": [
+    "Premier Sports Network"
+   ],
+   "NZ": [
+    "DAZN"
+   ],
+   "KR": [
+    "SPOTV"
+   ],
+   "TW": [
+    "ELTA Sports"
+   ],
+   "VN": [
+    "SCTV",
+    "VTV"
+   ]
+  }
+ },
+ "Formula 1": {
+  "source": "https://www.formula1.com/en/information/f1-broadcast-information",
+  "tv": {
+   "AFRICA": [
+    "SuperSport"
+   ],
+   "AL": [
+    "SuperSport"
+   ],
+   "AM": [
+    "Fast Sports"
+   ],
+   "AU": [
+    "Fox Sports"
+   ],
+   "AT": [
+    "ServusTV",
+    "ORF",
+    "Sky Sport"
+   ],
+   "AZ": [
+    "İdman TV"
+   ],
+   "BE": [
+    "RTL",
+    "Tipik",
+    "Play Sports"
+   ],
+   "BA": [
+    "Arena Sport"
+   ],
+   "ME": [
+    "Arena Sport"
+   ],
+   "RS": [
+    "Arena Sport"
+   ],
+   "BR": [
+    "Globo",
+    "SporTV"
+   ],
+   "BG": [
+    "Nova Sport",
+    "Diema Sport"
+   ],
+   "CA": [
+    "TSN",
+    "RDS",
+    "Noovo"
+   ],
+   "CN": [
+    "Shanghai TV",
+    "Guangdong TV",
+    "Tencent"
+   ],
+   "TW": [
+    "Videoland",
+    "ELTA Sports"
+   ],
+   "HR": [
+    "RTL"
+   ],
+   "CY": [
+    "Omega TV"
+   ],
+   "CZ": [
+    "Nova Sport"
+   ],
+   "SK": [
+    "Nova Sport"
+   ],
+   "DK": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "FI": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "IS": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "NL": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "SE": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "EE": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "LV": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "LT": [
+    "Go3 Sport",
+    "TV3"
+   ],
+   "GE": [
+    "Setanta Sports"
+   ],
+   "UA": [
+    "Setanta Sports"
+   ],
+   "KZ": [
+    "Setanta Sports"
+   ],
+   "FR": [
+    "Canal+"
+   ],
+   "DE": [
+    "Sky Sport",
+    "RTL"
+   ],
+   "GR": [
+    "ANT1"
+   ],
+   "HK": [
+    "beIN Sports"
+   ],
+   "ID": [
+    "beIN Sports"
+   ],
+   "MY": [
+    "beIN Sports"
+   ],
+   "PH": [
+    "beIN Sports"
+   ],
+   "SG": [
+    "beIN Sports"
+   ],
+   "TH": [
+    "beIN Sports"
+   ],
+   "TR": [
+    "beIN Sports"
+   ],
+   "MENA": [
+    "beIN Sports"
+   ],
+   "HU": [
+    "M4 Sport"
+   ],
+   "IN": [
+    "FanCode"
+   ],
+   "IL": [
+    "Sport 5"
+   ],
+   "IT": [
+    "Sky Sport",
+    "TV8"
+   ],
+   "JP": [
+    "Fuji TV"
+   ],
+   "LATAM": [
+    "ESPN"
+   ],
+   "MK": [
+    "Sport Klub",
+    "Kanal A"
+   ],
+   "SI": [
+    "Sport Klub",
+    "Kanal A"
+   ],
+   "MX": [
+    "Sky Sports",
+    "TUDN"
+   ],
+   "NZ": [
+    "Sky Sport"
+   ],
+   "NO": [
+    "V Sport 1"
+   ],
+   "PL": [
+    "Eleven Sports"
+   ],
+   "PT": [
+    "DAZN"
+   ],
+   "ES": [
+    "DAZN"
+   ],
+   "RO": [
+    "Antena"
+   ],
+   "KR": [
+    "Coupang Play"
+   ],
+   "CH": [
+    "SRF",
+    "RTS",
+    "RSI",
+    "Sky Sport"
+   ],
+   "GB": [
+    "Sky Sports",
+    "Channel 4"
+   ],
+   "IE": [
+    "Sky Sports",
+    "Channel 4"
+   ],
+   "US": [
+    "Apple TV"
+   ],
+   "VN": [
+    "TV360"
+   ]
+  }
+ },
+ "Australian Open tennis": {
+  "source": "https://www.tennistourcalendar.com",
+  "tv": {
+   "AU": [
+    "Channel 9",
+    "9Gem",
+    "Stan Sport"
+   ],
+   "NZ": [
+    "Sky Sport",
+    "Three"
+   ],
+   "US": [
+    "ESPN",
+    "Tennis Channel"
+   ],
+   "CA": [
+    "TSN",
+    "RDS"
+   ],
+   "GB": [
+    "TNT Sports"
+   ],
+   "IE": [
+    "TNT Sports"
+   ],
+   "AT": [
+    "Eurosport"
+   ],
+   "BA": [
+    "Eurosport"
+   ],
+   "BG": [
+    "Eurosport"
+   ],
+   "CZ": [
+    "Eurosport"
+   ],
+   "DE": [
+    "Eurosport"
+   ],
+   "DK": [
+    "Eurosport"
+   ],
+   "ES": [
+    "Eurosport"
+   ],
+   "FI": [
+    "Eurosport"
+   ],
+   "FR": [
+    "Eurosport"
+   ],
+   "GR": [
+    "Eurosport"
+   ],
+   "HR": [
+    "Eurosport"
+   ],
+   "HU": [
+    "Eurosport"
+   ],
+   "IT": [
+    "Eurosport"
+   ],
+   "NL": [
+    "Eurosport"
+   ],
+   "NO": [
+    "Eurosport"
+   ],
+   "PL": [
+    "Eurosport"
+   ],
+   "PT": [
+    "Eurosport"
+   ],
+   "RO": [
+    "Eurosport"
+   ],
+   "RS": [
+    "Eurosport"
+   ],
+   "SE": [
+    "Eurosport"
+   ],
+   "SI": [
+    "Eurosport"
+   ],
+   "SK": [
+    "Eurosport"
+   ],
+   "TR": [
+    "Eurosport"
+   ],
+   "CH": [
+    "SRF",
+    "RTS",
+    "Eurosport"
+   ],
+   "CN": [
+    "CCTV"
+   ],
+   "JP": [
+    "WOWOW"
+   ],
+   "KR": [
+    "tvN Sports"
+   ],
+   "TW": [
+    "Sportcast"
+   ],
+   "HK": [
+    "beIN Sports"
+   ],
+   "ID": [
+    "beIN Sports"
+   ],
+   "MY": [
+    "beIN Sports"
+   ],
+   "PH": [
+    "beIN Sports"
+   ],
+   "SG": [
+    "beIN Sports"
+   ],
+   "TH": [
+    "beIN Sports"
+   ],
+   "MENA": [
+    "beIN Sports"
+   ],
+   "VN": [
+    "TV360"
+   ],
+   "IN": [
+    "Sony Ten"
+   ],
+   "PK": [
+    "Sony Ten"
+   ],
+   "BD": [
+    "Sony Ten"
+   ],
+   "LATAM": [
+    "ESPN"
+   ],
+   "CARIB": [
+    "ESPN"
+   ],
+   "AFRICA": [
+    "SuperSport",
+    "Canal+"
+   ]
+  }
+ },
+ "NBA": {
+  "source": "https://www.wikiwand.com/en/articles/National_Basketball_Association_international_broadcasters",
+  "tv": {
+   "AU": [
+    "ESPN",
+    "NBL"
+   ],
+   "LATAM": [
+    "ESPN",
+    "TNT"
+   ],
+   "AL": [
+    "Tring Sport"
+   ],
+   "AM": [
+    "Setanta Sports"
+   ],
+   "AZ": [
+    "Setanta Sports"
+   ],
+   "GE": [
+    "Setanta Sports"
+   ],
+   "KZ": [
+    "Setanta Sports"
+   ],
+   "DE": [
+    "Sky Sport"
+   ],
+   "AT": [
+    "Sky Sport"
+   ],
+   "CH": [
+    "Sky Sport"
+   ],
+   "IT": [
+    "Sky Sport"
+   ],
+   "GB": [
+    "Sky Sport"
+   ],
+   "IE": [
+    "Sky Sport"
+   ],
+   "BA": [
+    "Arena Sport"
+   ],
+   "ME": [
+    "Arena Sport"
+   ],
+   "MK": [
+    "Arena Sport"
+   ],
+   "RS": [
+    "Arena Sport"
+   ],
+   "BE": [
+    "DAZN"
+   ],
+   "LU": [
+    "DAZN"
+   ],
+   "ES": [
+    "DAZN"
+   ],
+   "BG": [
+    "Diema Sport"
+   ],
+   "HR": [
+    "Sport Klub"
+   ],
+   "SI": [
+    "Sport Klub"
+   ],
+   "CY": [
+    "Cytavision"
+   ],
+   "CZ": [
+    "Nova Sport"
+   ],
+   "SK": [
+    "Nova Sport"
+   ],
+   "DK": [
+    "6'eren"
+   ],
+   "EE": [
+    "Go3 Sport"
+   ],
+   "LV": [
+    "Go3 Sport"
+   ],
+   "LT": [
+    "Go3 Sport"
+   ],
+   "FI": [
+    "TV5"
+   ],
+   "FR": [
+    "beIN Sports"
+   ],
+   "GR": [
+    "Cosmote Sport"
+   ],
+   "HU": [
+    "Sport 1"
+   ],
+   "IS": [
+    "Stöð 2 Sport"
+   ],
+   "NL": [
+    "ESPN"
+   ],
+   "NO": [
+    "REX"
+   ],
+   "PL": [
+    "Eurosport"
+   ],
+   "PT": [
+    "Sport TV"
+   ],
+   "RO": [
+    "Antena"
+   ],
+   "SE": [
+    "Kanal 9"
+   ],
+   "TR": [
+    "S Sport"
+   ],
+   "UA": [
+    "Maincast"
+   ],
+   "CN": [
+    "Tencent",
+    "Migu",
+    "CCTV"
+   ],
+   "HK": [
+    "Now Sports",
+    "ViuTV"
+   ],
+   "IN": [
+    "Prime Video"
+   ],
+   "JP": [
+    "WOWOW"
+   ],
+   "KR": [
+    "Coupang Play"
+   ],
+   "MN": [
+    "Premier Sports Network"
+   ],
+   "PH": [
+    "One Sports",
+    "NBA TV"
+   ],
+   "TW": [
+    "Videoland"
+   ],
+   "TH": [
+    "AIS Play"
+   ],
+   "US": [
+    "NBC",
+    "ESPN",
+    "ABC",
+    "NBA TV",
+    "Peacock"
+   ]
+  }
+ },
+ "NFL": {
+  "source": "https://www.nfl.com/international/ways-to-watch",
+  "tv": {
+   "AFRICA": [
+    "ESPN"
+   ],
+   "LATAM": [
+    "ESPN"
+   ],
+   "NL": [
+    "ESPN"
+   ],
+   "MENA": [
+    "beIN Sports",
+    "M6"
+   ],
+   "FR": [
+    "beIN Sports",
+    "M6"
+   ],
+   "DE": [
+    "RTL",
+    "DAZN"
+   ],
+   "AT": [
+    "RTL",
+    "DAZN"
+   ],
+   "CH": [
+    "RTL",
+    "DAZN"
+   ],
+   "IT": [
+    "DAZN",
+    "Mediaset"
+   ],
+   "BA": [
+    "Arena Sport"
+   ],
+   "ME": [
+    "Arena Sport"
+   ],
+   "MK": [
+    "Arena Sport"
+   ],
+   "RS": [
+    "Arena Sport"
+   ],
+   "SI": [
+    "Arena Sport"
+   ],
+   "IN": [
+    "Star Sports"
+   ],
+   "HU": [
+    "Arena 4",
+    "Spíler"
+   ],
+   "CZ": [
+    "Nova Sport"
+   ],
+   "SK": [
+    "Nova Sport"
+   ],
+   "GB": [
+    "Sky Sports",
+    "Channel 5",
+    "Virgin Media"
+   ],
+   "IE": [
+    "Sky Sports",
+    "Channel 5",
+    "Virgin Media"
+   ],
+   "CA": [
+    "TSN",
+    "RDS",
+    "CTV"
+   ],
+   "JP": [
+    "Nippon TV",
+    "GAORA"
+   ],
+   "PT": [
+    "DAZN"
+   ],
+   "BE": [
+    "DAZN"
+   ],
+   "ES": [
+    "DAZN",
+    "Cuatro"
+   ],
+   "AU": [
+    "7mate",
+    "ESPN"
+   ],
+   "NZ": [
+    "TVNZ",
+    "ESPN"
+   ],
+   "BG": [
+    "MAX Sport"
+   ],
+   "BR": [
+    "ESPN",
+    "SporTV",
+    "Globo"
+   ],
+   "DK": [
+    "TV 2 Sport"
+   ],
+   "EE": [
+    "Go3 Sport"
+   ],
+   "LV": [
+    "Go3 Sport"
+   ],
+   "LT": [
+    "Go3 Sport"
+   ],
+   "FI": [
+    "Nelonen"
+   ],
+   "GR": [
+    "Cosmote Sport"
+   ],
+   "HK": [
+    "Now Sports"
+   ],
+   "IS": [
+    "Stöð 2 Sport"
+   ],
+   "ID": [
+    "Vidio"
+   ],
+   "IL": [
+    "Sport 5"
+   ],
+   "KR": [
+    "MBC Sports",
+    "Coupang Play"
+   ],
+   "TW": [
+    "ELTA Sports"
+   ],
+   "TR": [
+    "S Sport"
+   ],
+   "NO": [
+    "VGTV"
+   ],
+   "PH": [
+    "Tap Sports"
+   ],
+   "PL": [
+    "Polsat Sport"
+   ],
+   "RO": [
+    "Pro Arena"
+   ],
+   "SG": [
+    "Hub Sports"
+   ],
+   "MX": [
+    "Fox Sports",
+    "Azteca 7",
+    "Canal 5"
+   ],
+   "US": [
+    "CBS",
+    "FOX",
+    "NBC",
+    "ABC",
+    "ESPN",
+    "NFL Network"
+   ]
+  }
+ },
+ "Saudi Pro League": {
+  "source": "https://www.zawya.com (2025-26 list)",
+  "tv": {
+   "MENA": [
+    "Thmanyah"
+   ],
+   "BR": [
+    "Band",
+    "GOAT"
+   ],
+   "LATAM": [
+    "Fox Sports"
+   ],
+   "MX": [
+    "Fox Sports"
+   ],
+   "US": [
+    "Fox Sports"
+   ],
+   "CARIB": [
+    "Fox Sports"
+   ],
+   "AFRICA": [
+    "ESPN",
+    "New World TV",
+    "Sporty TV"
+   ],
+   "ID": [
+    "SPOTV"
+   ],
+   "TH": [
+    "SPOTV"
+   ],
+   "SG": [
+    "SPOTV"
+   ],
+   "PH": [
+    "SPOTV"
+   ],
+   "VN": [
+    "SPOTV"
+   ],
+   "JP": [
+    "SPOTV"
+   ],
+   "TW": [
+    "SPOTV"
+   ],
+   "AU": [
+    "10 Play"
+   ],
+   "IN": [
+    "FanCode"
+   ],
+   "BD": [
+    "FanCode"
+   ],
+   "BG": [
+    "MAX Sport"
+   ],
+   "IT": [
+    "Sportitalia"
+   ],
+   "GR": [
+    "Cosmote Sport"
+   ],
+   "FR": [
+    "DAZN",
+    "Canal+"
+   ],
+   "DE": [
+    "DAZN",
+    "Sportdigital"
+   ],
+   "AT": [
+    "DAZN",
+    "Sportdigital"
+   ],
+   "CH": [
+    "DAZN",
+    "Sportdigital"
+   ],
+   "AL": [
+    "SuperSport"
+   ],
+   "ES": [
+    "M+ Deportes"
+   ],
+   "RU": [
+    "Okko"
+   ],
+   "PL": [
+    "Polsat Sport"
+   ],
+   "TR": [
+    "S Sport"
+   ],
+   "EE": [
+    "Setanta Sports"
+   ],
+   "LV": [
+    "Setanta Sports"
+   ],
+   "LT": [
+    "Setanta Sports"
+   ],
+   "GE": [
+    "Setanta Sports"
+   ],
+   "AM": [
+    "Setanta Sports"
+   ],
+   "KZ": [
+    "Setanta Sports"
+   ],
+   "UA": [
+    "Setanta Sports"
+   ],
+   "PT": [
+    "Sport TV"
+   ],
+   "HR": [
+    "Sport Klub"
+   ],
+   "SI": [
+    "Sport Klub"
+   ],
+   "CZ": [
+    "Premier Sport"
+   ],
+   "SK": [
+    "Premier Sport"
+   ],
+   "HU": [
+    "Spíler"
+   ]
+  }
+ },
+ "Big Bash League and Australian home cricket": {
+  "source": "2025-26 season listings",
+  "tv": {
+   "AU": [
+    "Fox Cricket",
+    "Channel 7"
+   ],
+   "GB": [
+    "Sky Sports",
+    "TNT Sports"
+   ],
+   "IE": [
+    "Sky Sports",
+    "TNT Sports"
+   ],
+   "US": [
+    "Willow"
+   ],
+   "CA": [
+    "Willow"
+   ],
+   "IN": [
+    "Star Sports",
+    "FanCode"
+   ],
+   "PK": [
+    "Tapmad"
+   ],
+   "AFRICA": [
+    "SuperSport"
+   ],
+   "NZ": [
+    "Sky Sport"
+   ]
+  }
+ },
+ "ICC cricket events": {
+  "source": "https://www.icc-cricket.com/media-releases",
+  "tv": {
+   "AU": [
+    "Prime Video"
+   ],
+   "IN": [
+    "Star Sports"
+   ],
+   "PK": [
+    "PTV Sports",
+    "Ten Sports",
+    "Geo Super"
+   ],
+   "US": [
+    "Willow"
+   ],
+   "CA": [
+    "Willow"
+   ],
+   "GB": [
+    "Sky Sports"
+   ],
+   "IE": [
+    "Sky Sports"
+   ],
+   "NZ": [
+    "Sky Sport"
+   ],
+   "AFRICA": [
+    "SuperSport"
+   ],
+   "MY": [
+    "Astro Cricket"
+   ],
+   "LK": [
+    "Supreme TV"
+   ],
+   "MENA": [
+    "CricLife"
+   ]
+  }
+ },
+ "PDC darts": {
+  "source": "PDC 2026-27 broadcast partners",
+  "tv": {
+   "GB": [
+    "Sky Sports"
+   ],
+   "IE": [
+    "Sky Sports"
+   ],
+   "AU": [
+    "Fox Sports"
+   ],
+   "DE": [
+    "DAZN",
+    "SPORT1"
+   ],
+   "AT": [
+    "DAZN",
+    "SPORT1"
+   ],
+   "CH": [
+    "DAZN",
+    "SPORT1"
+   ],
+   "FR": [
+    "L'Équipe"
+   ],
+   "NL": [
+    "Viaplay"
+   ],
+   "DK": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "FI": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "NO": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "SE": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "IS": [
+    "Viaplay",
+    "V Sport"
+   ],
+   "US": [
+    "ESPN+"
+   ],
+   "NZ": [
+    "Sky Sport"
+   ]
+  }
+ },
+ "UFC": {
+  "source": "2026 broadcast partners",
+  "tv": {
+   "US": [
+    "Paramount+",
+    "CBS"
+   ],
+   "LATAM": [
+    "Paramount+",
+    "CBS"
+   ],
+   "AU": [
+    "Main Event UFC",
+    "Paramount+",
+    "10"
+   ],
+   "CA": [
+    "Sportsnet"
+   ],
+   "GB": [
+    "TNT Sports"
+   ],
+   "IE": [
+    "TNT Sports"
+   ],
+   "BR": [
+    "Paramount+"
+   ],
+   "KR": [
+    "tvN Sports"
+   ]
+  }
+ },
+ "AFL and NRL": {
+  "source": "2026 broadcast partners",
+  "tv": {
+   "AU": [
+    "Fox Footy",
+    "Fox League",
+    "Channel 7",
+    "Channel 9"
+   ],
+   "NZ": [
+    "Sky Sport"
+   ],
+   "GB": [
+    "Sky Sports",
+    "TNT Sports"
+   ],
+   "IE": [
+    "Sky Sports",
+    "TNT Sports"
+   ],
+   "US": [
+    "Fox Soccer Plus",
+    "FOX Sports 1"
+   ],
+   "SG": [
+    "Premier Sports"
+   ],
+   "HK": [
+    "Premier Sports"
+   ],
+   "TH": [
+    "Premier Sports"
+   ],
+   "PH": [
+    "Premier Sports"
+   ],
+   "MY": [
+    "Premier Sports"
+   ]
+  }
+ }
+}
