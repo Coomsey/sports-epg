@@ -651,17 +651,17 @@ def build_world():
         want, ids = re.compile(src["names"]), {}
         for m in re.finditer(r'<channel id="([^"]+)">\s*<display-name[^>]*>([^<]*)', xml):
             raw = unescape(m.group(2)).strip()
+            if src.get("strip"):
+                raw = re.sub(src["strip"], "", raw)
             if not want.match(raw) or m.group(1) in ids:
                 continue
-            name = src.get("rename", {}).get(raw, raw)
-            if "prefix" in src and name.startswith(src["prefix"][0]):
-                name = src["prefix"][1] + name[len(src["prefix"][0]):]
+            name, base = world.final_name(raw, src)
             if name in seen:
                 continue
             seen.add(name)
             ids[m.group(1)] = name
             chans.append(f'  <channel id="{escape(m.group(1), {chr(34): "&quot;"})}"><display-name>{escape(name)}</display-name></channel>')
-            logo = world.logo_for(name, src, index)
+            logo = world.logo_for(name, src, index) or world.logo_for(base, src, index)
             if logo:
                 CHANNEL_LOGOS[m.group(1)] = logo
             if name in src.get("general", ()):
@@ -682,6 +682,9 @@ def build_world():
             if src.get("spanish"):
                 p = world.clean_spanish(p)
             p = re.sub(r"\s*<icon [^>]*/>", "", p)
+            if src.get("trim"):
+                p = re.sub(r"(<desc[^>]*>)([^<]{240})[^<]*", lambda d: d.group(1) + d.group(2).rsplit(" ", 1)[0] + "…", p)
+                p = re.sub(r"\s*<(credits|rating|video|audio|episode-num|previously-shown|star-rating|length|country|date)\b[^>]*(/>|>.*?</\1>)", "", p, flags=re.S)
             got.append("  " + title_game(p))
         print(f"  {src['tag']}: {len(ids)} channels, {len(got)} programmes")
         progs += add_art(tidy(got))
