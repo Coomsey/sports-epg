@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds epg.xml: Australian Fox Sports + UK Sky Sports / TNT Sports + US sports channels."""
-import gzip, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import gzip, json, os, re, sys, tempfile, time, unicodedata, urllib.parse, urllib.request
 import headers
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -47,7 +47,23 @@ FTA_DAYS = 5
 UK_MATCH = re.compile(r"sky\s*sports|tnt\s*sports", re.I)
 
 
+GUIDE_CACHE = tempfile.mkdtemp(prefix="guides-")
+
+
 def get(url):
+    """Download an address; the country guides are kept for the rest of this build, as two steps read them."""
+    if not re.search(r"epgshare01\.online|iptv-epg\.org", url):
+        return download(url)
+    path = os.path.join(GUIDE_CACHE, re.sub(r"\W+", "_", url))
+    if not os.path.exists(path):
+        data = download(url)
+        with open(path, "wb") as f:
+            f.write(data)
+    with open(path, "rb") as f:
+        return f.read()
+
+
+def download(url):
     req = urllib.request.Request(url, headers={"User-Agent": "sports-epg"})
     for attempt in range(5):
         try:
@@ -780,6 +796,71 @@ def build_world():
     return chans, progs
 
 
+FILL_IDS = set()   # channels that only have the slim listings
+FILL_HOURS = 24    # how far ahead those go; the guide is rebuilt several times a day
+
+
+def build_fill():
+    """The rest of the playlist (fill.json: films, news, local stations ...) from the same country guides, with
+    slim listings: times, title and episode only. Sport keeps its headers."""
+    import world
+    with open("fill.json", encoding="utf-8") as f:
+        plan = json.load(f)
+    now = datetime.now(timezone.utc)
+    first, last = now - timedelta(hours=3), now + timedelta(hours=FILL_HOURS)
+    quote = lambda t: escape(t, {chr(34): "&quot;"})
+    stamp = lambda t: t.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+    head = re.compile(r"<programme\b([^>]*)>")
+    chans, progs, used, failed = [], [], {i.lower() for i in TAKEN_IDS}, []
+    for source, rows in plan.items():
+        kind, code = source.split(":")
+        try:
+            xml = gzip.decompress(get((world.ES01 if kind == "ES" else world.IEPG).format(code))).decode("utf-8", "replace")
+        except Exception as e:
+            failed.append(f"{source} ({e})")
+            continue
+        by_id, sport, plain = {}, [], []
+        for m in head.finditer(xml):
+            a = m.group(1)
+            c, st, sp = (re.search(k + r'="([^"]+)"', a) for k in ("channel", "start", "stop"))
+            if not (c and st and sp):
+                continue
+            row = rows.get(c.group(1))
+            if not row:
+                continue
+            try:
+                t0, t1 = when(st.group(1)), when(sp.group(1))
+            except ValueError:
+                continue
+            if t1 < first or t0 > last:
+                continue
+            body = xml[m.end():xml.index("</programme>", m.end())]
+            title, sub = re.search(r"<title[^>]*>([^<]+)", body), re.search(r"<sub-title[^>]*>([^<]+)", body)
+            if not title:
+                continue
+            by_id[c.group(1)] = row
+            p = (f'  <programme start="{stamp(t0)}" stop="{stamp(t1)}" channel="{quote(row["id"])}"><title>{title.group(1).strip()}</title>'
+                 + (f"<sub-title>{sub.group(1).strip()[:120]}</sub-title>" if sub else "") + "</programme>")
+            if row.get("sport") or headers.SEPARATOR.search(title.group(1) + " " + (sub.group(1) if sub else "")):
+                if row.get("sport"):
+                    sport.append(world_game(title_game(p), t0))
+                else:  # on a film or news channel only a real fixture counts as sport
+                    fitted = world_game(p, t0)
+                    (sport if fitted != p else plain).append(fitted)
+            else:
+                plain.append(p)
+        for cid, row in by_id.items():
+            if row["id"].lower() in used:
+                continue
+            used.add(row["id"].lower())
+            FILL_IDS.add(row["id"])
+            CHANNEL_LOGOS[quote(row["id"])] = row["logo"]
+            chans.append(f'  <channel id="{quote(row["id"])}">' + "".join(f"<display-name>{escape(n)}</display-name>" for n in row["names"]) + "</channel>")
+        progs += plain + add_art(tidy(sport))
+    print(f"  fill: {len(plan)} sources" + (f", failed: {'; '.join(failed)}" if failed else ""))
+    return chans, progs
+
+
 def build_au_fta():
     """Australian free-to-air channels for the five big cities."""
     wanted = re.compile(r"^mjh-(seven|7two|7mate|7flix|channel-9|gem|go|life|rush|abc|10|10bold|10peach|10shake|sbs|c31|7bravo-fast|racing-fast|al-jazeera|bbc-news|redbull-tv)(-|$)")
@@ -896,12 +977,31 @@ def channel_logos(chans):
             c = c.replace("</channel>", f'<icon src="{escape(address, {chr(34): "&quot;"})}"/></channel>', 1)
         names = re.findall(r"<display-name[^>]*>([^<]*)</display-name>", c)
         extra = [n.upper() for n in names[:1] if n.upper() not in names]
-        if extra:
+        if extra and unescape(cid) not in FILL_IDS:
             first = re.search(r"<display-name[^>]*>[^<]*</display-name>", c).group(0)
             c = c.replace(first, first + "".join(f"<display-name>{n}</display-name>" for n in extra), 1)
         out.append(c)
     bare = [re.search(r"<display-name[^>]*>([^<]*)", c).group(1) for c in out if "<icon" not in c]
     print(f"logos: {len(out) - len(bare)} of {len(out)} channels" + (f", missing: {', '.join(bare)}" if bare else ""))
+    return out
+
+
+UNUSED = re.compile(r"\s*<(credits|rating|video|audio|episode-num|previously-shown|star-rating|length|country|date|url|premiere|new|language|orig-language|keyword)\b[^>]*(/>|>.*?</\1>)", re.S)
+OUTSIDE = set()  # guide channels that the playlist does not have
+
+
+def slim(progs):
+    limit = (datetime.now(timezone.utc) + timedelta(days=2)).strftime("%Y%m%d%H%M%S")
+    out = []
+    for p in progs:
+        p = re.sub(r">\s+<", "><", UNUSED.sub("", p)).strip()
+        if OUTSIDE:
+            head = p[:p.index(">")]
+            if unescape(re.search(r'channel="([^"]+)"', head).group(1)) in OUTSIDE:
+                if re.search(r'start="(\d{14})', head).group(1) > limit:
+                    continue
+                p = re.sub(r"<(desc|category)\b[^>]*(/>|>.*?</\1>)", "", p, flags=re.S)
+        out.append(p)
     return out
 
 
@@ -941,6 +1041,13 @@ def playlist_match(chans, progs):
         used.update(x.lower() for x in ids)
         if ids:
             copies[cid] = ids
+    try:
+        with open("known_ids.json", encoding="utf-8") as f:
+            known = set(json.load(f))
+        matched = {w["id"] if w["id"] in entries else by_name.get(w["name"]) for w in wanted}
+        OUTSIDE.update(cid for cid in entries if cid not in known and cid not in matched and cid not in FILL_IDS)
+    except Exception as e:
+        print(f"playlist: {e}", file=sys.stderr)
     out_c, out_p = [], []
     for c in chans:
         cid = unescape(re.search(r'<channel\b[^>]*?\bid="([^"]+)"', c).group(1))
@@ -999,6 +1106,8 @@ def now_next(chans, progs, hours=20):
     out = []
     for c in chans:
         cid = re.search(r'<channel id="([^"]+)"', c).group(1)
+        if unescape(cid) in FILL_IDS:
+            continue
         name = re.search(r"<display-name[^>]*>([^<]*)", c)
         logo = re.search(r'<icon src="([^"]+)"', c)
         out.append({"id": cid, "name": unescape(name.group(1)) if name else cid,
@@ -1012,7 +1121,7 @@ def main():
     chans, progs, ok = [], [], 0
     load_match_photos()
     headers.load_shows()
-    for name, fn in (("AU", build_au), ("AU free-to-air", build_au_fta), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra), ("World", build_world)):
+    for name, fn in (("AU", build_au), ("AU free-to-air", build_au_fta), ("UK", build_uk), ("US", build_us), ("US extra", build_us_extra), ("World", build_world), ("Rest of the playlist", build_fill)):
         try:
             c, p = fn()
             print(f"{name}: {len(c)} channels, {len(p)} programmes")
@@ -1030,8 +1139,9 @@ def main():
     with open("channels.json", "w", encoding="utf-8") as f:  # what the guide has, before it is fitted to the playlist
         rows = [(unescape(re.search(r'<channel\b[^>]*?\bid="([^"]+)"', c).group(1)), unescape(re.search(r"<display-name[^>]*>([^<]*)", c).group(1))) for c in chans]
         json.dump([[i, n, COUNTRY.get(i) or ("uk" if i.lower().endswith(".uk") else "us" if re.search(r"\.us$|schedulesdirect|gracenote", i) else "au")]
-                   for i, n in rows], f, ensure_ascii=False, indent=0)
+                   for i, n in rows if i not in FILL_IDS], f, ensure_ascii=False, indent=0)
     chans, progs = playlist_match(chans, progs)
+    progs = slim(progs)
     out = ('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="sports-epg">\n'
            + "\n".join(chans) + "\n" + "\n".join(progs) + "\n</tv>\n")
     prune_match_art()

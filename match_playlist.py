@@ -34,7 +34,7 @@ def key(n):
     n=n.replace("sports","sport"); n=re.sub(r"\b(480|ultra|eon|guhd|uhd8k|low|nba only|full|na|bar|extra low)\b$","",n.strip()).strip(); n=re.sub(r"\bdazn bar\b","dazn",n); n=re.sub(r"\b(main event)s\b",r"\1",n)
     n=re.sub(r"(sky sport|supersport|super sport|canal plus|now sport) pl\b",r"\1 premier league",n); n=re.sub(r"premiere league","premier league",n)
     n=re.sub(r"\bm\. ?","m plus ",n); n=re.sub(r"movistar plus|movistar","m plus",n); n=re.sub(r"\bla liga\b","laliga",n)
-    return re.sub(r"[^a-z0-9\u0370-\u03ff\u0400-\u04ff\u4e00-\u9fff]+","",n)
+    return re.sub(r"[\W_]+","",n)
 SUF=re.compile(r" (AU|US|UK|IE|CA|NZ|FR|DE|AT|IT|PT|ES|BE|NL|LU|CH|DK|NO|FI|SE|LV|LT|EE|PL|CZ|SK|HU|RO|BG|RS|HR|SI|BA|AL|GR|CY|TR|IL|GE|IN|HK|TW|KR|ID|TH|VN|PH|SG|MY|MN|BR|MX|SA|MENA|Africa|Baltics|Argentina|Chile|Colombia|Perú|Ecuador|Paraguay|Uruguay|Centroamérica|México|Caribbean|Nigeria|Suomi|Premium SI)$")
 bare=lambda n: n if n=='SuperSport Africa' else SUF.sub('',n)
 AU=re.compile(r" (Melbourne|Sydney|Brisbane|Perth|Adelaide)$")

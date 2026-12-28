@@ -4,7 +4,7 @@ on:
     - cron: "17 */4 * * *"
   workflow_dispatch:
   push:
-    paths: [build.py, world.py, playlist.json, cards.py, headers.py, .github/workflows/build.yml]
+    paths: [build.py, world.py, playlist.json, fill.json, cards.py, headers.py, .github/workflows/build.yml]
 permissions:
   contents: write
 jobs:
