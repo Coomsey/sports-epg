@@ -7,15 +7,16 @@ on:
     paths: [build.py, world.py, playlist.json, fill.json, cards.py, headers.py, .github/workflows/build.yml]
 permissions:
   contents: write
+concurrency:
+  group: guide
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
       - run: pip install --quiet pillow
       - run: python3 build.py
-      - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A epg.xml epg.xml.gz now.json channels.json art match_pictures.json show_pictures.json
-          git diff --cached --quiet || (git commit -m "Update guide" && git push)
+      - run: ./publish_guide.sh
