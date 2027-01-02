@@ -1,0 +1,5452 @@
+[
+[
+"FSN",
+"Fox Sports News",
+"au"
+],
+[
+"FS1",
+"Fox Cricket",
+"au"
+],
+[
+"SP2",
+"Fox League",
+"au"
+],
+[
+"FS3",
+"Fox Sports 503",
+"au"
+],
+[
+"FAF",
+"Fox Footy",
+"au"
+],
+[
+"FSP",
+"Fox Sports 505",
+"au"
+],
+[
+"SPS",
+"Fox Sports 506",
+"au"
+],
+[
+"FSS",
+"Fox Sports 507",
+"au"
+],
+[
+"ESP",
+"ESPN",
+"au"
+],
+[
+"ES2",
+"ESPN2",
+"au"
+],
+[
+"RTV",
+"Racing.com",
+"au"
+],
+[
+"UFC",
+"Main Event UFC",
+"au"
+],
+[
+"mjh-seven-mel",
+"Seven Melbourne",
+"au"
+],
+[
+"mjh-7two-mel",
+"7two Melbourne",
+"au"
+],
+[
+"mjh-7mate-mel",
+"7mate Melbourne",
+"au"
+],
+[
+"mjh-7flix-mel",
+"7flix Melbourne",
+"au"
+],
+[
+"mjh-channel-9-vic",
+"Channel 9 Melbourne",
+"au"
+],
+[
+"mjh-gem-vic",
+"9Gem Melbourne",
+"au"
+],
+[
+"mjh-go-vic",
+"9Go! Melbourne",
+"au"
+],
+[
+"mjh-life-vic",
+"9Life Melbourne",
+"au"
+],
+[
+"mjh-rush-vic",
+"9Rush Melbourne",
+"au"
+],
+[
+"mjh-abc-vic",
+"ABC TV Melbourne",
+"au"
+],
+[
+"mjh-10bold-vic",
+"10 Drama Melbourne",
+"au"
+],
+[
+"mjh-10peach-vic",
+"10 Comedy Melbourne",
+"au"
+],
+[
+"mjh-10shake-vic",
+"Nickelodeon Melbourne",
+"au"
+],
+[
+"mjh-c31",
+"Channel 31 Melbourne",
+"au"
+],
+[
+"mjh-racing-fast",
+"Racing.com",
+"au"
+],
+[
+"mjh-7bravo-fast",
+"7Bravo",
+"au"
+],
+[
+"mjh-bbc-news-fast",
+"BBC News",
+"au"
+],
+[
+"mjh-sbs-sbst",
+"SBS",
+"au"
+],
+[
+"mjh-sbs-2syd",
+"SBS2",
+"au"
+],
+[
+"mjh-sbs-3syd",
+"SBS Food",
+"au"
+],
+[
+"mjh-sbs-5nsw",
+"NITV",
+"au"
+],
+[
+"mjh-sbs-4syd",
+"SBS World Movies",
+"au"
+],
+[
+"mjh-abc-kids",
+"ABC Kids",
+"au"
+],
+[
+"mjh-abc-tv-plus",
+"ABC Family",
+"au"
+],
+[
+"mjh-abc-me",
+"ABC Entertains",
+"au"
+],
+[
+"mjh-abc-news",
+"ABC NEWS",
+"au"
+],
+[
+"mjh-bbc-news",
+"BBC News",
+"au"
+],
+[
+"mjh-redbull-tv",
+"Redbull TV",
+"au"
+],
+[
+"mjh-al-jazeera",
+"Al Jazeera",
+"au"
+],
+[
+"mjh-seven-syd",
+"Seven Sydney",
+"au"
+],
+[
+"mjh-7two-syd",
+"7two Sydney",
+"au"
+],
+[
+"mjh-7mate-syd",
+"7mate Sydney",
+"au"
+],
+[
+"mjh-7flix-syd",
+"7flix Sydney",
+"au"
+],
+[
+"mjh-channel-9-nsw",
+"Channel 9 Sydney",
+"au"
+],
+[
+"mjh-gem-nsw",
+"9Gem Sydney",
+"au"
+],
+[
+"mjh-go-nsw",
+"9Go! Sydney",
+"au"
+],
+[
+"mjh-life-nsw",
+"9Life Sydney",
+"au"
+],
+[
+"mjh-rush-nsw",
+"9Rush Sydney",
+"au"
+],
+[
+"mjh-channel-9-lismore",
+"Channel 9 (Norther Rivers) Sydney",
+"au"
+],
+[
+"mjh-channel-9-newcastle",
+"Channel 9 (Newcastle) Sydney",
+"au"
+],
+[
+"mjh-abc-nsw",
+"ABC TV Sydney",
+"au"
+],
+[
+"mjh-10bold-nsw",
+"10 Drama Sydney",
+"au"
+],
+[
+"mjh-10peach-nsw",
+"10 Comedy Sydney",
+"au"
+],
+[
+"mjh-10shake-nsw",
+"Nickelodeon Sydney",
+"au"
+],
+[
+"mjh-seven-bri",
+"Seven Brisbane",
+"au"
+],
+[
+"mjh-7two-bri",
+"7two Brisbane",
+"au"
+],
+[
+"mjh-7mate-bri",
+"7mate Brisbane",
+"au"
+],
+[
+"mjh-7flix-bri",
+"7flix Brisbane",
+"au"
+],
+[
+"mjh-seven-cns",
+"Seven Cairns Brisbane",
+"au"
+],
+[
+"mjh-7two-regional",
+"7two Regional Brisbane",
+"au"
+],
+[
+"mjh-7mate-regional",
+"7mate Regional Brisbane",
+"au"
+],
+[
+"mjh-seven-mky",
+"Seven Mackay Brisbane",
+"au"
+],
+[
+"mjh-seven-ssc",
+"Seven Sunshine Coast Brisbane",
+"au"
+],
+[
+"mjh-seven-rky",
+"Seven Rockhampton Brisbane",
+"au"
+],
+[
+"mjh-seven-twb",
+"Seven Toowoomba Brisbane",
+"au"
+],
+[
+"mjh-seven-tsv",
+"Seven Townsville Brisbane",
+"au"
+],
+[
+"mjh-seven-wby",
+"Seven Wide Bay Brisbane",
+"au"
+],
+[
+"mjh-channel-9-qld",
+"Channel 9 Brisbane",
+"au"
+],
+[
+"mjh-gem-qld",
+"9Gem Brisbane",
+"au"
+],
+[
+"mjh-go-qld",
+"9Go! Brisbane",
+"au"
+],
+[
+"mjh-life-qld",
+"9Life Brisbane",
+"au"
+],
+[
+"mjh-rush-qld",
+"9Rush Brisbane",
+"au"
+],
+[
+"mjh-channel-9-gold-coast",
+"Channel 9 (Gold Coast) Brisbane",
+"au"
+],
+[
+"mjh-abc-qld",
+"ABC TV Brisbane",
+"au"
+],
+[
+"mjh-10bold-qld",
+"10 Drama Brisbane",
+"au"
+],
+[
+"mjh-10peach-qld",
+"10 Comedy Brisbane",
+"au"
+],
+[
+"mjh-10shake-qld",
+"Nickelodeon Brisbane",
+"au"
+],
+[
+"mjh-seven-per",
+"Seven Perth",
+"au"
+],
+[
+"mjh-7two-per",
+"7two Perth",
+"au"
+],
+[
+"mjh-7mate-per",
+"7mate Perth",
+"au"
+],
+[
+"mjh-7flix-per",
+"7flix Perth",
+"au"
+],
+[
+"mjh-channel-9-wa",
+"Channel 9 Perth",
+"au"
+],
+[
+"mjh-gem-wa",
+"9Gem Perth",
+"au"
+],
+[
+"mjh-go-wa",
+"9Go! Perth",
+"au"
+],
+[
+"mjh-life-wa",
+"9Life Perth",
+"au"
+],
+[
+"mjh-rush-wa",
+"9Rush Perth",
+"au"
+],
+[
+"mjh-abc-wa",
+"ABC TV Perth",
+"au"
+],
+[
+"mjh-10bold-wa",
+"10 Drama Perth",
+"au"
+],
+[
+"mjh-10peach-wa",
+"10 Comedy Perth",
+"au"
+],
+[
+"mjh-10shake-wa",
+"Nickelodeon Perth",
+"au"
+],
+[
+"mjh-seven-ade",
+"Seven Adelaide",
+"au"
+],
+[
+"mjh-7two-ade",
+"7two Adelaide",
+"au"
+],
+[
+"mjh-7mate-ade",
+"7mate Adelaide",
+"au"
+],
+[
+"mjh-7flix-ade",
+"7flix Adelaide",
+"au"
+],
+[
+"mjh-channel-9-sa",
+"Channel 9 Adelaide",
+"au"
+],
+[
+"mjh-gem-sa",
+"9Gem Adelaide",
+"au"
+],
+[
+"mjh-go-sa",
+"9Go! Adelaide",
+"au"
+],
+[
+"mjh-life-sa",
+"9Life Adelaide",
+"au"
+],
+[
+"mjh-rush-sa",
+"9Rush Adelaide",
+"au"
+],
+[
+"mjh-abc-sa",
+"ABC TV Adelaide",
+"au"
+],
+[
+"mjh-10bold-sa",
+"10 Drama Adelaide",
+"au"
+],
+[
+"mjh-10peach-sa",
+"10 Comedy Adelaide",
+"au"
+],
+[
+"mjh-10shake-sa",
+"Nickelodeon Adelaide",
+"au"
+],
+[
+"skysportspremiereleague.uk",
+"Sky Sports Premier League",
+"uk"
+],
+[
+"skysportsfootball.uk",
+"Sky Sports Football",
+"uk"
+],
+[
+"skysportsmainevent.uk",
+"Sky Sports Main Event",
+"uk"
+],
+[
+"skysportscricket.uk",
+"Sky Sports Cricket",
+"uk"
+],
+[
+"skysportsgolf.uk",
+"Sky Sports Golf",
+"uk"
+],
+[
+"skysportsf1.uk",
+"Sky Sports F1",
+"uk"
+],
+[
+"skysportsracing.uk",
+"Sky Sports Racing",
+"uk"
+],
+[
+"skysportsmix.uk",
+"Sky Sports Mix",
+"uk"
+],
+[
+"skysportsnews.uk",
+"Sky Sports News",
+"uk"
+],
+[
+"skysportsaction.uk",
+"Sky Sports Action",
+"uk"
+],
+[
+"skysportstennis.uk",
+"Sky Sports Tennis",
+"uk"
+],
+[
+"SkySportsArena.uk",
+"Sky Sports+",
+"uk"
+],
+[
+"tntsports1.uk",
+"TNT Sports 1",
+"uk"
+],
+[
+"tntsports2.uk",
+"TNT Sports 2",
+"uk"
+],
+[
+"tntsports3.uk",
+"TNT Sports 3",
+"uk"
+],
+[
+"tntsports4.uk",
+"TNT Sports 4",
+"uk"
+],
+[
+"TNTSport1.uk",
+"TNT Sports 5",
+"uk"
+],
+[
+"TNTSport2.uk",
+"TNT Sports 6",
+"uk"
+],
+[
+"TNTSport3.uk",
+"TNT Sports 7",
+"uk"
+],
+[
+"TNTSport4.uk",
+"TNT Sports 8",
+"uk"
+],
+[
+"ESPN.us",
+"ESPN",
+"us"
+],
+[
+"ESPNNews.us",
+"ESPN News",
+"us"
+],
+[
+"foxsports1.us",
+"FOX Sports 1",
+"us"
+],
+[
+"foxsports2.us",
+"FOX Sports 2",
+"us"
+],
+[
+"NFLNetwork.us",
+"NFL Network",
+"us"
+],
+[
+"GolfChannel.us",
+"Golf Channel",
+"us"
+],
+[
+"MLBNetwork.us",
+"MLB Network",
+"us"
+],
+[
+"CBSSportsNetwork.us",
+"CBS Sports Network",
+"us"
+],
+[
+"BigTenNetwork.us",
+"Big Ten Network",
+"us"
+],
+[
+"TNT.us",
+"TNT",
+"us"
+],
+[
+"HBO.us",
+"HBO",
+"us"
+],
+[
+"HBO2.us",
+"HBO 2",
+"us"
+],
+[
+"USANetwork.us",
+"USA Network",
+"us"
+],
+[
+"I630.71465.gracenote.com",
+"NBC Sports Boston",
+"us"
+],
+[
+"I25.183131.gracenote.com",
+"Chicago Sports Network",
+"us"
+],
+[
+"I392.76942.gracenote.com",
+"Bein Sports US",
+"us"
+],
+[
+"I419.63138.gracenote.com",
+"NBC Sports Bay Area",
+"us"
+],
+[
+"I424.32537.gracenote.com",
+"Monumental Sports Network",
+"us"
+],
+[
+"I438.73565.gracenote.com",
+"NBC Sports California",
+"us"
+],
+[
+"I208.45654.schedulesdirect.org",
+"ESPNU",
+"us"
+],
+[
+"I209.12444.schedulesdirect.org",
+"ESPN 2 US",
+"us"
+],
+[
+"I211.65025.schedulesdirect.org",
+"NFL Redzone",
+"us"
+],
+[
+"I215.58690.schedulesdirect.org",
+"NHL Network",
+"us"
+],
+[
+"I216.32281.schedulesdirect.org",
+"NBA TV",
+"us"
+],
+[
+"I217.33395.schedulesdirect.org",
+"Tennis Channel",
+"us"
+],
+[
+"I247.11867.schedulesdirect.org",
+"TBS East",
+"us"
+],
+[
+"I353.14755.schedulesdirect.org",
+"Bloomberg TV",
+"us"
+],
+[
+"I611.89535.schedulesdirect.org",
+"SEC Network",
+"us"
+],
+[
+"I612.111871.schedulesdirect.org",
+"Accn Espn",
+"us"
+],
+[
+"I619.194412.schedulesdirect.org",
+"NBC Sport Network",
+"us"
+],
+[
+"I421.30189.schedulesdirect.org",
+"Fox Sports Racing",
+"us"
+],
+[
+"sky.4",
+"Sky Open",
+"nz"
+],
+[
+"sky.50",
+"Sky Sport Select",
+"nz"
+],
+[
+"sky.51",
+"Sky Sport 1",
+"nz"
+],
+[
+"sky.52",
+"Sky Sport 2",
+"nz"
+],
+[
+"sky.53",
+"Sky Sport 3",
+"nz"
+],
+[
+"sky.54",
+"Sky Sport 4",
+"nz"
+],
+[
+"sky.55",
+"Sky Sport 5",
+"nz"
+],
+[
+"sky.56",
+"Sky Sport 6",
+"nz"
+],
+[
+"sky.57",
+"Sky Sport 7",
+"nz"
+],
+[
+"sky.58",
+"Sky Sport Premier League",
+"nz"
+],
+[
+"sky.59",
+"Sky Sport 9",
+"nz"
+],
+[
+"sky.60",
+"ESPN NZ",
+"nz"
+],
+[
+"sky.61",
+"ESPN2 NZ",
+"nz"
+],
+[
+"199.dstv_com",
+"SuperSport Events",
+"za"
+],
+[
+"200.dstv_com",
+"SuperSport Blitz",
+"za"
+],
+[
+"201.dstv_com",
+"SuperSport Grandstand",
+"za"
+],
+[
+"202.dstv_com",
+"SuperSport PSL",
+"za"
+],
+[
+"203.dstv_com",
+"SuperSport Premier League",
+"za"
+],
+[
+"204.dstv_com",
+"SuperSport La Liga",
+"za"
+],
+[
+"205.dstv_com",
+"SuperSport Football",
+"za"
+],
+[
+"206.dstv_com",
+"SuperSport Football Plus",
+"za"
+],
+[
+"207.dstv_com",
+"SuperSport Kickoff",
+"za"
+],
+[
+"208.dstv_com",
+"SuperSport Africa",
+"za"
+],
+[
+"209.dstv_com",
+"SuperSport Action",
+"za"
+],
+[
+"210.dstv_com",
+"SuperSport Extra",
+"za"
+],
+[
+"211.dstv_com",
+"SuperSport Rugby",
+"za"
+],
+[
+"212.dstv_com",
+"SuperSport Cricket",
+"za"
+],
+[
+"213.dstv_com",
+"SuperSport Golf",
+"za"
+],
+[
+"214.dstv_com",
+"SuperSport Tennis",
+"za"
+],
+[
+"215.dstv_com",
+"SuperSport MotorSport",
+"za"
+],
+[
+"216.dstv_com",
+"SuperSport Schools",
+"za"
+],
+[
+"217.dstv_com",
+"SuperSport Extra 2",
+"za"
+],
+[
+"218.dstv_com",
+"ESPN Africa",
+"za"
+],
+[
+"219.dstv_com",
+"ESPN 2 Africa",
+"za"
+],
+[
+"241.dstv_com",
+"SuperSport Maximo",
+"za"
+],
+[
+"La 1 HD",
+"La 1",
+"es"
+],
+[
+"M+ Vamos HD",
+"M+ Vamos",
+"es"
+],
+[
+"M+ LaLiga HD",
+"M+ LaLiga",
+"es"
+],
+[
+"DAZN LaLiga HD",
+"DAZN LaLiga",
+"es"
+],
+[
+"LaLiga TV Hypermotion HD",
+"LaLiga TV Hypermotion",
+"es"
+],
+[
+"M+ LaLiga 2 HD",
+"M+ LaLiga 2",
+"es"
+],
+[
+"DAZN LaLiga 2 HD",
+"DAZN LaLiga 2",
+"es"
+],
+[
+"LaLiga TV Hypermotion 2",
+"LaLiga TV Hypermotion 2",
+"es"
+],
+[
+"M+ Liga de Campeones HD",
+"M+ Liga de Campeones",
+"es"
+],
+[
+"M+ Liga de Campeones 2 HD",
+"M+ Liga de Campeones 2",
+"es"
+],
+[
+"M+ Liga de Campeones 3 HD",
+"M+ Liga de Campeones 3",
+"es"
+],
+[
+"M+ Deportes HD",
+"M+ Deportes",
+"es"
+],
+[
+"M+ Deportes 2 HD",
+"M+ Deportes 2",
+"es"
+],
+[
+"M+ Deportes 3",
+"M+ Deportes 3",
+"es"
+],
+[
+"M+ Golf HD",
+"M+ Golf",
+"es"
+],
+[
+"DAZN F1 HD",
+"DAZN F1",
+"es"
+],
+[
+"DAZN 1 HD",
+"DAZN 1",
+"es"
+],
+[
+"DAZN 2 HD",
+"DAZN 2",
+"es"
+],
+[
+"DAZN Baloncesto",
+"DAZN Baloncesto",
+"es"
+],
+[
+"Eurosport 1 HD",
+"Eurosport 1 ES",
+"es"
+],
+[
+"Eurosport 2",
+"Eurosport 2 ES",
+"es"
+],
+[
+"Teledeporte",
+"Teledeporte",
+"es"
+],
+[
+"M+ Liga de Campeones 4",
+"M+ Liga de Campeones 4",
+"es"
+],
+[
+"M+ Liga de Campeones 5",
+"M+ Liga de Campeones 5",
+"es"
+],
+[
+"M+ Liga de Campeones 6",
+"M+ Liga de Campeones 6",
+"es"
+],
+[
+"M+ LaLiga 3 HD",
+"M+ LaLiga 3",
+"es"
+],
+[
+"M+ LaLiga 4",
+"M+ LaLiga 4",
+"es"
+],
+[
+"DAZN LaLiga 3",
+"DAZN LaLiga 3",
+"es"
+],
+[
+"M+ Deportes 4",
+"M+ Deportes 4",
+"es"
+],
+[
+"DAZN 3 HD",
+"DAZN 3",
+"es"
+],
+[
+"DAZN 4 HD",
+"DAZN 4",
+"es"
+],
+[
+"premiersports1.uk",
+"Premier Sports 1",
+"uk"
+],
+[
+"premiersports2.uk",
+"Premier Sports 2",
+"uk"
+],
+[
+"bbc1.uk",
+"BBC One",
+"uk"
+],
+[
+"bbc2.uk",
+"BBC Two",
+"uk"
+],
+[
+"Channel4.uk",
+"Channel 4",
+"uk"
+],
+[
+"Channel5.uk",
+"Channel 5",
+"uk"
+],
+[
+"I656.50523.schedulesdirect.org",
+"ITV1",
+"uk"
+],
+[
+"I674.69375.schedulesdirect.org",
+"ITV4",
+"uk"
+],
+[
+"I910.24226.schedulesdirect.org",
+"Racing TV",
+"uk"
+],
+[
+"I1014.122089.schedulesdirect.org",
+"BBC Three",
+"uk"
+],
+[
+"Sportsnet360.ca",
+"Sportsnet 360",
+"ca"
+],
+[
+"SportsnetOne.ca",
+"Sportsnet One",
+"ca"
+],
+[
+"SportsnetOntario.ca",
+"Sportsnet Ontario",
+"ca"
+],
+[
+"SportsnetEast.ca",
+"Sportsnet East",
+"ca"
+],
+[
+"SportsnetPacific.ca",
+"Sportsnet Pacific",
+"ca"
+],
+[
+"SportsnetWest.ca",
+"Sportsnet West",
+"ca"
+],
+[
+"SportsnetWorld.ca",
+"Sportsnet World",
+"ca"
+],
+[
+"TSN1.ca",
+"TSN 1",
+"ca"
+],
+[
+"TSN2.ca",
+"TSN 2",
+"ca"
+],
+[
+"TSN3.ca",
+"TSN 3",
+"ca"
+],
+[
+"TSN4.ca",
+"TSN 4",
+"ca"
+],
+[
+"TSN5.ca",
+"TSN 5",
+"ca"
+],
+[
+"I152.10098.schedulesdirect.org",
+"CBS",
+"us"
+],
+[
+"I301.25595.schedulesdirect.org",
+"ESPN Deportes",
+"us"
+],
+[
+"I634.80169.gracenote.com",
+"MSG Network",
+"us"
+],
+[
+"I639.51654.gracenote.com",
+"SNY",
+"us"
+],
+[
+"I646.71286.gracenote.com",
+"Fanduel Sports Network South",
+"us"
+],
+[
+"I649.71268.gracenote.com",
+"Fanduel Sports Network Southeast",
+"us"
+],
+[
+"I653.71262.gracenote.com",
+"Fanduel Sports Network Sun",
+"us"
+],
+[
+"I654.71236.gracenote.com",
+"Fanduel Sports Network Florida",
+"us"
+],
+[
+"I660.101518.gracenote.com",
+"Fanduel Sports Network Ohio",
+"us"
+],
+[
+"I663.71232.gracenote.com",
+"Fanduel Sports Network Detroit",
+"us"
+],
+[
+"I668.71260.gracenote.com",
+"Fanduel Sports Network North",
+"us"
+],
+[
+"I669.71253.gracenote.com",
+"Fanduel Sports Network Wisconsin",
+"us"
+],
+[
+"I671.71240.gracenote.com",
+"Fanduel Sports Network Midwest",
+"us"
+],
+[
+"I674.178238.gracenote.com",
+"Space City Home Network",
+"us"
+],
+[
+"I675.181304.gracenote.com",
+"Fanduel Sports Network Oklahoma",
+"us"
+],
+[
+"I676.71290.gracenote.com",
+"Fanduel Sports Network Southwest",
+"us"
+],
+[
+"I690.87106.gracenote.com",
+"Spectrum SportsNet LA",
+"us"
+],
+[
+"I691.77423.gracenote.com",
+"Spectrum SportsNet",
+"us"
+],
+[
+"I692.71282.gracenote.com",
+"Fanduel Sports Network West",
+"us"
+],
+[
+"I693.71274.gracenote.com",
+"Fanduel Sports Network SoCal",
+"us"
+],
+[
+"I1702.46275.gracenote.com",
+"YES Network",
+"us"
+],
+[
+"I193.24521.gracenote.com",
+"Telemundo",
+"us"
+],
+[
+"I202.116034.gracenote.com",
+"Marquee Sports Network",
+"us"
+],
+[
+"I413.65596.gracenote.com",
+"Altitude Sports",
+"us"
+],
+[
+"I428.49882.gracenote.com",
+"Sportsnet Pittsburgh",
+"us"
+],
+[
+"I402.11118.schedulesdirect.org",
+"Univision",
+"us"
+],
+[
+"I408.68040.schedulesdirect.org",
+"UniMAS",
+"us"
+],
+[
+"I410.14791.schedulesdirect.org",
+"NBC Universo",
+"us"
+],
+[
+"I464.75176.schedulesdirect.org",
+"TUDN",
+"us"
+],
+[
+"I465.72189.schedulesdirect.org",
+"Fox Sports Deportes",
+"us"
+],
+[
+"I621.66879.schedulesdirect.org",
+"Fox Soccer Plus",
+"us"
+],
+[
+"I625.80621.schedulesdirect.org",
+"Willow Xtra",
+"us"
+],
+[
+"beINSports1.au",
+"beIN Sports 1",
+"au"
+],
+[
+"beINSports2.au",
+"beIN Sports 2",
+"au"
+],
+[
+"beINSports3.au",
+"beIN Sports 3",
+"au"
+],
+[
+"SkyRacing1.au",
+"Sky Racing 1",
+"au"
+],
+[
+"SkyRacing2.au",
+"Sky Racing 2",
+"au"
+],
+[
+"Sky.Sport.Uno.it",
+"Sky Sport Uno IT",
+"it"
+],
+[
+"Sky.Sport.Calcio.it",
+"Sky Sport Calcio IT",
+"it"
+],
+[
+"Sky.Sport.Tennis.it",
+"Sky Sport Tennis IT",
+"it"
+],
+[
+"Sky.Sport.Golf.it",
+"Sky Sport Golf IT",
+"it"
+],
+[
+"Sky.Sport.F1.it",
+"Sky Sport F1 IT",
+"it"
+],
+[
+"Sky.Sport.MotoGP.it",
+"Sky Sport MotoGP IT",
+"it"
+],
+[
+"Sky.Sport.NBA.it",
+"Sky Sport NBA IT",
+"it"
+],
+[
+"Sky.Sport.Max.it",
+"Sky Sport Max IT",
+"it"
+],
+[
+"Sky.Sport.Arena.it",
+"Sky Sport Arena IT",
+"it"
+],
+[
+"Sky.Sport.Mix.it",
+"Sky Sport Mix IT",
+"it"
+],
+[
+"SuperTennis.HD.it",
+"SuperTennis",
+"it"
+],
+[
+"RaiSport.it",
+"Rai Sport",
+"it"
+],
+[
+"DAZN.1.it.it",
+"DAZN 1 IT",
+"it"
+],
+[
+"Eurosport.Italia.it",
+"Eurosport 1 IT",
+"it"
+],
+[
+"Eurosport.2.Italia.it",
+"Eurosport 2 IT",
+"it"
+],
+[
+"Sky.Sport.24.it",
+"Sky Sport 24 IT",
+"it"
+],
+[
+"Servus.TV.Österreich.de",
+"ServusTV",
+"de"
+],
+[
+"SPORT1.de",
+"SPORT1 DE",
+"de"
+],
+[
+"Eurosport.1.de",
+"Eurosport 1 DE",
+"de"
+],
+[
+"Eurosport.2.de",
+"Eurosport 2 DE",
+"de"
+],
+[
+"ORF.SPORT.+.de",
+"ORF Sport+",
+"de"
+],
+[
+"Sky.Sport.Bundesliga.de",
+"Sky Sport Bundesliga DE",
+"de"
+],
+[
+"Sky.Sport.News.de",
+"Sky Sport News DE",
+"de"
+],
+[
+"Sky.Sport.F1.de",
+"Sky Sport F1 DE",
+"de"
+],
+[
+"Sky.Sport.Premier.League.de",
+"Sky Sport Premier League DE",
+"de"
+],
+[
+"Sky.Sport.Golf.de",
+"Sky Sport Golf DE",
+"de"
+],
+[
+"Sky.Sport.Mix.de",
+"Sky Sport Mix DE",
+"de"
+],
+[
+"Sky.Sport.Tennis.de",
+"Sky Sport Tennis DE",
+"de"
+],
+[
+"Sky.Sport.Top.Event.de",
+"Sky Sport Top Event DE",
+"de"
+],
+[
+"Sky.Sport.Austria.de",
+"Sky Sport Austria DE",
+"de"
+],
+[
+"DAZN.1.de",
+"DAZN 1 DE",
+"de"
+],
+[
+"DAZN.2.de",
+"DAZN 2 DE",
+"de"
+],
+[
+"Sky.Sport.1.de",
+"Sky Sport 1 DE",
+"de"
+],
+[
+"Sky.Sport.2.de",
+"Sky Sport 2 DE",
+"de"
+],
+[
+"ESPN.2.nl",
+"ESPN 2 NL",
+"nl"
+],
+[
+"ESPN.3.nl",
+"ESPN 3 NL",
+"nl"
+],
+[
+"ESPN.4.nl",
+"ESPN 4 NL",
+"nl"
+],
+[
+"ESPN.nl",
+"ESPN NL",
+"nl"
+],
+[
+"Viaplay.TV.nl",
+"Viaplay TV NL",
+"nl"
+],
+[
+"Ziggo.Sport.1.nl",
+"Ziggo Sport 1",
+"nl"
+],
+[
+"Ziggo.Sport.2.nl",
+"Ziggo Sport 2",
+"nl"
+],
+[
+"Ziggo.Sport.3.nl",
+"Ziggo Sport 3",
+"nl"
+],
+[
+"Ziggo.Sport.4.nl",
+"Ziggo Sport 4",
+"nl"
+],
+[
+"Ziggo.Sport.5.nl",
+"Ziggo Sport 5",
+"nl"
+],
+[
+"Ziggo.Sport.6.nl",
+"Ziggo Sport 6",
+"nl"
+],
+[
+"SPORT.TV1.HD.pt",
+"Sport TV 1",
+"pt"
+],
+[
+"Eurosport.1.HD.pt",
+"Eurosport 1 PT",
+"pt"
+],
+[
+"SPORT.TV2.HD.pt",
+"Sport TV 2",
+"pt"
+],
+[
+"SPORT.TV5.HD.pt",
+"Sport TV 5",
+"pt"
+],
+[
+"SPORT.TV3.HD.pt",
+"Sport TV 3",
+"pt"
+],
+[
+"SPORT.TV4.HD.pt",
+"Sport TV 4",
+"pt"
+],
+[
+"SPORT.TV+.HD.pt",
+"Sport TV+",
+"pt"
+],
+[
+"DAZN.3.pt",
+"DAZN 3 PT",
+"pt"
+],
+[
+"DAZN.4.pt",
+"DAZN 4 PT",
+"pt"
+],
+[
+"DAZN.5.pt",
+"DAZN 5 PT",
+"pt"
+],
+[
+"DAZN.1.pt",
+"DAZN 1 PT",
+"pt"
+],
+[
+"DAZN.2.pt",
+"DAZN 2 PT",
+"pt"
+],
+[
+"Eurosport.2.HD.pt",
+"Eurosport 2 PT",
+"pt"
+],
+[
+"Beinsports.tr",
+"beIN Sports 1 TR",
+"tr"
+],
+[
+"Beinsports.2.tr",
+"beIN Sports 2 TR",
+"tr"
+],
+[
+"Beinsports.3.tr",
+"beIN Sports 3 TR",
+"tr"
+],
+[
+"Beinsports.4.tr",
+"beIN Sports 4 TR",
+"tr"
+],
+[
+"SSport.tr",
+"S Sport",
+"tr"
+],
+[
+"SSport.2.tr",
+"S Sport 2",
+"tr"
+],
+[
+"Sony.Ten.5.HD.in",
+"Sony Ten 5",
+"in"
+],
+[
+"Sony.Ten.1.HD.in",
+"Sony Ten 1",
+"in"
+],
+[
+"Sony.Ten.2.HD.in",
+"Sony Ten 2",
+"in"
+],
+[
+"beIN_SPORTS1_DIGITAL_Mono_EN.bein",
+"beIN Sports 1 MENA",
+"mena"
+],
+[
+"beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein",
+"beIN Sports English 1 MENA",
+"mena"
+],
+[
+"beIN_SPORTS2_DIGITAL_Mono_EN.bein",
+"beIN Sports 2 MENA",
+"mena"
+],
+[
+"beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein",
+"beIN Sports English 2 MENA",
+"mena"
+],
+[
+"beIN_SPORTS3_DIGITAL_Mono_EN.bein",
+"beIN Sports 3 MENA",
+"mena"
+],
+[
+"beIN_SPORTS4_DIGITAL_Mono_EN.bein",
+"beIN Sports 4 MENA",
+"mena"
+],
+[
+"beIN_SPORTS5_DIGITAL_Mono_EN.bein",
+"beIN Sports 5 MENA",
+"mena"
+],
+[
+"beIN_SPORTS7_DIGITAL_Mono_EN.bein",
+"beIN Sports 7 MENA",
+"mena"
+],
+[
+"Alkass.One.HD.ae",
+"Alkass One",
+"ae"
+],
+[
+"Alkass.Two.HD.ae",
+"Alkass Two",
+"ae"
+],
+[
+"en:.Abu.Dhabi.Sports.1.ae",
+"Abu Dhabi Sports 1",
+"ae"
+],
+[
+"en:.Abu.Dhabi.Sports.2.ae",
+"Abu Dhabi Sports 2",
+"ae"
+],
+[
+"Novasports.Premier.League..gr",
+"Novasports Premier League",
+"gr"
+],
+[
+"COSMOTE.Sport.1.HD.gr",
+"Cosmote Sport 1",
+"gr"
+],
+[
+"COSMOTE.Sport.2.HD.gr",
+"Cosmote Sport 2",
+"gr"
+],
+[
+"COSMOTE.Sport.3.HD.gr",
+"Cosmote Sport 3",
+"gr"
+],
+[
+"COSMOTE.Sport.4.HD.gr",
+"Cosmote Sport 4",
+"gr"
+],
+[
+"COSMOTE.Sport.5.HD.gr",
+"Cosmote Sport 5",
+"gr"
+],
+[
+"COSMOTE.Sport.6.HD.gr",
+"Cosmote Sport 6",
+"gr"
+],
+[
+"COSMOTE.Sport.7.HD.gr",
+"Cosmote Sport 7",
+"gr"
+],
+[
+"COSMOTE.Sport.8.HD.gr",
+"Cosmote Sport 8",
+"gr"
+],
+[
+"COSMOTE.Sport.9.HD.gr",
+"Cosmote Sport 9",
+"gr"
+],
+[
+"Novasports1HD.gr",
+"Novasports 1",
+"gr"
+],
+[
+"Novasports2HD.gr",
+"Novasports 2",
+"gr"
+],
+[
+"Novasports3HD.gr",
+"Novasports 3",
+"gr"
+],
+[
+"Novasports4HD.gr",
+"Novasports 4",
+"gr"
+],
+[
+"Novasports5HD.gr",
+"Novasports 5",
+"gr"
+],
+[
+"Novasports6HD.gr",
+"Novasports 6",
+"gr"
+],
+[
+"TV3.SPORT.dk",
+"TV3 Sport",
+"dk"
+],
+[
+"TV.2.Sport.dk",
+"TV 2 Sport",
+"dk"
+],
+[
+"Viaplay.Sport.1.dk",
+"Viaplay Sport 1 DK",
+"dk"
+],
+[
+"Viaplay.Sport.2.dk",
+"Viaplay Sport 2 DK",
+"dk"
+],
+[
+"Viaplay.Sport.3.dk",
+"Viaplay Sport 3 DK",
+"dk"
+],
+[
+"TV.2.Sport.X.dk",
+"TV 2 Sport X",
+"dk"
+],
+[
+"Astro.Arena.my",
+"Astro Arena",
+"my"
+],
+[
+"Astro.Grandstand.my",
+"Astro Grandstand",
+"my"
+],
+[
+"Astro.Premier.League.my",
+"Astro Premier League",
+"my"
+],
+[
+"Astro.Premier.League.2.my",
+"Astro Premier League 2",
+"my"
+],
+[
+"Astro.Premier.League.3.my",
+"Astro Premier League 3",
+"my"
+],
+[
+"Astro.Football.my",
+"Astro Football",
+"my"
+],
+[
+"Astro.Sports.Plus.my",
+"Astro Sports Plus",
+"my"
+],
+[
+"beIN.SPORTS.1.my",
+"beIN Sports 1 MY",
+"my"
+],
+[
+"beIN.SPORTS.2.my",
+"beIN Sports 2 MY",
+"my"
+],
+[
+"beIN.SPORTS.3.my",
+"beIN Sports 3 MY",
+"my"
+],
+[
+"Hub.Sports.1.HD.sg",
+"Hub Sports 1",
+"sg"
+],
+[
+"Hub.Sports.2.HD.sg",
+"Hub Sports 2",
+"sg"
+],
+[
+"Hub.Sports.3.HD.sg",
+"Hub Sports 3",
+"sg"
+],
+[
+"Hub.Sports.4.HD.sg",
+"Hub Sports 4",
+"sg"
+],
+[
+"Hub.Premier.1.sg",
+"Hub Premier 1",
+"sg"
+],
+[
+"Hub.Premier.2.sg",
+"Hub Premier 2",
+"sg"
+],
+[
+"Hub.Premier.3.sg",
+"Hub Premier 3",
+"sg"
+],
+[
+"Canal.ESPN.(Argentina).ar",
+"ESPN Argentina",
+"ar"
+],
+[
+"Canal.ESPN.3.(Argentina).ar",
+"ESPN 3 Argentina",
+"ar"
+],
+[
+"Canal.TyC.Sports.ar",
+"TyC Sports",
+"ar"
+],
+[
+"Claro.Sports.1.mx",
+"Claro Sports",
+"mx"
+],
+[
+"ESPN.MX.mx",
+"ESPN México",
+"mx"
+],
+[
+"FOX.SPORTS.PREMIUM.mx",
+"Fox Sports Premium MX",
+"mx"
+],
+[
+"Canal.Sky.Sports.1.(México).mx",
+"Sky Sports México",
+"mx"
+],
+[
+"J.SPORTS.1.jp",
+"J SPORTS 1",
+"jp"
+],
+[
+"J.SPORTS.2.jp",
+"J SPORTS 2",
+"jp"
+],
+[
+"J.SPORTS.3.jp",
+"J SPORTS 3",
+"jp"
+],
+[
+"J.SPORTS.4.jp",
+"J SPORTS 4",
+"jp"
+],
+[
+"L'Equipe.fr",
+"L'Equipe",
+"fr"
+],
+[
+"RMCSport2.fr",
+"RMC Sport 2",
+"fr"
+],
+[
+"RMCSport1.fr",
+"RMC Sport 1",
+"fr"
+],
+[
+"beINSPORTS1.fr",
+"beIN Sports 1 FR",
+"fr"
+],
+[
+"beINSPORTS2.fr",
+"beIN Sports 2 FR",
+"fr"
+],
+[
+"beINSPORTS3.fr",
+"beIN Sports 3 FR",
+"fr"
+],
+[
+"CANAL+SPORT360.fr",
+"CANAL+ SPORT 360 FR",
+"fr"
+],
+[
+"CANAL+FOOT.fr",
+"CANAL+ FOOT FR",
+"fr"
+],
+[
+"CANAL+.fr",
+"CANAL+ FR",
+"fr"
+],
+[
+"TVPSport.pl",
+"TVP Sport",
+"pl"
+],
+[
+"Eurosport2.pl",
+"Eurosport 2 PL",
+"pl"
+],
+[
+"CANAL+Sport.pl",
+"CANAL+ Sport PL",
+"pl"
+],
+[
+"CANAL+Sport2.pl",
+"CANAL+ Sport 2 PL",
+"pl"
+],
+[
+"ElevenSports1.pl",
+"Eleven Sports 1 PL",
+"pl"
+],
+[
+"ElevenSports2.pl",
+"Eleven Sports 2 PL",
+"pl"
+],
+[
+"ElevenSports3.pl",
+"Eleven Sports 3 PL",
+"pl"
+],
+[
+"ElevenSports4.pl",
+"Eleven Sports 4 PL",
+"pl"
+],
+[
+"Eurosport1.pl",
+"Eurosport 1 PL",
+"pl"
+],
+[
+"PolsatSport1.pl",
+"Polsat Sport 1",
+"pl"
+],
+[
+"PolsatSport3.pl",
+"Polsat Sport 3",
+"pl"
+],
+[
+"PolsatSport2.pl",
+"Polsat Sport 2",
+"pl"
+],
+[
+"VOOSportWorld1.be",
+"VOO Sport World 1",
+"be"
+],
+[
+"VOOSportWorld2.be",
+"VOO Sport World 2",
+"be"
+],
+[
+"ESPN.br",
+"ESPN BR",
+"br"
+],
+[
+"ESPN2.br",
+"ESPN 2 BR",
+"br"
+],
+[
+"PremiereClubes.br",
+"Premiere Clubes",
+"br"
+],
+[
+"SporTV.br",
+"SporTV",
+"br"
+],
+[
+"SporTV2.br",
+"SporTV2",
+"br"
+],
+[
+"SporTV3.br",
+"SporTV3",
+"br"
+],
+[
+"BandSports.br",
+"BandSports",
+"br"
+],
+[
+"Combate.br",
+"Combate",
+"br"
+],
+[
+"ESPN3.br",
+"ESPN 3 BR",
+"br"
+],
+[
+"ESPN4.br",
+"ESPN 4 BR",
+"br"
+],
+[
+"VSport1.se",
+"V Sport 1 SE",
+"se"
+],
+[
+"VSportPremium.se",
+"V Sport Premium SE",
+"se"
+],
+[
+"VSportExtra.se",
+"V Sport Extra SE",
+"se"
+],
+[
+"VSportMotor.se",
+"V Sport Motor SE",
+"se"
+],
+[
+"VSportGolf.se",
+"V Sport Golf SE",
+"se"
+],
+[
+"VSportFotboll.se",
+"V Sport Fotboll SE",
+"se"
+],
+[
+"TV4Sportkanalen.se",
+"TV4 Sportkanalen",
+"se"
+],
+[
+"TV4Fotboll.se",
+"TV4 Fotboll",
+"se"
+],
+[
+"Eurosport1.se",
+"Eurosport 1 SE",
+"se"
+],
+[
+"Eurosport2.se",
+"Eurosport 2 SE",
+"se"
+],
+[
+"S4C.uk",
+"S4C",
+"uk"
+],
+[
+"BBCAlba.uk",
+"BBC Alba",
+"uk"
+],
+[
+"LaLigaTV.uk",
+"LaLiga TV",
+"uk"
+],
+[
+"BBCScotland.uk",
+"BBC Scotland",
+"uk"
+],
+[
+"TNTSportsUltimate.uk",
+"TNT Sports Ultimate",
+"uk"
+],
+[
+"TNTSportsBoxOffice.uk",
+"TNT Sports Box Office",
+"uk"
+],
+[
+"SkySportsBoxOffice.uk",
+"Sky Sports Box Office",
+"uk"
+],
+[
+"TNTSports9.uk",
+"TNT Sports 9",
+"uk"
+],
+[
+"Sky.Sports.Ultra.HD.1.uk",
+"Sky Sports Ultra HD 1",
+"uk"
+],
+[
+"Sky.Sports.Ultra.HD.2.uk",
+"Sky Sports Ultra HD 2",
+"uk"
+],
+[
+"TNT.Sports.10.HD.uk",
+"TNT Sports 10",
+"uk"
+],
+[
+"truTV.HD.us2",
+"truTV",
+"us"
+],
+[
+"NBC.East.Stream.us2",
+"NBC",
+"us"
+],
+[
+"NBC.Sports.Philadelphia.HD.us2",
+"NBC Sports Philadelphia",
+"us"
+],
+[
+"NESN+.New.England.Sports.Network.Plus.us2",
+"NESN+",
+"us"
+],
+[
+"Willow.2.Xtra.us2",
+"Willow 2",
+"us"
+],
+[
+"ABC.National.Feed.us2",
+"ABC US",
+"us"
+],
+[
+"MASN.-.Mid.Atlantic.Sports.Network.us2",
+"MASN",
+"us"
+],
+[
+"CBS.Sports.Golazo.Network.us2",
+"CBS Sports Golazo Network",
+"us"
+],
+[
+"beIN.Sports.En.Español.HD.us2",
+"beIN Sports en Español US",
+"us"
+],
+[
+"Willow.Cricket.HD.us2",
+"Willow",
+"us"
+],
+[
+"TyC.Sports.Internacional.USA.us2",
+"TyC Sports Internacional",
+"us"
+],
+[
+"NBA.League.Pass.2.us2",
+"NBA League Pass 2",
+"us"
+],
+[
+"NBA.League.Pass.1.us2",
+"NBA League Pass 1",
+"us"
+],
+[
+"NBA.League.Pass.10.us2",
+"NBA League Pass 10",
+"us"
+],
+[
+"NBA.League.Pass.3.us2",
+"NBA League Pass 3",
+"us"
+],
+[
+"NBA.League.Pass.9.us2",
+"NBA League Pass 9",
+"us"
+],
+[
+"NBA.League.Pass.8.us2",
+"NBA League Pass 8",
+"us"
+],
+[
+"NBA.League.Pass.7.us2",
+"NBA League Pass 7",
+"us"
+],
+[
+"NBA.League.Pass.5.us2",
+"NBA League Pass 5",
+"us"
+],
+[
+"NBA.League.Pass.6.us2",
+"NBA League Pass 6",
+"us"
+],
+[
+"NBA.League.Pass.4.us2",
+"NBA League Pass 4",
+"us"
+],
+[
+"MLB.Network.Strike.Zone.HD.us2",
+"MLB Strike Zone",
+"us"
+],
+[
+"ROOT.Sports.Northwest.HD.us2",
+"ROOT Sports Northwest",
+"us"
+],
+[
+"Réseau.des.Sports.Info.ca2",
+"RDS Info",
+"ca"
+],
+[
+"CTV.Toronto.HD.ca2",
+"CTV",
+"ca"
+],
+[
+"Réseau.des.Sports.(RDS).HD.ca2",
+"RDS",
+"ca"
+],
+[
+"WFXT-DT.ca2",
+"FOX US",
+"ca"
+],
+[
+"CTV.Speed.HD.ca2",
+"CTV Speed",
+"ca"
+],
+[
+"NBA.TV.Canada.HD.ca2",
+"NBA TV Canada",
+"ca"
+],
+[
+"The.Fight.Network.HD.ca2",
+"Fight Network",
+"ca"
+],
+[
+"beIN.Sports.HD.(Canada).ca2",
+"beIN Sports CA",
+"ca"
+],
+[
+"TVA.Sports.HD.ca2",
+"TVA Sports",
+"ca"
+],
+[
+"TVA.Sports.2.HD.ca2",
+"TVA Sports 2",
+"ca"
+],
+[
+"RDS2.HD.ca2",
+"RDS 2",
+"ca"
+],
+[
+"Noovo.ca2",
+"Noovo",
+"ca"
+],
+[
+"Sportsnet.4K.ca2",
+"Sportsnet 4K",
+"ca"
+],
+[
+"One.Soccer.ca2",
+"OneSoccer",
+"ca"
+],
+[
+"TVA.Sports.3.HD.ca2",
+"TVA Sports 3",
+"ca"
+],
+[
+"mjh-tvnz-2",
+"TVNZ 2",
+"nz"
+],
+[
+"mjh-tvnz-1",
+"TVNZ 1",
+"nz"
+],
+[
+"mjh-three",
+"Three NZ",
+"nz"
+],
+[
+"mjh-tvnz-duke",
+"TVNZ DUKE",
+"nz"
+],
+[
+"Sky.Sport.8.nz",
+"Sky Sport 8",
+"nz"
+],
+[
+"Sky.Arena.nz",
+"Sky Arena",
+"nz"
+],
+[
+"France.3..fr",
+"France 3",
+"fr"
+],
+[
+"France.2..fr",
+"France 2",
+"fr"
+],
+[
+"CANAL+.UHD.fr",
+"CANAL+ UHD FR",
+"fr"
+],
+[
+"CANAL+LIVE.1.fr",
+"CANAL+ Live 1 FR",
+"fr"
+],
+[
+"CANAL+LIVE.2.fr",
+"CANAL+ Live 2 FR",
+"fr"
+],
+[
+"TF1.fr",
+"TF1",
+"fr"
+],
+[
+"CANAL+LIVE.3.fr",
+"CANAL+ Live 3 FR",
+"fr"
+],
+[
+"beIN.SPORTS.MAX.4.fr",
+"beIN Sports MAX 4 FR",
+"fr"
+],
+[
+"CANAL+LIVE.5.fr",
+"CANAL+ Live 5 FR",
+"fr"
+],
+[
+"Sport.en.France.fr",
+"Sport en France",
+"fr"
+],
+[
+"M6.fr",
+"M6",
+"fr"
+],
+[
+"CANAL+LIVE.7.fr",
+"CANAL+ Live 7 FR",
+"fr"
+],
+[
+"CANAL+LIVE.4.fr",
+"CANAL+ Live 4 FR",
+"fr"
+],
+[
+"beIN.SPORTS.MAX.9.fr",
+"beIN Sports MAX 9 FR",
+"fr"
+],
+[
+"DAZN.1.fr",
+"DAZN 1 FR",
+"fr"
+],
+[
+"CANAL+LIVE.9.fr",
+"CANAL+ Live 9 FR",
+"fr"
+],
+[
+"CANAL+LIVE.10.fr",
+"CANAL+ Live 10 FR",
+"fr"
+],
+[
+"beIN.SPORTS.MAX.8.fr",
+"beIN Sports MAX 8 FR",
+"fr"
+],
+[
+"CANAL+LIVE.8.fr",
+"CANAL+ Live 8 FR",
+"fr"
+],
+[
+"CANAL+LIVE.6.fr",
+"CANAL+ Live 6 FR",
+"fr"
+],
+[
+"beIN.SPORTS.MAX.5.fr",
+"beIN Sports MAX 5 FR",
+"fr"
+],
+[
+"beIN.SPORTS.MAX.7.fr",
+"beIN Sports MAX 7 FR",
+"fr"
+],
+[
+"CANAL+LIVE.19.fr",
+"CANAL+ Live 19 FR",
+"fr"
+],
+[
+"W9.fr",
+"W9",
+"fr"
+],
+[
+"CANAL+LIVE.14.fr",
+"CANAL+ Live 14 FR",
+"fr"
+],
+[
+"CANAL+LIVE.16.fr",
+"CANAL+ Live 16 FR",
+"fr"
+],
+[
+"CANAL+LIVE.13.fr",
+"CANAL+ Live 13 FR",
+"fr"
+],
+[
+"CANAL+LIVE.15.fr",
+"CANAL+ Live 15 FR",
+"fr"
+],
+[
+"CANAL+LIVE.17.fr",
+"CANAL+ Live 17 FR",
+"fr"
+],
+[
+"CANAL+LIVE.12.fr",
+"CANAL+ Live 12 FR",
+"fr"
+],
+[
+"CANAL+LIVE.11.fr",
+"CANAL+ Live 11 FR",
+"fr"
+],
+[
+"CANAL+LIVE.18.fr",
+"CANAL+ Live 18 FR",
+"fr"
+],
+[
+"RMC.Sport.Live.2.fr",
+"RMC Sport Live 2",
+"fr"
+],
+[
+"RMC.Sport.Live.4.fr",
+"RMC Sport Live 4",
+"fr"
+],
+[
+"beIN.SPORTS.MAX.10.fr",
+"beIN Sports MAX 10 FR",
+"fr"
+],
+[
+"beIN.SPORTS.MAX.6.fr",
+"beIN Sports MAX 6 FR",
+"fr"
+],
+[
+"RMC.Sport.Live.3.fr",
+"RMC Sport Live 3",
+"fr"
+],
+[
+"NOVO19.fr",
+"Novo19",
+"fr"
+],
+[
+"TMC.fr",
+"TMC",
+"fr"
+],
+[
+"ZDF.de",
+"ZDF",
+"de"
+],
+[
+"Das.Erste.de",
+"Das Erste",
+"de"
+],
+[
+"ProSieben.de",
+"ProSieben",
+"de"
+],
+[
+"NITRO.de",
+"RTL NITRO",
+"de"
+],
+[
+"PULS.4.de",
+"PULS 4 AT",
+"de"
+],
+[
+"SAT.1.de",
+"SAT.1",
+"de"
+],
+[
+"RTL.de",
+"RTL DE",
+"de"
+],
+[
+"SPORT1+.de",
+"SPORT1+ DE",
+"de"
+],
+[
+"SportDigital1+.de",
+"Sportdigital1+",
+"de"
+],
+[
+"sportdigital.Fussball.de",
+"Sportdigital Fussball",
+"de"
+],
+[
+"ORF1.at",
+"ORF 1",
+"at"
+],
+[
+"Rai.2.HD..102.it",
+"Rai 2",
+"it"
+],
+[
+"Italia.1.it",
+"Italia 1",
+"it"
+],
+[
+"Canale.5.it",
+"Canale 5",
+"it"
+],
+[
+"Rai.1.HD..101.it",
+"Rai 1",
+"it"
+],
+[
+"cielo.it",
+"cielo",
+"it"
+],
+[
+"TV8.HD.it",
+"TV8 IT",
+"it"
+],
+[
+"Sportitalia.HD.it",
+"Sportitalia",
+"it"
+],
+[
+"Nove.it",
+"Nove",
+"it"
+],
+[
+"SkySportLegend.it",
+"Sky Sport Legend IT",
+"it"
+],
+[
+"SkySport251.it",
+"Sky Sport 251 IT",
+"it"
+],
+[
+"SkySport252.it",
+"Sky Sport 252 IT",
+"it"
+],
+[
+"SkySport253.it",
+"Sky Sport 253 IT",
+"it"
+],
+[
+"SkySport254.it",
+"Sky Sport 254 IT",
+"it"
+],
+[
+"SkySport255.it",
+"Sky Sport 255 IT",
+"it"
+],
+[
+"SkySport256.it",
+"Sky Sport 256 IT",
+"it"
+],
+[
+"SkySport257.it",
+"Sky Sport 257 IT",
+"it"
+],
+[
+"RTP.1.HD.pt",
+"RTP 1",
+"pt"
+],
+[
+"TVI.HD.pt",
+"TVI",
+"pt"
+],
+[
+"Canal.11.HD.pt",
+"Canal 11",
+"pt"
+],
+[
+"SIC.HD.pt",
+"SIC",
+"pt"
+],
+[
+"Sport.TV.6.HD.pt",
+"Sport TV 6",
+"pt"
+],
+[
+"Sport.TV.7.HD.pt",
+"Sport TV 7",
+"pt"
+],
+[
+"GOL.es",
+"GOL PLAY",
+"es"
+],
+[
+"Telecinco.es",
+"Telecinco",
+"es"
+],
+[
+"Cuatro.es",
+"Cuatro",
+"es"
+],
+[
+"Esport3.es",
+"Esport 3",
+"es"
+],
+[
+"EEN.be",
+"VRT 1",
+"be"
+],
+[
+"LA.UNE.be",
+"La Une",
+"be"
+],
+[
+"VTM.be",
+"VTM",
+"be"
+],
+[
+"Play.be",
+"Play BE",
+"be"
+],
+[
+"RTL.TVI.be",
+"RTL TVI",
+"be"
+],
+[
+"CLUB.RTL.be",
+"RTL Club",
+"be"
+],
+[
+"TIPIK.be",
+"Tipik",
+"be"
+],
+[
+"CANVAS.be",
+"VRT Canvas",
+"be"
+],
+[
+"VTM2.be",
+"VTM 2",
+"be"
+],
+[
+"NPO.1.nl",
+"NPO 1",
+"nl"
+],
+[
+"SBS6.nl",
+"SBS6",
+"nl"
+],
+[
+"Viaplay.TV+.nl",
+"Viaplay TV+ NL",
+"nl"
+],
+[
+"Eurosport.1.nl",
+"Eurosport 1 NL",
+"nl"
+],
+[
+"Eurosport.2.nl",
+"Eurosport 2 NL",
+"nl"
+],
+[
+"RTL.7.nl",
+"RTL 7",
+"nl"
+],
+[
+"NPO.3.nl",
+"NPO 3",
+"nl"
+],
+[
+"RTLLëtzebuerg.lu",
+"RTL Lëtzebuerg",
+"lu"
+],
+[
+"RTLZwee.lu",
+"RTL Zwee",
+"lu"
+],
+[
+"RTS.1.ch",
+"RTS 1 CH",
+"ch"
+],
+[
+"RSI.La.1.ch",
+"RSI La 1",
+"ch"
+],
+[
+"RTS.2.ch",
+"RTS 2 CH",
+"ch"
+],
+[
+"MySports.Eins.ch",
+"mySports One",
+"ch"
+],
+[
+"SRF.1.ch",
+"SRF 1",
+"ch"
+],
+[
+"MySports.Un.ch",
+"mySports Un",
+"ch"
+],
+[
+"SRF.zwei.ch",
+"SRF zwei",
+"ch"
+],
+[
+"RSI.LA.2.ch",
+"RSI La 2",
+"ch"
+],
+[
+"CANAL+.PREMIER.LEAGUE.ch",
+"CANAL+ Premier League",
+"ch"
+],
+[
+"Sky.Sport.2.D.ch",
+"Sky Sport 2 CH",
+"ch"
+],
+[
+"MySports.2.F.ch",
+"mySports 2",
+"ch"
+],
+[
+"MySports.4.F.ch",
+"mySports 4",
+"ch"
+],
+[
+"MySports.6.F.ch",
+"mySports 6",
+"ch"
+],
+[
+"MySports.7.F.ch",
+"mySports 7",
+"ch"
+],
+[
+"MySports.5.F.ch",
+"mySports 5",
+"ch"
+],
+[
+"MySports.3.F.ch",
+"mySports 3",
+"ch"
+],
+[
+"blue.Sport.10.Live.ch",
+"blue Sport 10",
+"ch"
+],
+[
+"blue.Sport.9.Live.ch",
+"blue Sport 9",
+"ch"
+],
+[
+"blue.Sport.5.Live.ch",
+"blue Sport 5",
+"ch"
+],
+[
+"blue.Sport.6.Live.ch",
+"blue Sport 6",
+"ch"
+],
+[
+"blue.Sport.4.Live.ch",
+"blue Sport 4",
+"ch"
+],
+[
+"Sky.Sport.ch",
+"Sky Sport CH",
+"ch"
+],
+[
+"blue.Sport.8.Live.ch",
+"blue Sport 8",
+"ch"
+],
+[
+"blue.Sport.7.Live.ch",
+"blue Sport 7",
+"ch"
+],
+[
+"Sky.Sport.1.D.ch",
+"Sky Sport 1 CH",
+"ch"
+],
+[
+"DR1.dk",
+"DR1",
+"dk"
+],
+[
+"DR2.dk",
+"DR2",
+"dk"
+],
+[
+"6eren.dk",
+"6'eren",
+"dk"
+],
+[
+"Kanal5.dk",
+"Kanal 5 DK",
+"dk"
+],
+[
+"TV3MAX.dk",
+"TV3 Max DK",
+"dk"
+],
+[
+"TV3+.dk",
+"TV3+ DK",
+"dk"
+],
+[
+"Eurosport2.dk",
+"Eurosport 2 DK",
+"dk"
+],
+[
+"Eurosport1.dk",
+"Eurosport 1 DK",
+"dk"
+],
+[
+"Vsportgolf.dk",
+"V Sport Golf DK",
+"dk"
+],
+[
+"Vsportultra.dk",
+"V Sport Ultra DK",
+"dk"
+],
+[
+"NRK2.no",
+"NRK2",
+"no"
+],
+[
+"VGTV.no",
+"VGTV",
+"no"
+],
+[
+"NRK1.no",
+"NRK1",
+"no"
+],
+[
+"TV2Direkte.no",
+"TV 2 Direkte NO",
+"no"
+],
+[
+"TVNorge.no",
+"TVNorge",
+"no"
+],
+[
+"EurosportNorge.no",
+"Eurosport Norge",
+"no"
+],
+[
+"Eurosport1.no",
+"Eurosport 1 NO",
+"no"
+],
+[
+"VsportPremierLeague.no",
+"V Sport Premier League NO",
+"no"
+],
+[
+"VsportPremierLeague1.no",
+"V Sport Premier League 1 NO",
+"no"
+],
+[
+"VsportPremierLeague2.no",
+"V Sport Premier League 2 NO",
+"no"
+],
+[
+"VsportPremierLeague3.no",
+"V Sport Premier League 3 NO",
+"no"
+],
+[
+"VsportPremierLeague4.no",
+"V Sport Premier League 4 NO",
+"no"
+],
+[
+"TV2SportPremium.no",
+"TV 2 Sport Premium NO",
+"no"
+],
+[
+"YleTV2.fi",
+"Yle TV2",
+"fi"
+],
+[
+"Nelonen.fi",
+"Nelonen",
+"fi"
+],
+[
+"YleTV1.fi",
+"Yle TV1",
+"fi"
+],
+[
+"MTV3.fi",
+"MTV3 FI",
+"fi"
+],
+[
+"TV5.fi",
+"TV5 FI",
+"fi"
+],
+[
+"Eurosport1.fi",
+"Eurosport 1 FI",
+"fi"
+],
+[
+"Eurosport2.fi",
+"Eurosport 2 FI",
+"fi"
+],
+[
+"Vsportpremium.fi",
+"V Sport premium FI",
+"fi"
+],
+[
+"Vsport2Suomi.fi",
+"V Sport 2 Suomi",
+"fi"
+],
+[
+"Vsport1.fi",
+"V Sport 1 FI",
+"fi"
+],
+[
+"MTVUrheilu2.fi",
+"MTV Urheilu 2",
+"fi"
+],
+[
+"Vsport1Suomi.fi",
+"V Sport 1 Suomi",
+"fi"
+],
+[
+"MTVUrheilu1.fi",
+"MTV Urheilu 1",
+"fi"
+],
+[
+"MTVUrheilu3.fi",
+"MTV Urheilu 3",
+"fi"
+],
+[
+"Vsportultra.fi",
+"V Sport ultra FI",
+"fi"
+],
+[
+"[KANAL9H].Kanal.9.HD.se",
+"Kanal 9",
+"se"
+],
+[
+"[SVT1HD].SVT1.HD.se",
+"SVT1",
+"se"
+],
+[
+"[TV4HD].TV4.HD.se",
+"TV4 SE",
+"se"
+],
+[
+"[KANL5HD].KANAL.5.HD.se",
+"Kanal 5 SE",
+"se"
+],
+[
+"[SVT2HD].SVT2.HD.se",
+"SVT2",
+"se"
+],
+[
+"[VSPOVIS].V.Sport.Vinter.se",
+"V Sport Vinter SE",
+"se"
+],
+[
+"[TV4HOSV].TV4.Hockey.se",
+"TV4 Hockey",
+"se"
+],
+[
+"[TV4TESV].TV4.Tennis.se",
+"TV4 Tennis",
+"se"
+],
+[
+"[TV4SPL2].TV4.Sport.Live.2.se",
+"TV4 Sport Live 2",
+"se"
+],
+[
+"[TV4SPL4].TV4.Sport.Live.4.se",
+"TV4 Sport Live 4",
+"se"
+],
+[
+"[TV4SPL1].TV4.Sport.Live.1.se",
+"TV4 Sport Live 1",
+"se"
+],
+[
+"[TV4SPL3].TV4.Sport.Live.3.se",
+"TV4 Sport Live 3",
+"se"
+],
+[
+"[TV4MOSV].TV4.Motor.se",
+"TV4 Motor",
+"se"
+],
+[
+"TV3.HD.lv",
+"TV3 LV",
+"lv"
+],
+[
+"Best4Sport.TV-2.HD.lv",
+"Best4Sport 2",
+"lv"
+],
+[
+"Best4Sport.TV.HD.lv",
+"Best4Sport",
+"lv"
+],
+[
+"TV3.LT.lt",
+"TV3 LT",
+"lt"
+],
+[
+"Sport.1.lt",
+"Sport 1 LT",
+"lt"
+],
+[
+"Golf.Channel.pl",
+"Golf Channel PL PL",
+"pl"
+],
+[
+"TVP.1.pl",
+"TVP 1",
+"pl"
+],
+[
+"Polsat.Sport.Premium.2.pl",
+"Polsat Sport Premium 2",
+"pl"
+],
+[
+"CANAL+.Sport.3.pl",
+"CANAL+ Sport 3 PL",
+"pl"
+],
+[
+"Polsat.Sport.Fight.pl",
+"Polsat Sport Fight",
+"pl"
+],
+[
+"Polsat.Sport.Premium.3.pl",
+"Polsat Sport Premium 3",
+"pl"
+],
+[
+"CANAL+.Sport.5.pl",
+"CANAL+ Sport 5 PL",
+"pl"
+],
+[
+"Polsat.Sport.Premium.1.pl",
+"Polsat Sport Premium 1",
+"pl"
+],
+[
+"CANAL+.Sport.4.pl",
+"CANAL+ Sport 4 PL",
+"pl"
+],
+[
+"Polsat.Sport.Extra.pl",
+"Polsat Sport Extra",
+"pl"
+],
+[
+"CANAL+.EXTRA.2.HD.pl",
+"CANAL+ Extra 2 PL",
+"pl"
+],
+[
+"Polsat.Sport.Premium.5.pl",
+"Polsat Sport Premium 5",
+"pl"
+],
+[
+"Polsat.Sport.News.HD.pl",
+"Polsat Sport News",
+"pl"
+],
+[
+"Sportklub.pl",
+"Sportklub PL",
+"pl"
+],
+[
+"CANAL+.EXTRA.1.HD.pl",
+"CANAL+ Extra 1 PL",
+"pl"
+],
+[
+"Polsat.Sport.Premium.6.pl",
+"Polsat Sport Premium 6",
+"pl"
+],
+[
+"Polsat.Sport.Premium.4.pl",
+"Polsat Sport Premium 4",
+"pl"
+],
+[
+"Fightklub.pl",
+"Fightklub",
+"pl"
+],
+[
+"CANAL+.EXTRA.7.HD.pl",
+"CANAL+ Extra 7 PL",
+"pl"
+],
+[
+"CANAL+.EXTRA.6.HD.pl",
+"CANAL+ Extra 6 PL",
+"pl"
+],
+[
+"CANAL+.EXTRA.5.HD.pl",
+"CANAL+ Extra 5 PL",
+"pl"
+],
+[
+"CANAL+.EXTRA.3.HD.pl",
+"CANAL+ Extra 3 PL",
+"pl"
+],
+[
+"CANAL+.EXTRA.4.HD.pl",
+"CANAL+ Extra 4 PL",
+"pl"
+],
+[
+"ČT.sport.cz",
+"ČT sport",
+"cz"
+],
+[
+"Nova.Sport.1.cz",
+"Nova Sport 1 CZ",
+"cz"
+],
+[
+"PREMIER_SPORT_4_CZ.cz",
+"Premier Sport 4 CZ",
+"cz"
+],
+[
+"Canal.plus.Sport.CZ.cz",
+"CANAL+ Sport CZ",
+"cz"
+],
+[
+"Prima.sport.cz",
+"Prima Sport CZ",
+"cz"
+],
+[
+"Nova.Sport.2.cz",
+"Nova Sport 2 CZ",
+"cz"
+],
+[
+"Premier.Sport.3.cz",
+"Premier Sport 3 CZ",
+"cz"
+],
+[
+"Canal.plus.Sport.2.cz",
+"CANAL+ Sport 2 CZ",
+"cz"
+],
+[
+"Sport1.cz",
+"Sport 1 CZ",
+"cz"
+],
+[
+"PREMIER.SPORT.1.cz",
+"Premier Sport 1 CZ",
+"cz"
+],
+[
+"Nova.Sport.3.cz",
+"Nova Sport 3 CZ",
+"cz"
+],
+[
+"Sport2.cz",
+"Sport 2 CZ",
+"cz"
+],
+[
+"Nova.Sport.6.cz",
+"Nova Sport 6 CZ",
+"cz"
+],
+[
+"Oneplay.Sport.4.cz",
+"Oneplay Sport 4",
+"cz"
+],
+[
+"Nova.Sport.4.cz",
+"Nova Sport 4 CZ",
+"cz"
+],
+[
+"PREMIER.SPORT.2.CZ.cz",
+"Premier Sport 2 CZ",
+"cz"
+],
+[
+"Nova.Sport.5.cz",
+"Nova Sport 5 CZ",
+"cz"
+],
+[
+"Oneplay.Sport.3.cz",
+"Oneplay Sport 3",
+"cz"
+],
+[
+"Canal.plus.Sport.5.cz",
+"CANAL+ Sport 5 CZ",
+"cz"
+],
+[
+"Canal.plus.Sport.4.cz",
+"CANAL+ Sport 4 CZ",
+"cz"
+],
+[
+"Oneplay.Sport.1.cz",
+"Oneplay Sport 1",
+"cz"
+],
+[
+"Canal.plus.Sport.3.cz",
+"CANAL+ Sport 3 CZ",
+"cz"
+],
+[
+"Canal.plus.Sport.6.cz",
+"CANAL+ Sport 6 CZ",
+"cz"
+],
+[
+"Oneplay.Sport.2.cz",
+"Oneplay Sport 2",
+"cz"
+],
+[
+"Nova.Sport.1.HD.sk",
+"Nova Sport 1 SK",
+"sk"
+],
+[
+"Eurosport.2.HD.sk",
+"Eurosport 2 SK",
+"sk"
+],
+[
+"Eurosport.1.HD.sk",
+"Eurosport 1 SK",
+"sk"
+],
+[
+"Nova.Sport.2.HD.sk",
+"Nova Sport 2 SK",
+"sk"
+],
+[
+"PREMIER.SPORT.3.HD.sk",
+"Premier Sport 3 SK",
+"sk"
+],
+[
+"CANAL+.Sport.HD.sk",
+"CANAL+ Sport SK",
+"sk"
+],
+[
+"Nova.Sport.3.HD.sk",
+"Nova Sport 3 SK",
+"sk"
+],
+[
+"Nova.Sport.6.HD.sk",
+"Nova Sport 6 SK",
+"sk"
+],
+[
+"Nova.Sport.4.HD.sk",
+"Nova Sport 4 SK",
+"sk"
+],
+[
+"PREMIER.SPORT.1.HD.sk",
+"Premier Sport 1 SK",
+"sk"
+],
+[
+"Nova.Sport.5.HD.sk",
+"Nova Sport 5 SK",
+"sk"
+],
+[
+"PREMIER.SPORT.2.HD.sk",
+"Premier Sport 2 SK",
+"sk"
+],
+[
+"CANAL+.Sport.4.HD.sk",
+"CANAL+ Sport 4 SK",
+"sk"
+],
+[
+"CANAL+.Sport.5.HD.sk",
+"CANAL+ Sport 5 SK",
+"sk"
+],
+[
+"CANAL+.Sport.6.HD.sk",
+"CANAL+ Sport 6 SK",
+"sk"
+],
+[
+"CANAL+.Sport.7.HD.sk",
+"CANAL+ Sport 7 SK",
+"sk"
+],
+[
+"CANAL+.Sport.8.HD.sk",
+"CANAL+ Sport 8 SK",
+"sk"
+],
+[
+"TV2.hu",
+"TV2 HU",
+"hu"
+],
+[
+"RTL.hu",
+"RTL HU",
+"hu"
+],
+[
+"Eurosport2.hu",
+"Eurosport 2 HU",
+"hu"
+],
+[
+"Eurosport1.hu",
+"Eurosport 1 HU",
+"hu"
+],
+[
+"M4Sport.hu",
+"M4 Sport",
+"hu"
+],
+[
+"Sport1.hu",
+"Sport 1 HU",
+"hu"
+],
+[
+"Sport2.hu",
+"Sport 2 HU",
+"hu"
+],
+[
+"Digi.Sport.3.ro",
+"Digi Sport 3",
+"ro"
+],
+[
+"Digi.Sport.1.ro",
+"Digi Sport 1",
+"ro"
+],
+[
+"Prima.Sport.1.ro",
+"Prima Sport 1",
+"ro"
+],
+[
+"Prima.Sport.2.ro",
+"Prima Sport 2",
+"ro"
+],
+[
+"Pro.Arena.ro",
+"Pro Arena",
+"ro"
+],
+[
+"TVR.Sport.HD.ro",
+"TVR Sport",
+"ro"
+],
+[
+"TVR.1.ro",
+"TVR 1",
+"ro"
+],
+[
+"Eurosport.2.ro",
+"Eurosport 2 RO",
+"ro"
+],
+[
+"Prima.Sport.3.ro",
+"Prima Sport 3",
+"ro"
+],
+[
+"Eurosport.1.ro",
+"Eurosport 1 RO",
+"ro"
+],
+[
+"Prima.Sport.4.ro",
+"Prima Sport 4",
+"ro"
+],
+[
+"Digi.Sport.2.ro",
+"Digi Sport 2",
+"ro"
+],
+[
+"Digi.Sport.4.ro",
+"Digi Sport 4",
+"ro"
+],
+[
+"Antena.1.ro",
+"Antena 1 RO",
+"ro"
+],
+[
+"Prima.Sport.5.ro",
+"Prima Sport 5",
+"ro"
+],
+[
+"bTV.bg",
+"bTV",
+"bg"
+],
+[
+"RING.BG.bg",
+"RING.BG",
+"bg"
+],
+[
+"Diema.Sport.2.HD.bg",
+"Diema Sport 2",
+"bg"
+],
+[
+"Diema.Sport.3.bg",
+"Diema Sport 3",
+"bg"
+],
+[
+"Diema.Sport.HD.bg",
+"Diema Sport",
+"bg"
+],
+[
+"RTS.1.rs",
+"RTS 1 RS",
+"rs"
+],
+[
+"Arena.Fight.rs",
+"Arena Fight RS",
+"rs"
+],
+[
+"Premier.League.TV.rs",
+"Premier League TV RS",
+"rs"
+],
+[
+"Arena.Tenis.rs",
+"Arena Tenis RS",
+"rs"
+],
+[
+"Arena.Adrenalin.rs",
+"Arena Adrenalin",
+"rs"
+],
+[
+"Arena.Sport.1.rs",
+"Arena Sport 1 RS",
+"rs"
+],
+[
+"Arena.PREMIUM.1.rs",
+"Arena Premium 1 RS",
+"rs"
+],
+[
+"Arena.Sport.10.rs",
+"Arena Sport 10 RS",
+"rs"
+],
+[
+"Arena.Sport.2.rs",
+"Arena Sport 2 RS",
+"rs"
+],
+[
+"Arena.PREMIUM.2.rs",
+"Arena Premium 2 RS",
+"rs"
+],
+[
+"Arena.PREMIUM.5.rs",
+"Arena Premium 5 RS",
+"rs"
+],
+[
+"Arena.Sport.3.rs",
+"Arena Sport 3 RS",
+"rs"
+],
+[
+"Arena.Sport.4.rs",
+"Arena Sport 4 RS",
+"rs"
+],
+[
+"Arena.Sport.9.rs",
+"Arena Sport 9 RS",
+"rs"
+],
+[
+"Arena.PREMIUM.4.rs",
+"Arena Premium 4 RS",
+"rs"
+],
+[
+"Arena.PREMIUM.3.rs",
+"Arena Premium 3 RS",
+"rs"
+],
+[
+"Arena.Sport.6.rs",
+"Arena Sport 6 RS",
+"rs"
+],
+[
+"Arena.Sport.7.rs",
+"Arena Sport 7 RS",
+"rs"
+],
+[
+"Arena.Sport.5.rs",
+"Arena Sport 5 RS",
+"rs"
+],
+[
+"Arena.Sport.8.rs",
+"Arena Sport 8 RS",
+"rs"
+],
+[
+"RTL.2.HD.hr",
+"RTL 2 HR",
+"hr"
+],
+[
+"RTL.HD.hr",
+"RTL HR",
+"hr"
+],
+[
+"Sportska.TV.hr",
+"Sportska TV",
+"hr"
+],
+[
+"Arena.Sport.1.HD.hr",
+"Arena Sport 1 HR",
+"hr"
+],
+[
+"Arena.Sport.7.HD.hr",
+"Arena Sport 7 HR",
+"hr"
+],
+[
+"Arena.Sport.3.HD.hr",
+"Arena Sport 3 HR",
+"hr"
+],
+[
+"Arena.Sport.2.HD.hr",
+"Arena Sport 2 HR",
+"hr"
+],
+[
+"Arena.Sport.8.HD.hr",
+"Arena Sport 8 HR",
+"hr"
+],
+[
+"Arena.Sport.4.HD.hr",
+"Arena Sport 4 HR",
+"hr"
+],
+[
+"Arena.Sport.6.HD.hr",
+"Arena Sport 6 HR",
+"hr"
+],
+[
+"Arena.Sport.5.HD.hr",
+"Arena Sport 5 HR",
+"hr"
+],
+[
+"Arena.Sport.9.HD.hr",
+"Arena Sport 9 HR",
+"hr"
+],
+[
+"Arena.Sport.10.HD.hr",
+"Arena Sport 10 HR",
+"hr"
+],
+[
+"HRT1.hr",
+"HRT 1",
+"hr"
+],
+[
+"HRT2.hr",
+"HRT 2",
+"hr"
+],
+[
+"TOP.Channel.al",
+"Top Channel",
+"al"
+],
+[
+"SuperSport.2.al",
+"SuperSport 2 AL",
+"al"
+],
+[
+"SuperSport.4.al",
+"SuperSport 4 AL",
+"al"
+],
+[
+"SuperSport.3.al",
+"SuperSport 3 AL",
+"al"
+],
+[
+"K-Sport.1.al",
+"K-Sport 1",
+"al"
+],
+[
+"K-Sport.2.al",
+"K-Sport 2",
+"al"
+],
+[
+"K-Sport.3.al",
+"K-Sport 3",
+"al"
+],
+[
+"K-Sport.4.al",
+"K-Sport 4",
+"al"
+],
+[
+"RTSH.1.al",
+"RTSH 1",
+"al"
+],
+[
+"SuperSport.7.al",
+"SuperSport 7 AL",
+"al"
+],
+[
+"SuperSport.1.al",
+"SuperSport 1 AL",
+"al"
+],
+[
+"SuperSport.5.al",
+"SuperSport 5 AL",
+"al"
+],
+[
+"SuperSport.6.al",
+"SuperSport 6 AL",
+"al"
+],
+[
+"TRINGSPORTNEWS.al",
+"Tring Sport News",
+"al"
+],
+[
+"TRINGSPORT1.al",
+"Tring Sport 1",
+"al"
+],
+[
+"TRINGSPORT2.al",
+"Tring Sport 2",
+"al"
+],
+[
+"TRINGSPORT3.al",
+"Tring Sport 3",
+"al"
+],
+[
+"TRINGSPORT4.al",
+"Tring Sport 4",
+"al"
+],
+[
+"TRINGSPORT5.al",
+"Tring Sport 5",
+"al"
+],
+[
+"TRINGSPORT6.al",
+"Tring Sport 6",
+"al"
+],
+[
+"TRINGSPORT7.al",
+"Tring Sport 7",
+"al"
+],
+[
+"Eurosport.bg",
+"Eurosport 1 BG",
+"bg"
+],
+[
+"Eurosport.2.hr",
+"Eurosport 2 HR",
+"hr"
+],
+[
+"Eurosport.1.hr",
+"Eurosport 1 HR",
+"hr"
+],
+[
+"Eurosport.2.HD.(BIH).ba",
+"Eurosport 2 BA",
+"ba"
+],
+[
+"Eurosport.1.HD.(BIH).ba",
+"Eurosport 1 BA",
+"ba"
+],
+[
+"Eurosport2.rs",
+"Eurosport 2 RS",
+"rs"
+],
+[
+"Eurosport1.rs",
+"Eurosport 1 RS",
+"rs"
+],
+[
+"Eurosport.2.cz",
+"Eurosport 2 CZ",
+"cz"
+],
+[
+"Eurosport.1.cz",
+"Eurosport 1 CZ",
+"cz"
+],
+[
+"Eurosport.2.HD.gr",
+"Eurosport 2 GR",
+"gr"
+],
+[
+"Eurosport.1.HD.gr",
+"Eurosport 1 GR",
+"gr"
+],
+[
+"EUROSPORT.2.HD.tr",
+"Eurosport 2 TR",
+"tr"
+],
+[
+"EUROSPORT.1.HD.tr",
+"Eurosport 1 TR",
+"tr"
+],
+[
+"MEGA.HD.gr",
+"MEGA GR",
+"gr"
+],
+[
+"OPEN.BEYOND.gr",
+"OPEN GR",
+"gr"
+],
+[
+"Magenta.Sport.3.L.gr",
+"Magenta Sport League 3",
+"gr"
+],
+[
+"Magenta.Sport.4.L.gr",
+"Magenta Sport League 4",
+"gr"
+],
+[
+"ANT1.gr",
+"ANT1 GR",
+"gr"
+],
+[
+"Magenta.Sport.1.L.gr",
+"Magenta Sport League 1",
+"gr"
+],
+[
+"Novasports1.League.HD.gr",
+"Novasports League 1",
+"gr"
+],
+[
+"Novasports2.League.HD.gr",
+"Novasports League 2",
+"gr"
+],
+[
+"Novasports.Start.gr",
+"Novasports Start",
+"gr"
+],
+[
+"Novasports.Prime.gr",
+"Novasports Prime",
+"gr"
+],
+[
+"Magenta.Sport.HL.gr",
+"Magenta Sport Highlights",
+"gr"
+],
+[
+"Magenta.Sport.2.L.gr",
+"Magenta Sport League 2",
+"gr"
+],
+[
+"Novasportsextra1HD.gr",
+"Novasports Extra 1",
+"gr"
+],
+[
+"Novasportsextra2HD.gr",
+"Novasports Extra 2",
+"gr"
+],
+[
+"Novasportsextra3HD.gr",
+"Novasports Extra 3",
+"gr"
+],
+[
+"Novasports.News.gr",
+"Novasports News",
+"gr"
+],
+[
+"OMEGA.cy",
+"Omega TV CY",
+"cy"
+],
+[
+"Cytavision.Sports.2HD.cy",
+"Cytavision Sports 2",
+"cy"
+],
+[
+"Cytavision.Sports.3HD.cy",
+"Cytavision Sports 3",
+"cy"
+],
+[
+"Cablenet.Sports.2HD.cy",
+"Cablenet Sports 2",
+"cy"
+],
+[
+"CablenetSports.3HD.cy",
+"Cablenet Sports 3",
+"cy"
+],
+[
+"Cytavision.Sports.1HD.cy",
+"Cytavision Sports 1",
+"cy"
+],
+[
+"Cablenet.Sports.1HD.cy",
+"Cablenet Sports 1",
+"cy"
+],
+[
+"Cytavision.Sports.4HD.cy",
+"Cytavision Sports 4",
+"cy"
+],
+[
+"Cytavision.Sports.5HD.cy",
+"Cytavision Sports 5",
+"cy"
+],
+[
+"Cytavision.Sports.7HD.cy",
+"Cytavision Sports 7",
+"cy"
+],
+[
+"Cytavision.Sports.6HD.cy",
+"Cytavision Sports 6",
+"cy"
+],
+[
+"Cytavision.Sports.Premier.League.cy",
+"Cytavision Sports Premier League",
+"cy"
+],
+[
+"Cytavision.Sports.8HD.cy",
+"Cytavision Sports 8",
+"cy"
+],
+[
+"TVMSport+.mt",
+"TVMSport+",
+"mt"
+],
+[
+"Bein.Sports.Haber.tr",
+"beIN Sports Haber TR",
+"tr"
+],
+[
+"TRT.SPOR.tr",
+"TRT Spor",
+"tr"
+],
+[
+"A.SPOR.tr",
+"A Spor",
+"tr"
+],
+[
+"TRT.1.tr",
+"TRT 1",
+"tr"
+],
+[
+"TV8.tr",
+"TV8 TR",
+"tr"
+],
+[
+"S.Sport.Plus.tr",
+"S Sport Plus",
+"tr"
+],
+[
+"כאן.11.il",
+"Kan 11",
+"il"
+],
+[
+"5SPORT.HD.il",
+"Sport 5 IL",
+"il"
+],
+[
+"5PLUS.HD.il",
+"Sport 5+ IL",
+"il"
+],
+[
+"Суспільне.Спорт.[UA-UA].ua",
+"Suspilne Sport",
+"ua"
+],
+[
+"Окко.Прайм.Спорт.[RU].ua",
+"Okko Prime Sport",
+"ua"
+],
+[
+"Megogo.Спорт.[UA-UA].ua",
+"Megogo Sport",
+"ua"
+],
+[
+"Megogo.Футбол.Перший.[UA-UA].ua",
+"Megogo Football 1",
+"ua"
+],
+[
+"Megogo.Футбол.Другий.[UA-UA].ua",
+"Megogo Football 2",
+"ua"
+],
+[
+"Megogo.Футбол.Третій.[UA-UA].ua",
+"Megogo Football 3",
+"ua"
+],
+[
+"Матч!.Футбол.1.[RU].ua",
+"Match! Football 1",
+"ua"
+],
+[
+"Матч!.Футбол.3.[RU].ua",
+"Match! Football 3",
+"ua"
+],
+[
+"Setanta.Qazaqstan.[CIS].ua",
+"Setanta Qazaqstan",
+"ua"
+],
+[
+"Матч.ТВ.[RU].ua",
+"Match TV",
+"ua"
+],
+[
+"Матч!.Футбол.2.[RU].ua",
+"Match! Football 2",
+"ua"
+],
+[
+"Setanta.Sports.Ukraine.(на.укр.).[EU].ua",
+"Setanta Sports Ukraine",
+"ua"
+],
+[
+"Setanta.Sports.Premium.[EU].ua",
+"Setanta Sports Premium",
+"ua"
+],
+[
+"Setanta.Sports.Ukraine.+.(на.укр.).[EU].ua",
+"Setanta Sports Ukraine+",
+"ua"
+],
+[
+"STAR.SPORTS.1.HD.HINDI.in",
+"Star Sports 1 Hindi",
+"in"
+],
+[
+"STAR.SPORTS.2.HD.in",
+"Star Sports 2",
+"in"
+],
+[
+"STAR.SPORTS.3.in",
+"Star Sports 3",
+"in"
+],
+[
+"STAR.SPORTS.1.HD.in",
+"Star Sports 1",
+"in"
+],
+[
+"STAR.SPORTS.1.TAMIL.HD.in",
+"Star Sports 1 Tamil",
+"in"
+],
+[
+"STAR.SPORTS.SELECT.2.HD.in",
+"Star Sports Select 2",
+"in"
+],
+[
+"STAR.SPORTS.SELECT.1.HD.in",
+"Star Sports Select 1",
+"in"
+],
+[
+"SONY.SPORTS.TEN.3.HD.in",
+"Sony Ten 3",
+"in"
+],
+[
+"SONY.SPORTS.TEN.4.TAMIL.in",
+"Sony Ten 4",
+"in"
+],
+[
+"EUROSPORTS.HD.in",
+"Eurosport IN",
+"in"
+],
+[
+"DD.Sports.in",
+"DD Sports",
+"in"
+],
+[
+"NowSportsPremierLeagueTV.hk",
+"Now Sports Premier League TV",
+"hk"
+],
+[
+"NowSportsPrime.hk",
+"Now Sports Prime",
+"hk"
+],
+[
+"NowSports4.hk",
+"Now Sports 4",
+"hk"
+],
+[
+"NowSportsPremierLeague1.hk",
+"Now Sports Premier League 1",
+"hk"
+],
+[
+"NowSports3.hk",
+"Now Sports 3",
+"hk"
+],
+[
+"NowSports6.hk",
+"Now Sports 6",
+"hk"
+],
+[
+"NowSports1.hk",
+"Now Sports 1",
+"hk"
+],
+[
+"beINSPORTS1.hk",
+"beIN Sports 1 HK",
+"hk"
+],
+[
+"NowSports7.hk",
+"Now Sports 7",
+"hk"
+],
+[
+"beINSPORTS3.hk",
+"beIN Sports 3 HK",
+"hk"
+],
+[
+"NowSports5.hk",
+"Now Sports 5",
+"hk"
+],
+[
+"NowSports2.hk",
+"Now Sports 2",
+"hk"
+],
+[
+"NowSports641.hk",
+"Now Sports 641",
+"hk"
+],
+[
+"NowSports651.hk",
+"Now Sports 651",
+"hk"
+],
+[
+"beINSPORTS2.hk",
+"beIN Sports 2 HK",
+"hk"
+],
+[
+"NowSportsPremierLeague2.hk",
+"Now Sports Premier League 2",
+"hk"
+],
+[
+"NowSportsPremierLeague5.hk",
+"Now Sports Premier League 5",
+"hk"
+],
+[
+"NowSportsPremierLeague3.hk",
+"Now Sports Premier League 3",
+"hk"
+],
+[
+"NowSportsPremierLeague4.hk",
+"Now Sports Premier League 4",
+"hk"
+],
+[
+"NowSportsPremierLeague6.hk",
+"Now Sports Premier League 6",
+"hk"
+],
+[
+"NowSportsPremierLeague7.hk",
+"Now Sports Premier League 7",
+"hk"
+],
+[
+"beINSPORTS4.hk",
+"beIN Sports 4 HK",
+"hk"
+],
+[
+"beINSPORTS5.hk",
+"beIN Sports 5 HK",
+"hk"
+],
+[
+"beINSPORTS6.hk",
+"beIN Sports 6 HK",
+"hk"
+],
+[
+"ViuTVsix.hk",
+"ViuTVsix",
+"hk"
+],
+[
+"Now.Sports.4K.1.hk",
+"Now Sports 4K 1",
+"hk"
+],
+[
+"Premier.Sports.hk",
+"Premier Sports Asia",
+"hk"
+],
+[
+"Now.Sports.4K.3.hk",
+"Now Sports 4K 3",
+"hk"
+],
+[
+"Now.Sports.4K.2.hk",
+"Now Sports 4K 2",
+"hk"
+],
+[
+"EUROSPORT.tw",
+"Eurosport TW",
+"tw"
+],
+[
+"愛爾達體育3台.tw",
+"ELTA Sports 3",
+"tw"
+],
+[
+"愛爾達體育1台.tw",
+"ELTA Sports 1",
+"tw"
+],
+[
+"愛爾達體育2台.tw",
+"ELTA Sports 2",
+"tw"
+],
+[
+"博斯運動二台.tw",
+"Sportcast 2 TW",
+"tw"
+],
+[
+"愛爾達體育4台.tw",
+"ELTA Sports 4",
+"tw"
+],
+[
+"博斯無限二台.tw",
+"Sportcast Unlimited 2 TW",
+"tw"
+],
+[
+"博斯運動一台.tw",
+"Sportcast 1 TW",
+"tw"
+],
+[
+"博斯無限台.tw",
+"Sportcast Unlimited TW",
+"tw"
+],
+[
+"博斯網球.tw",
+"Sportcast Tennis TW",
+"tw"
+],
+[
+"GAORA.SPORTS.HD.jp",
+"GAORA Sports",
+"jp"
+],
+[
+"SPOTV.PLUS.kr",
+"SPOTV+ KR",
+"kr"
+],
+[
+"KBS.N.Sports.kr",
+"KBS N Sports",
+"kr"
+],
+[
+"SPOTV.Prime2(유료).kr",
+"SPOTV Prime2 KR",
+"kr"
+],
+[
+"SPOTV2.kr",
+"SPOTV2 KR",
+"kr"
+],
+[
+"JTBC.SPORTS.kr",
+"JTBC Sports",
+"kr"
+],
+[
+"SPOTV.Prime(유료).kr",
+"SPOTV Prime KR",
+"kr"
+],
+[
+"MBC.SPORTS+.kr",
+"MBC Sports+",
+"kr"
+],
+[
+"SPOTV.kr",
+"SPOTV KR",
+"kr"
+],
+[
+"tvN.SPORTS.kr",
+"tvN Sports",
+"kr"
+],
+[
+"SPOTV.Prime+(유료).kr",
+"SPOTV Prime+ KR",
+"kr"
+],
+[
+"SBS.Sports.kr",
+"SBS Sports",
+"kr"
+],
+[
+"Premier.League.TV.id",
+"Premier League TV ID",
+"id"
+],
+[
+"beIN.Sports.3.HD.id",
+"beIN Sports 3 ID",
+"id"
+],
+[
+"Sportstars.HD.id",
+"Sportstars",
+"id"
+],
+[
+"beIN.Sports.1.HD.id",
+"beIN Sports 1 ID",
+"id"
+],
+[
+"Sportstars.2.HD.id",
+"Sportstars 2",
+"id"
+],
+[
+"SCTV.HD.id",
+"SCTV",
+"id"
+],
+[
+"Indosiar.HD.id",
+"Indosiar",
+"id"
+],
+[
+"SPOTV.HD.id",
+"SPOTV ID",
+"id"
+],
+[
+"Moji.id",
+"Moji",
+"id"
+],
+[
+"beIN.SPORTS.4.id",
+"beIN Sports 4 ID",
+"id"
+],
+[
+"beIN.SPORTS.5.id",
+"beIN Sports 5 ID",
+"id"
+],
+[
+"beIN.Sports.2.HD.id",
+"beIN Sports 2 ID",
+"id"
+],
+[
+"SPOTV.2.HD.id",
+"SPOTV 2 ID",
+"id"
+],
+[
+"Champions.TV.1.id",
+"Champions TV 1",
+"id"
+],
+[
+"Champions.TV.3.id",
+"Champions TV 3",
+"id"
+],
+[
+"Champions.TV.2.id",
+"Champions TV 2",
+"id"
+],
+[
+"Champions.TV.6.id",
+"Champions TV 6",
+"id"
+],
+[
+"Champions.TV.5.id",
+"Champions TV 5",
+"id"
+],
+[
+"VTV2.HD.vn",
+"VTV2",
+"vn"
+],
+[
+"On.Sports+.HD.vn",
+"ON Sports+",
+"vn"
+],
+[
+"VTV3.HD.vn",
+"VTV3",
+"vn"
+],
+[
+"ON.Sports.News.vn",
+"ON Sports News",
+"vn"
+],
+[
+"ON.Football.(HD).vn",
+"ON Football",
+"vn"
+],
+[
+"HTV.Thể.thao.vn",
+"HTV Thể thao",
+"vn"
+],
+[
+"ON.Sports.(HD).vn",
+"ON Sports",
+"vn"
+],
+[
+"ON.Golf.vn",
+"ON Golf",
+"vn"
+],
+[
+"SPOTV.(HD).vn",
+"SPOTV VN",
+"vn"
+],
+[
+"SCTV17.-.Ssport.vn",
+"SCTV17 Sport",
+"vn"
+],
+[
+"SPOTV2.(HD).vn",
+"SPOTV 2 VN",
+"vn"
+],
+[
+"SCTV15.-.SSportT2.vn",
+"SCTV15 Sport",
+"vn"
+],
+[
+"SCTV.22.-.SSportT1.vn",
+"SCTV22 Sport",
+"vn"
+],
+[
+"Tap.Sports.ph",
+"Tap Sports",
+"ph"
+],
+[
+"SPOTV.HD.ph",
+"SPOTV PH",
+"ph"
+],
+[
+"NBA.TV.Philippines.ph",
+"NBA TV Philippines",
+"ph"
+],
+[
+"One.Sports+.ph",
+"One Sports+",
+"ph"
+],
+[
+"SPOTV.2.HD.ph",
+"SPOTV 2 PH",
+"ph"
+],
+[
+"Premier.Sports.2.ph",
+"Premier Sports 2 PH",
+"ph"
+],
+[
+"RPTV.HD.ph",
+"RPTV",
+"ph"
+],
+[
+"One.Sports.HD.ph",
+"One Sports",
+"ph"
+],
+[
+"beIN.SPORTS.3.(HD).sg",
+"beIN Sports 3 SG",
+"sg"
+],
+[
+"Premier.Sports.sg",
+"Premier Sports SG",
+"sg"
+],
+[
+"SPOTV.(HD).sg",
+"SPOTV SG",
+"sg"
+],
+[
+"beIN.SPORTS.2.(HD).sg",
+"beIN Sports 2 SG",
+"sg"
+],
+[
+"SPOTV.2.(HD).sg",
+"SPOTV 2 SG",
+"sg"
+],
+[
+"Hub.Premier.4.sg",
+"Hub Premier 4",
+"sg"
+],
+[
+"Hub.Premier.5.sg",
+"Hub Premier 5",
+"sg"
+],
+[
+"Hub.Premier.6.sg",
+"Hub Premier 6",
+"sg"
+],
+[
+"AstroGolf.my",
+"Astro Golf",
+"my"
+],
+[
+"AstroBadminton.my",
+"Astro Badminton",
+"my"
+],
+[
+"AstroPremierLeague4.my",
+"Astro Premier League 4",
+"my"
+],
+[
+"AstroPremierLeague5.my",
+"Astro Premier League 5",
+"my"
+],
+[
+"PSN2.mn",
+"Premier Sports Network 2 MN",
+"mn"
+],
+[
+"PSN1.mn",
+"Premier Sports Network 1 MN",
+"mn"
+],
+[
+"PSN3.mn",
+"Premier Sports Network 3 MN",
+"mn"
+],
+[
+"PSN5.mn",
+"Premier Sports Network 5 MN",
+"mn"
+],
+[
+"PSN4.mn",
+"Premier Sports Network 4 MN",
+"mn"
+],
+[
+"FOXSports2.ar",
+"Fox Sports 2 Argentina",
+"ar"
+],
+[
+"ESPN4.ar",
+"ESPN 4 Argentina",
+"ar"
+],
+[
+"FOX Sports",
+"Fox Sports Argentina",
+"ar"
+],
+[
+"FOXSports3.ar",
+"Fox Sports 3 Argentina",
+"ar"
+],
+[
+"TyCSports2.ar",
+"TyC Sports 2",
+"ar"
+],
+[
+"DSPORTS.(ARG).dtvsp",
+"DSports",
+"ar"
+],
+[
+"DSPORTS.2.HD.dtvsp",
+"DSports 2",
+"ar"
+],
+[
+"DSPORTS.+.HD.dtvsp",
+"DSports+",
+"ar"
+],
+[
+"DSports.Motor.dtvsp",
+"DSports Motor",
+"ar"
+],
+[
+"TNT.br",
+"TNT BR",
+"br"
+],
+[
+"ESPN5.br",
+"ESPN 5 BR",
+"br"
+],
+[
+"ESPN6.br",
+"ESPN 6 BR",
+"br"
+],
+[
+"Premiere7.br",
+"Premiere 7",
+"br"
+],
+[
+"Premiere6.br",
+"Premiere 6",
+"br"
+],
+[
+"Premiere2.br",
+"Premiere 2",
+"br"
+],
+[
+"Premiere3.br",
+"Premiere 3",
+"br"
+],
+[
+"Premiere4.br",
+"Premiere 4",
+"br"
+],
+[
+"Premiere5.br",
+"Premiere 5",
+"br"
+],
+[
+"ESPN.cl",
+"ESPN Chile",
+"cl"
+],
+[
+"ESPN3.cl",
+"ESPN 3 Chile",
+"cl"
+],
+[
+"ESPN6.cl",
+"ESPN 6 Chile",
+"cl"
+],
+[
+"ESPN7.cl",
+"ESPN 7 Chile",
+"cl"
+],
+[
+"ESPN2.cl",
+"ESPN 2 Chile",
+"cl"
+],
+[
+"ESPN5.cl",
+"ESPN 5 Chile",
+"cl"
+],
+[
+"TNTSportsPremium.cl",
+"TNT Sports Chile",
+"cl"
+],
+[
+"ESPN.3.co",
+"ESPN 3 Colombia",
+"co"
+],
+[
+"RCN.co",
+"Canal RCN",
+"co"
+],
+[
+"ESPN.5.co",
+"ESPN 5 Colombia",
+"co"
+],
+[
+"ESPN.co",
+"ESPN Colombia",
+"co"
+],
+[
+"ESPN.6.HD.co",
+"ESPN 6 Colombia",
+"co"
+],
+[
+"ESPN.7.HD.co",
+"ESPN 7 Colombia",
+"co"
+],
+[
+"Win.Sports.co",
+"Win Sports",
+"co"
+],
+[
+"Win.Sports+.co",
+"Win Sports+",
+"co"
+],
+[
+"ESPN.2.co",
+"ESPN 2 Colombia",
+"co"
+],
+[
+"ESPN.4.co",
+"ESPN 4 Colombia",
+"co"
+],
+[
+"Caracol.co",
+"Caracol TV",
+"co"
+],
+[
+"ESPN3.pe",
+"ESPN 3 Perú",
+"pe"
+],
+[
+"ESPN2.pe",
+"ESPN 2 Perú",
+"pe"
+],
+[
+"FOXSports2.pe",
+"Fox Sports 2 Perú",
+"pe"
+],
+[
+"FOXSports3.pe",
+"Fox Sports 3 Perú",
+"pe"
+],
+[
+"ESPN.pe",
+"ESPN Perú",
+"pe"
+],
+[
+"FOXSports.pe",
+"Fox Sports Perú",
+"pe"
+],
+[
+"ESPN4.pe",
+"ESPN 4 Perú",
+"pe"
+],
+[
+"ESPN5.pe",
+"ESPN 5 Perú",
+"pe"
+],
+[
+"ESPN6.pe",
+"ESPN 6 Perú",
+"pe"
+],
+[
+"ESPN7.pe",
+"ESPN 7 Perú",
+"pe"
+],
+[
+"Canal.ESPN.4.(Ecuador).ec",
+"ESPN 4 Ecuador",
+"ec"
+],
+[
+"Canal.ESPN.3.(Ecuador).ec",
+"ESPN 3 Ecuador",
+"ec"
+],
+[
+"Canal.ESPN.(Ecuador).ec",
+"ESPN Ecuador",
+"ec"
+],
+[
+"Canal.ESPN.2.(Ecuador).ec",
+"ESPN 2 Ecuador",
+"ec"
+],
+[
+"ESPN2.py",
+"ESPN 2 Paraguay",
+"py"
+],
+[
+"ESPN3.py",
+"ESPN 3 Paraguay",
+"py"
+],
+[
+"TigoSports.py",
+"Tigo Sports",
+"py"
+],
+[
+"ESPN.py",
+"ESPN Paraguay",
+"py"
+],
+[
+"[VTVMUR].VTV.PLUS.uy",
+"VTV+ Uruguay",
+"uy"
+],
+[
+"ESPN.2.HD.uy",
+"ESPN 2 Uruguay",
+"uy"
+],
+[
+"ESPN.3.HD.uy",
+"ESPN 3 Uruguay",
+"uy"
+],
+[
+"ESPN.5.HD.uy",
+"ESPN 5 Uruguay",
+"uy"
+],
+[
+"ESPN.7.HD.uy",
+"ESPN 7 Uruguay",
+"uy"
+],
+[
+"ESPN.HD.uy",
+"ESPN Uruguay",
+"uy"
+],
+[
+"ESPN.4.HD.uy",
+"ESPN 4 Uruguay",
+"uy"
+],
+[
+"ESPN.6.HD.uy",
+"ESPN 6 Uruguay",
+"uy"
+],
+[
+"Canal.ESPN.(Costa.Rica).cr",
+"ESPN Centroamérica",
+"cr"
+],
+[
+"Canal.ESPN.2.(Costa.Rica).cr",
+"ESPN 2 Centroamérica",
+"cr"
+],
+[
+"Canal.ESPN.3.(Costa.Rica).cr",
+"ESPN 3 Centroamérica",
+"cr"
+],
+[
+"Canal.ESPN.4.(Costa.Rica).cr",
+"ESPN 4 Centroamérica",
+"cr"
+],
+[
+"Canal.ESPN.5.(Costa.Rica).cr",
+"ESPN 5 Centroamérica",
+"cr"
+],
+[
+"Canal.ESPN.6.(Costa.Rica).cr",
+"ESPN 6 Centroamérica",
+"cr"
+],
+[
+"FOXSports.mx",
+"Fox Sports México",
+"mx"
+],
+[
+"Canal5.mx",
+"Canal 5 MX",
+"mx"
+],
+[
+"Azteca7.mx",
+"Azteca 7",
+"mx"
+],
+[
+"FOXSports3.mx",
+"Fox Sports 3 México",
+"mx"
+],
+[
+"FOXSports2.mx",
+"Fox Sports 2 México",
+"mx"
+],
+[
+"ESPN2.mx",
+"ESPN 2 México",
+"mx"
+],
+[
+"ESPN3.mx",
+"ESPN 3 México",
+"mx"
+],
+[
+"SportsMax2.jm",
+"SportsMax 2",
+"jm"
+]
+]
